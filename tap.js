@@ -30,5 +30,15 @@ const TAP = [
     'Phần cuối dành cho phản biện: công cụ yếu, tranh luận về Mariel, và lời nhắc của Deaton và Heckman rằng biết điều gì hiệu quả chưa phải là biết vì sao.'],
   ynho: ['Ba câu hỏi nên mang theo: so với cái gì, ai đã chọn, và điều gì sẽ khiến mình đổi ý.', 'Mỗi con số ước lượng đều có một địa chỉ: nó chỉ đúng cho một nhóm người nhất định.', 'Cùng một bộ số liệu, các nhóm phân tích thành thật vẫn có thể ra kết luận khác nhau.'],
   chuong: [[0,'Mở đầu'],[71,'Cuộc đời không được sống'],[203,'Cái máy bơm và dòng sông'],[329,'Bà pha trà và đồng xu'],[454,'Căn hầm của các nhà kinh tế lượng'],[611,'Đi tìm đồng xu'],[789,'Hai bên một dòng sông'],[929,'Một phần mười điểm'],[1033,'Khi các nhà kinh tế tự tung đồng xu'],[1160,'Cách mạng cũng cần được nghi ngờ'],[1318,'Biết hiệu quả, chưa phải biết vì sao'],[1449,'Những ngôi trường ở Indonesia'],[1615,'Sự khiêm nhường có phương pháp']]
+},
+{
+  id: '04', hinh: 'toan', ten: 'Vì sao kinh tế học cần đến toán học', file: 'audio/04-toan-hoc.mp3', giay: 1707, bytes: 20482213,
+  cauhoi: 'Toán học cho kinh tế học nhìn thấy điều gì, và khiến nó không nhìn thấy điều gì?',
+  tomtat: [
+    'Tập này là một phiên tòa không có thẩm phán. Hai bên lần lượt đưa lý lẽ, còn bạn ngồi ghế bồi thẩm. Nhân chứng mở màn là Alfred Marshall, người giỏi toán, nhưng khuyên học trò làm toán xong thì dịch ra lời, rồi đốt phần toán đi.',
+    'Bên bênh vực cho rằng toán buộc ta khai ra giả định, và đưa ta đến những nơi trực giác không ngờ tới: định lý bất khả thi của Arrow, bàn cờ của Schelling, bài toán ghép đôi của Gale và Shapley về sau giúp ghép thận cho người bệnh.',
+    'Bên nghi ngờ nhắc đến mê cung ký hiệu mà Keynes phê phán, vẻ ngoài toán học theo cách gọi của Romer, sự giả vờ hiểu biết theo Hayek, những đồng cỏ chung của Ostrom, và công thức từng làm Phố Wall yên tâm trước năm 2008. Kết luận được để lại cho người nghe.'],
+  ynho: ['Lời nói có thể đổi nghĩa giữa chừng mà ta không hay. Ký hiệu thì khó hơn.', 'Một định lý đúng về một thế giới không có thật vẫn là định lý đúng, nhưng chính sách được áp dụng cho thế giới này.', 'Chặt chẽ và ký hiệu không phải là một.'],
+  chuong: [[0,'Mở đầu'],[51,'Người đốt những trang toán'],[153,'Khi lời nói đi vòng tròn'],[277,'Điều mà trực giác không ngờ tới'],[451,'Những đồng xu trên bàn cờ'],[548,'Khi định lý cứu người'],[679,'Tấm màn bằng ký hiệu'],[824,'Những gì không chịu nằm vào phương trình'],[979,'Vẻ đẹp và sự thật'],[1127,'Tấm bản đồ châu Phi'],[1250,'Bản đồ to bằng cả đế chế'],[1396,'Con số ba phần trăm'],[1501,'Lời cuối của hai bên'],[1601,'Ghế bồi thẩm']]
 }
 ];
