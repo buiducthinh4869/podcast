@@ -123,6 +123,11 @@ select option{color:#17141f;background:#fff}
 .trong{background:var(--phong);border-radius:10px;padding:22px;margin-top:18px}.trong ol{margin:10px 0 0;padding-left:1.3em}.trong li{margin-bottom:8px;max-width:66ch}
 .ghi{font-size:13px;color:var(--khoi);margin-top:44px;max-width:66ch}
 
+.hoi2{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;color:inherit;opacity:.85}
+#cach{border:0;border-radius:14px;background:var(--phong);color:var(--giay);padding:20px 22px 24px;width:min(92vw,440px);max-height:84vh;overflow-y:auto}#cach::backdrop{background:#000a}
+#cach header{display:flex;justify-content:space-between;align-items:center;gap:12px}#cach header button{width:44px;flex:none;display:grid;place-items:center;margin-right:-10px}
+#cach h3{font:800 16px/1.4 BVP,sans-serif;color:var(--trang);margin:16px 0 4px}#cach ol{margin:0;padding-left:1.3em}#cach li{margin-bottom:6px;line-height:1.5}#cach p{margin-top:14px;font-size:14px;line-height:1.5;color:var(--khoi)}
+
 /* Màn hình đang nghe */
 #to{position:fixed;inset:0;z-index:6;background:var(--n);color:var(--c);overflow-y:auto;overscroll-behavior:contain;--r:var(--o);padding:calc(8px + env(safe-area-inset-top)) 22px calc(30px + env(safe-area-inset-bottom));transition:transform .28s cubic-bezier(.2,.8,.2,1),visibility .28s}
 #to[inert]{transform:translateY(100%);visibility:hidden}
@@ -189,6 +194,9 @@ h1{font-size:clamp(42px,4.3vw,60px)}h2{font-size:23px}
   <h2>Các phần</h2><div class="phan" id="tophan"></div>
 </div></section>
 <div id="dem" hidden><p id="demten"></p><b id="demgio"></b><button id="demchoi" data-lenh="choi" aria-label="Phát hoặc tạm dừng"></button><button data-lenh="thoat" id="demthoat">Thoát màn hình tối</button></div>
+<dialog id="cach" aria-labelledby="cachten"><header><h2 id="cachten">Tải về điện thoại</h2><button data-lenh="dongcach" aria-label="Đóng"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
+<div id="cachhai"><section><h3>iPhone, iPad</h3><ol><li>Mở trang này bằng Safari.</li><li>Bấm nút Chia sẻ, chọn Thêm vào MH chính.</li></ol></section><section><h3>Android</h3><ol><li>Mở trang này bằng Chrome.</li><li>Bấm menu ba chấm, chọn Thêm vào màn hình chính.</li></ol></section></div>
+<h3>Rồi tải tập để nghe</h3><ol><li>Mở trang từ biểu tượng vừa thêm.</li><li>Bấm Tải về ở tập muốn nghe.</li><li>Khi tập ghi đã tải, bạn tắt mạng vẫn nghe được.</li></ol></dialog>
 <p id="loi" role="status"></p>
 <audio id="a" preload="metadata"></audio>
 <script src="tap.js"></script>
@@ -227,6 +235,7 @@ const oBia = t => `<div class="o m-${t.hinh}" data-id="${t.id}"><a href="#/tap/$
 const hang = (t, xoaDuoc) => `<article class="hang m-${t.hinh}" data-id="${t.id}"><div class="anh"><a class="nhobia" href="#/tap/${t.id}" tabindex="-1" aria-hidden="true">${tranh(t.hinh)}</a>${nutTron(t)}</div>
 <div><h3><a href="#/tap/${t.id}">${so(t)}. ${t.ten}</a></h3><p>${t.cauhoi}</p><div class="tt" data-tt data-vach></div></div>${xoaDuoc ? `<button data-tai="${t.id}" class="vien"></button>` : `<button class="taiic" data-taiic="${t.id}"></button>`}</article>`;
 const dsPhan = t => t.chuong.map(([s, n]) => `<button data-s="${s}" data-cua="${t.id}"><i>${gio(s)}</i>${n}</button>`).join('');
+const HOI = '<button class="hoi2" data-lenh="cach" aria-label="Cách tải về điện thoại" title="Cách tải về điện thoại"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.300 9.300a2.800 2.800 0 1 1 4 2.700c-.9.500-1.300 1-1.300 2M12 17v.1"/></svg></button>';
 const GHI = '<p class="ghi">Kịch bản do AI viết, đọc bằng giọng máy. Khi cần trích dẫn, hãy tra lại bài nghiên cứu gốc.</p>';
 const veLai = (h, c) => `<a class="ve" href="${h}" data-lui>${I.ve}${c}</a>`;
 const boDau = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/gi, 'd').toLowerCase();
@@ -243,20 +252,19 @@ ${[...LOAT].reverse().map(l => `<section class="muc"><header><h2>${l.ten}</h2><a
   loat: m => {
     const l = LOAT.find(l => l.ma === +m); if (!l) return TRANG['']();
     const ds = thuoc(l), t = ds.find(t => t === nay && vitri[t.id] > 5) || ds.find(t => vitri[t.id] > 5) || ds.find(t => !xong.has(t.id)) || ds[0];
-    return [l.ten, `<div class="dau loat">${veLai('#/', 'Trang chủ')}${biaL(l)}<div><h1>${l.ten}</h1><p class="khoi">${l.mo}</p><p class="khoi">${ds.length} tập, ${Math.round(ds.reduce((s, t) => s + t.giay, 0) / 60)} phút</p><div class="lam" data-id="${t.id}"><button class="vien chinh" data-nghe="${t.id}" data-chu="Nghe tập ${so(t)}" data-tiep="Nghe tiếp tập ${so(t)}"></button><button class="vien" data-taihet="${l.ma}"></button></div></div></div>
+    return [l.ten, `<div class="dau loat">${veLai('#/', 'Trang chủ')}${biaL(l)}<div><h1>${l.ten}</h1><p class="khoi">${l.mo}</p><p class="khoi">${ds.length} tập, ${Math.round(ds.reduce((s, t) => s + t.giay, 0) / 60)} phút</p><div class="lam" data-id="${t.id}"><button class="vien chinh" data-nghe="${t.id}" data-chu="Nghe tập ${so(t)}" data-tiep="Nghe tiếp tập ${so(t)}"></button><button class="vien" data-taihet="${l.ma}"></button>${HOI}</div></div></div>
 <div class="xep"><h2>Các tập</h2><button data-xep>${I.xep}${xep === 'dau' ? 'Từ tập đầu' : 'Mới nhất trước'}</button></div>${(xep === 'dau' ? ds : [...ds].reverse()).map(t => hang(t)).join('')}${GHI}`];
   },
   tap: i => {
     const t = tim(i); if (!t) return TRANG['']();
     const l = loatCua(t);
-    return [t.ten, `<div data-id="${t.id}"><div class="dau mau m-${t.hinh}">${veLai('#/loat/' + l.ma, l.ten)}<span class="bia">${tranh(t.hinh)}</span><div><h1>${t.ten}</h1><p>${t.cauhoi}</p><p data-tt></p><div class="lam"><button class="vien chinh" data-nghe="${t.id}" data-chu="Nghe" data-tiep="Nghe tiếp"></button><button class="vien" data-tai="${t.id}"></button></div></div></div>
+    return [t.ten, `<div data-id="${t.id}"><div class="dau mau m-${t.hinh}">${veLai('#/loat/' + l.ma, l.ten)}<span class="bia">${tranh(t.hinh)}</span><div><h1>${t.ten}</h1><p>${t.cauhoi}</p><p data-tt></p><div class="lam"><button class="vien chinh" data-nghe="${t.id}" data-chu="Nghe" data-tiep="Nghe tiếp"></button><button class="vien" data-tai="${t.id}"></button>${HOI}</div></div></div>
 <div class="than doi"><section><h2>Tập này nói gì</h2>${t.tomtat.map(p => `<p>${p}</p>`).join('')}<h2 style="margin-top:30px">Ý đáng nhớ</h2><ul>${t.ynho.map(p => `<li class="y">${p}</li>`).join('')}</ul></section><section><h2>${t.chuong.length} phần trong tập</h2><div class="phan" style="margin:8px -8px 0">${dsPhan(t)}</div></section></div></div>${GHI}`];
   },
   tim: () => ['Tìm kiếm', `<h1>Tìm kiếm</h1><input id="o" type="search" placeholder="Tên tập, tên người, chủ đề" aria-label="Tìm trong các tập" autocomplete="off"><div id="kq" aria-live="polite"></div>`],
   tai: () => {
     const ds = TAP.filter(t => daTai.has(t.id) || dangTai[t.id] != null);
-    return ['Đã tải về', `<h1>Đã tải về</h1><p class="khoi">${ds.length ? `${ds.length} tập, ${mb(ds.reduce((s, t) => s + t.bytes, 0))} trên máy này` : 'Chưa có tập nào trên máy này. Bấm mũi tên cạnh tên tập để tải, hoặc tải hết một lần.'}</p><div class="lam" style="margin:14px 0 10px"><button class="vien" data-taihet="0"></button></div>${ds.map(t => hang(t, true)).join('')}
-<section class="trong"><h2>Nghe khi không có mạng</h2><ol><li>Thêm trang này vào màn hình chính. Trên iPhone: mở bằng Safari, bấm Chia sẻ, chọn Thêm vào MH chính. Trên Android: mở bằng Chrome, bấm menu, chọn Thêm vào màn hình chính.</li><li>Mở trang từ biểu tượng vừa thêm, rồi tải tập muốn nghe.</li><li>Khi tập ghi đã tải, bạn có thể tắt mạng và nghe bình thường.</li></ol></section>${GHI}`];
+    return ['Đã tải về', `<h1>Đã tải về</h1><p class="khoi">${ds.length ? `${ds.length} tập, ${mb(ds.reduce((s, t) => s + t.bytes, 0))} trên máy này` : 'Chưa có tập nào trên máy này. Bấm mũi tên cạnh tên tập để tải, hoặc tải hết một lần.'}</p><div class="lam" style="margin:14px 0 10px"><button class="vien" data-taihet="0"></button><button class="vien" data-lenh="cach">Cách tải về điện thoại</button></div>${ds.map(t => hang(t, true)).join('')}${GHI}`];
   }
 };
 function ketQua() {
@@ -283,7 +291,7 @@ function di() {
   if (doi) { scrollTo(0, bam ? 0 : cuon[h] || 0); if (sau && k !== 'tim') $('xem').focus({ preventScroll: true }) }
   bam = false;
 }
-addEventListener('hashchange', di);
+addEventListener('hashchange', () => { if ($('cach').open) $('cach').close(); di() });
 
 /* ---- Cập nhật trạng thái ---- */
 function capNhat() {
@@ -369,7 +377,9 @@ const moTo = b => { $('to').inert = !b; khoa(b); if (b) $('to').scrollTop = 0; $
 $('mo').onclick = () => { if (matchMedia('(min-width:1320px)').matches) { bam = duong !== '#/tap/' + nay.id; location.hash = '#/tap/' + nay.id } else { history.pushState({ to: 1 }, ''); moTo(true) } };
 addEventListener('popstate', () => { if (!$('to').inert) moTo(false) });
 const toi = b => { $('dem').hidden = !b; khoa(b || !$('to').inert); if (b) $('demthoat').focus() };
-const LENH = { choi: () => a.paused ? choi() : a.pause(), lui: () => nhay(luc() - 15), toi: () => nhay(luc() + 30), cham: () => datToc(toc - .05), nhanh: () => datToc(toc + .05), dong: () => history.back(), ngu: () => toi(true), thoat: () => toi(false) };
+const LENH = { choi: () => a.paused ? choi() : a.pause(), lui: () => nhay(luc() - 15), toi: () => nhay(luc() + 30), cham: () => datToc(toc - .05), nhanh: () => datToc(toc + .05), dong: () => history.back(), ngu: () => toi(true), thoat: () => toi(false), cach: () => $('cach').showModal(), dongcach: () => $('cach').close() };
+if (/Android/i.test(navigator.userAgent)) $('cachhai').append($('cachhai').firstElementChild);
+$('cach').onclick = e => { if (e.target === $('cach')) $('cach').close() };
 
 document.addEventListener('click', e => {
   const l = e.target.closest('a[href^="#"]');
