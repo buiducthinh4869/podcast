@@ -2,44 +2,44 @@
 // chuong: [giây bắt đầu, tên phần]. bytes: dung lượng file mp3.
 const TAP = [
 {
-  id: '01', hinh: 'cay', ten: 'Trồng cây cho người chưa ra đời', file: 'audio/01-trong-cay.mp3', giay: 1360, bytes: 16318392,
+  id: '01', hinh: 'cay', ten: 'Trồng cây cho người chưa ra đời', file: 'audio/01-trong-cay.mp3?v=2', giay: 1361, bytes: 16332499,
   cauhoi: 'Nếu tất cả rồi thành cát bụi, vì sao ta vẫn hy sinh cho người mình sẽ không bao giờ gặp?',
   tomtat: [
     'Tập này đi từ câu nói hay bị hiểu lầm của Keynes, rằng về dài hạn tất cả chúng ta đều chết, đến bài toán tiết kiệm mà Frank Ramsey viết năm 25 tuổi. Cả hai cùng hỏi một điều: ta nợ gì những thế hệ sau?',
     'Câu trả lời xoay quanh tỷ lệ chiết khấu. Với thiệt hại một triệu đồng sau 100 năm, mức 4% nói hôm nay chỉ nên bỏ ra khoảng 20 nghìn để ngăn, còn mức 1,4% nói khoảng 250 nghìn. Đó là một phần lớn của bất đồng giữa Stern và Nordhaus về khí hậu.',
     'Phần sau nói về sự không chắc chắn (Weitzman), về việc người đời sau cho cuộc sống hôm nay một ý nghĩa (Scheffler), và về lời hứa ngầm giữa các thế hệ (Samuelson, Diamond).'],
   ynho: ['Giảm giá tương lai vì thiếu kiên nhẫn khác với giảm giá vì con cháu sẽ giàu hơn.', 'Khi không chắc về tỷ lệ chiết khấu, tương lai rất xa nên được tính với mức gần thấp nhất.', 'Tiết kiệm quá nhiều cũng có thể làm mọi thế hệ thiệt đi.'],
-  chuong: [[0,'Mở đầu'],[60,'Câu nói bị hiểu lầm'],[219,'Chàng trai hai mươi lăm tuổi'],[454,'Con số nhỏ có sức nặng lớn'],[594,'Hai người đàn ông và một hành tinh'],[802,'Khi ta không biết'],[902,'Thứ người đời sau cho ta'],[1027,'Lời hứa giữa các thế hệ'],[1189,'Dòng sông và cái cây']]
+  chuong: [[0,'Mở đầu'],[61,'Câu nói bị hiểu lầm'],[220,'Chàng trai hai mươi lăm tuổi'],[458,'Con số nhỏ có sức nặng lớn'],[603,'Hai người đàn ông và một hành tinh'],[807,'Khi ta không biết'],[913,'Thứ người đời sau cho ta'],[1037,'Lời hứa giữa các thế hệ'],[1196,'Dòng sông và cái cây']]
 },
 {
-  id: '02', hinh: 'nha', ten: 'Vì sao có nước giàu, nước nghèo', file: 'audio/02-nuoc-giau-nuoc-ngheo.mp3', giay: 1828, bytes: 21936391,
+  id: '02', hinh: 'nha', ten: 'Vì sao có nước giàu, nước nghèo', file: 'audio/02-nuoc-giau-nuoc-ngheo.mp3?v=2', giay: 1748, bytes: 20976861,
   cauhoi: 'Điều gì khiến một xã hội khá lên, không phải trong một năm, mà trong cả trăm năm?',
   tomtat: [
     'Bắt đầu từ xưởng đinh ghim của Adam Smith và chiếc bẫy Malthus, tập này đi tìm nguồn gốc của tăng trưởng dài hạn. Solow cho thấy riêng máy móc không đủ. Romer chỉ ra rằng ý tưởng không vơi đi khi được chia sẻ. Mokyr, Aghion và Howitt giải thích vì sao tăng trưởng có thể không dừng lại, và ai phải trả giá cho cái mới.',
     'Nửa sau hỏi vì sao có nơi bị bỏ lại. Acemoglu, Johnson và Robinson trả lời bằng thể chế, còn Albouy và những người khác nghi ngờ bằng chứng ấy.',
     'Rồi câu chuyện trở về Việt Nam: đường ranh cũ giữa Đại Việt và Khmer, khoán hộ và Đổi mới, trước khi kết bằng câu hỏi liệu ý tưởng có đang cạn dần.'],
   ynho: ['Chênh một phần trăm tăng trưởng mỗi năm, sau 100 năm, là khoảng cách rất lớn.', 'Bằng chứng ủng hộ vai trò của thể chế, nhưng không cho phép nói thể chế là tất cả.', 'Ở Việt Nam, thói quen làm việc chung của làng xã còn để lại dấu vết sau nhiều thế kỷ.'],
-  chuong: [[0,'Mở đầu'],[87,'Xưởng đinh ghim'],[255,'Chiếc bẫy cũ'],[377,'Phép màu của những con số nhỏ'],[472,'Điều còn sót lại của Solow'],[638,'Thứ không vơi đi khi được chia sẻ'],[797,'Biết rằng, và biết vì sao'],[952,'Cơn gió phá hủy'],[1051,'Hàng rào ở Nogales'],[1193,'Nghi ngờ một câu chuyện đẹp'],[1281,'Một đường ranh giới ở Việt Nam'],[1383,'Khoán hộ và Đổi mới'],[1516,'Ý tưởng có cạn không?'],[1640,'Điều nằm bên dưới sự giàu có']]
+  chuong: [[0,'Mở đầu'],[88,'Xưởng đinh ghim'],[245,'Chiếc bẫy cũ'],[361,'Phép màu của những con số nhỏ'],[454,'Điều còn sót lại của Solow'],[616,'Thứ không vơi đi khi được chia sẻ'],[771,'Biết rằng, và biết vì sao'],[919,'Cơn gió phá hủy'],[1015,'Hàng rào ở Nogales'],[1156,'Nghi ngờ một câu chuyện đẹp'],[1243,'Một đường ranh giới ở Việt Nam'],[1340,'Khoán hộ và Đổi mới'],[1454,'Ý tưởng có cạn không?'],[1566,'Điều nằm bên dưới sự giàu có']]
 },
 {
-  id: '03', hinh: 'xu', ten: 'Làm sao ta biết điều gì gây ra điều gì', file: 'audio/03-dieu-gi-gay-ra-dieu-gi.mp3', giay: 1782, bytes: 21388769,
+  id: '03', hinh: 'xu', ten: 'Làm sao ta biết điều gì gây ra điều gì', file: 'audio/03-dieu-gi-gay-ra-dieu-gi.mp3?v=2', giay: 1740, bytes: 20884083,
   cauhoi: 'Ta chỉ sống được một cuộc đời. Vậy làm sao biết điều gì đã thật sự thay đổi nó?',
   tomtat: [
     'Đây là câu chuyện về cuộc cách mạng độ tin cậy trong kinh tế học. Vấn đề gốc là ta không bao giờ thấy được cuộc đời không được sống, nên mọi phép so sánh đều có thể đánh lừa ta. John Snow và Fisher đã tìm ra lối đi từ rất sớm, còn Leamer và LaLonde cho thấy ngành kinh tế từng lạc đường ra sao.',
     'Lối thoát là đi tìm những đồng xu mà cuộc đời đã tung sẵn: lá thăm nhập ngũ của Angrist, lương tối thiểu của Card và Krueger, điểm chuẩn đại học. Banerjee, Duflo và Kremer thì tự tung đồng xu bằng thí nghiệm thực địa.',
     'Phần cuối dành cho phản biện: công cụ yếu, tranh luận về Mariel, và lời nhắc của Deaton và Heckman rằng biết điều gì hiệu quả chưa phải là biết vì sao.'],
   ynho: ['Ba câu hỏi nên mang theo: so với cái gì, ai đã chọn, và điều gì sẽ khiến mình đổi ý.', 'Mỗi con số ước lượng đều có một địa chỉ: nó chỉ đúng cho một nhóm người nhất định.', 'Cùng một bộ số liệu, các nhóm phân tích thành thật vẫn có thể ra kết luận khác nhau.'],
-  chuong: [[0,'Mở đầu'],[71,'Cuộc đời không được sống'],[203,'Cái máy bơm và dòng sông'],[329,'Bà pha trà và đồng xu'],[454,'Căn hầm của các nhà kinh tế lượng'],[611,'Đi tìm đồng xu'],[789,'Hai bên một dòng sông'],[929,'Một phần mười điểm'],[1033,'Khi các nhà kinh tế tự tung đồng xu'],[1160,'Cách mạng cũng cần được nghi ngờ'],[1318,'Biết hiệu quả, chưa phải biết vì sao'],[1449,'Những ngôi trường ở Indonesia'],[1615,'Sự khiêm nhường có phương pháp']]
+  chuong: [[0,'Mở đầu'],[70,'Cuộc đời không được sống'],[202,'Cái máy bơm và dòng sông'],[326,'Bà pha trà và đồng xu'],[446,'Căn hầm của các nhà kinh tế lượng'],[597,'Đi tìm đồng xu'],[759,'Hai bên một dòng sông'],[901,'Một phần mười điểm'],[996,'Khi các nhà kinh tế tự tung đồng xu'],[1122,'Cách mạng cũng cần được nghi ngờ'],[1276,'Biết hiệu quả, chưa phải biết vì sao'],[1413,'Những ngôi trường ở Indonesia'],[1571,'Sự khiêm nhường có phương pháp']]
 },
 {
-  id: '04', hinh: 'toan', ten: 'Vì sao kinh tế học cần đến toán học', file: 'audio/04-toan-hoc.mp3', giay: 1707, bytes: 20482213,
+  id: '04', hinh: 'toan', ten: 'Vì sao kinh tế học cần đến toán học', file: 'audio/04-toan-hoc.mp3?v=2', giay: 1675, bytes: 20098527,
   cauhoi: 'Toán học cho kinh tế học nhìn thấy điều gì, và khiến nó không nhìn thấy điều gì?',
   tomtat: [
     'Tập này là một phiên tòa không có thẩm phán. Hai bên lần lượt đưa lý lẽ, còn bạn ngồi ghế bồi thẩm. Nhân chứng mở màn là Alfred Marshall, người giỏi toán, nhưng khuyên học trò làm toán xong thì dịch ra lời, rồi đốt phần toán đi.',
     'Bên bênh vực cho rằng toán buộc ta khai ra giả định, và đưa ta đến những nơi trực giác không ngờ tới: định lý bất khả thi của Arrow, bàn cờ của Schelling, bài toán ghép đôi của Gale và Shapley về sau giúp ghép thận cho người bệnh.',
     'Bên nghi ngờ nhắc đến mê cung ký hiệu mà Keynes phê phán, vẻ ngoài toán học theo cách gọi của Romer, sự giả vờ hiểu biết theo Hayek, những đồng cỏ chung của Ostrom, và công thức từng làm Phố Wall yên tâm trước năm 2008. Kết luận được để lại cho người nghe.'],
   ynho: ['Lời nói có thể đổi nghĩa giữa chừng mà ta không hay. Ký hiệu thì khó hơn.', 'Một định lý đúng về một thế giới không có thật vẫn là định lý đúng, nhưng chính sách được áp dụng cho thế giới này.', 'Chặt chẽ và ký hiệu không phải là một.'],
-  chuong: [[0,'Mở đầu'],[51,'Người đốt những trang toán'],[153,'Khi lời nói đi vòng tròn'],[277,'Điều mà trực giác không ngờ tới'],[451,'Những đồng xu trên bàn cờ'],[548,'Khi định lý cứu người'],[679,'Tấm màn bằng ký hiệu'],[824,'Những gì không chịu nằm vào phương trình'],[979,'Vẻ đẹp và sự thật'],[1127,'Tấm bản đồ châu Phi'],[1250,'Bản đồ to bằng cả đế chế'],[1396,'Con số ba phần trăm'],[1501,'Lời cuối của hai bên'],[1601,'Ghế bồi thẩm']]
+  chuong: [[0,'Mở đầu'],[56,'Người đốt những trang toán'],[155,'Khi lời nói đi vòng tròn'],[275,'Điều mà trực giác không ngờ tới'],[442,'Những đồng xu trên bàn cờ'],[541,'Khi định lý cứu người'],[670,'Tấm màn bằng ký hiệu'],[808,'Những gì không chịu nằm vào phương trình'],[965,'Vẻ đẹp và sự thật'],[1107,'Tấm bản đồ châu Phi'],[1226,'Bản đồ to bằng cả đế chế'],[1374,'Con số ba phần trăm'],[1471,'Lời cuối của hai bên'],[1568,'Ghế bồi thẩm']]
 },
 {
   id: '05', hinh: 'tau', ten: 'Dân chủ từ đâu đến, và có làm nước giàu lên không?', file: 'audio/05-dan-chu.mp3?v=2', giay: 1651, bytes: 19808588,
