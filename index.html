@@ -5,8 +5,8 @@
 <meta name="description" content="Podcast tiếng Việt kể chậm về những câu hỏi lớn của kinh tế học. Tải về để nghe khi không có mạng.">
 <meta property="og:title" content="Kinh tế học trước giờ ngủ"><meta property="og:description" content="Podcast tiếng Việt kể chậm về những câu hỏi lớn của kinh tế học."><meta property="og:image" content="https://buiducthinh4869.github.io/podcast/anh-bia.png"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#100c33">
-<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/icon-180.png"><link rel="icon" href="icons/icon-192.png">
-<meta name="apple-mobile-web-app-title" content="Trước giờ ngủ">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/trang-180.png"><link rel="icon" href="icons/trang-192.png">
+<meta name="apple-mobile-web-app-title" content="Ngủ cùng Economics">
 <style>
 @font-face{font-family:BVP;font-weight:400;src:url(fonts/latin-400.woff2)}
 @font-face{font-family:BVP;font-weight:600;src:url(fonts/latin-600.woff2)}
@@ -350,7 +350,7 @@ async function chon(t, phat, tu) {
     if (url) URL.revokeObjectURL(url); url = src.startsWith('blob:') ? src : null;
     a.src = src; a.defaultPlaybackRate = a.playbackRate = toc;
     a.addEventListener('loadedmetadata', () => { if (nay === t) a.currentTime = v }, { once: true });
-    if ('mediaSession' in navigator) navigator.mediaSession.metadata = new MediaMetadata({ title: t.ten, artist: 'Kinh tế học trước giờ ngủ', artwork: [{ src: 'icons/icon-512.png', sizes: '512x512', type: 'image/png' }] });
+    if ('mediaSession' in navigator) navigator.mediaSession.metadata = new MediaMetadata({ title: t.ten, artist: 'Kinh tế học trước giờ ngủ', artwork: [{ src: 'icons/trang-512.png', sizes: '512x512', type: 'image/png' }] });
   } else if (tu != null) nhay(tu);
   if (phat) choi(); capNhat();
 }
