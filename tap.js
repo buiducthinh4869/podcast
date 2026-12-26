@@ -60,5 +60,15 @@ const TAP = [
     'Bên còn đọc đáp lại bằng quan hệ quyền lực nơi làm việc theo cách nhìn của Bowles, phần thu nhập của người lao động đang giảm ở nhiều nước, ảnh hưởng đến Schumpeter, và cảm giác tha hóa. Tập này cũng nói về nghiên cứu cho rằng danh tiếng của Marx nhờ Cách mạng Nga, và những người phản bác nghiên cứu ấy.'],
   ynho: ['Đọc một tác giả không có nghĩa là tin theo tác giả ấy.', 'Người chủ mua thời gian của người thợ, chứ không mua được sự chăm chỉ. Điều này nay đã có trong các mô hình kinh tế.', 'Một lý thuyết mà không gì bác bỏ được thì không mạnh hơn, chỉ là không kiểm tra được.'],
   chuong: [[0,'Mở đầu'],[72,'Người đàn ông ở phòng đọc'],[159,'Những gì ông nhìn thấy'],[261,'Chiếc ghế gỗ'],[371,'Chai rượu trong hầm'],[515,'Những lời tiên đoán'],[631,'Cái bóng của thế kỷ hai mươi'],[791,'Người ta mua thời gian, chứ không mua công sức'],[937,'Máy móc và những người khổng lồ'],[1098,'Ai đang đọc Marx?'],[1226,'Những thứ không đo bằng tiền'],[1331,'Vì sao phải đọc người mình không đồng ý'],[1434,'Phòng đọc lúc sắp đóng cửa']]
+},
+{
+  id: '07', hinh: 'gio', ten: 'Vì sao ta giàu hơn mà vẫn bận?', file: 'audio/07-ban-ron.mp3', giay: 1787, bytes: 21441775,
+  cauhoi: 'Nếu ngày mai có thêm một giờ, bạn sẽ dùng nó cho ai?',
+  tomtat: [
+    'Năm 1930, Keynes đoán rằng một trăm năm sau, con cháu chỉ cần làm khoảng 15 giờ mỗi tuần. Về mức sống, ông đoán khá đúng. Về giờ làm thì chưa. Tập này mở lại lời tiên đoán ấy, và ghé nhà máy Kellogg, nơi ngày làm sáu giờ từng có thật.',
+    'Nhiều phía lần lượt lên tiếng. Becker và Rayo cho rằng ta tự chọn có thêm thay vì nghỉ thêm. Người khác nói về cuộc đua với hàng xóm. Benjamin Friedman nhìn vào cách chia chiếc bánh. Câu chuyện làng Marienthal thì hỏi công việc cho ta những gì ngoài tiền.',
+    'Rồi đến những người đếm lại thời gian: Ramey và Francis, Aguiar và Hurst, và một phép tính cho thấy Keynes có thể không sai nhiều như ta tưởng. Tập này cũng so sánh Mỹ với châu Âu, nhìn sang các nước nghèo và Việt Nam, rồi trở về với hũ mứt của ngày mai.'],
+  ynho: ['Lương tăng khiến ta đủ tiền để nghỉ, nhưng cũng làm mỗi giờ nghỉ trở nên đắt hơn.', 'Nghỉ ngơi đáng giá hơn khi người khác cùng nghỉ, nên một người khó tự dừng lại một mình.', 'Trước khi hỏi con số là bao nhiêu, hãy hỏi con số ấy đang đếm cái gì.'],
+  chuong: [[0,'Mở đầu'],[66,'Bức thư gửi một trăm năm sau'],[201,'Nửa đoán đúng'],[330,'Nhà máy có ngày làm sáu giờ'],[483,'Bên cho rằng ta tự chọn'],[622,'Cuộc đua với người bên cạnh'],[785,'Chiếc bánh không chia đều'],[938,'Khi công việc là một phần của ta'],[1094,'Những giờ không ai trả lương'],[1257,'Hai bờ đại dương'],[1394,'Nhìn từ nơi chưa giàu'],[1507,'Hũ mứt của ngày mai'],[1633,'Buổi chiều năm 2030']]
 }
 ];

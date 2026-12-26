@@ -20,6 +20,7 @@
 :root{color-scheme:light dark;--nen:light-dark(#fff,#131217);--chu:light-dark(#17141f,#f4f1ea);--nhat:light-dark(#5b5766,#aaa5b3);--ke:light-dark(#17141f,#3a3743);--nut:light-dark(#efedf2,#26242c)}
 .m-cay{--n:#0c6b49;--c:#fff8e4;--k:#ffd02e;--kn:#0a2c20;--o:#ffffff22}
 .m-nha{--n:#ffc21c;--c:#1b1230;--k:#1b1230;--kn:#ffc21c;--o:#1b12301c}
+.m-gio{--n:#38cfc6;--c:#0c2340;--k:#0c2340;--kn:#ffd02e;--o:#ffffff6b}
 .m-sach{--n:#ffa0bd;--c:#2a1030;--k:#2a1030;--kn:#ffa0bd;--o:#ffffff80}
 .m-tau{--n:#6d2fd0;--c:#fff3dc;--k:#ffd02e;--kn:#2a1266;--o:#1b0b4752}
 .m-toan{--n:#e8452c;--c:#fff3dc;--k:#2a0f2e;--kn:#ffd02e;--o:#2a0f2e38}
@@ -153,7 +154,7 @@ const $ = i => document.getElementById(i), a = $('a'), KHO = 'audio-v1';
 const nho = { doc(k, d) { try { return JSON.parse(localStorage.getItem('pc-' + k)) ?? d } catch { return d } }, ghi(k, v) { try { localStorage.setItem('pc-' + k, JSON.stringify(v)) } catch {} } };
 const gio = s => { s = Math.max(0, Math.floor(s)); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0') };
 const HINH = TRANH;
-const CHU = { cay: ['Trồng cây', 'cho người', 'chưa ra đời'], nha: ['Vì sao có', 'nước giàu,', 'nước nghèo'], sach: ['Vì sao người', 'không theo Marx', 'vẫn đọc Marx'], tau: ['Dân chủ từ đâu', 'đến, và có làm', 'nước giàu lên?'], toan: ['Vì sao kinh tế học', 'cần đến', 'toán học'], xu: ['Làm sao ta biết', 'điều gì gây ra', 'điều gì'] };
+const CHU = { gio: ['Vì sao ta', 'giàu hơn mà', 'vẫn bận?'], cay: ['Trồng cây', 'cho người', 'chưa ra đời'], nha: ['Vì sao có', 'nước giàu,', 'nước nghèo'], sach: ['Vì sao người', 'không theo Marx', 'vẫn đọc Marx'], tau: ['Dân chủ từ đâu', 'đến, và có làm', 'nước giàu lên?'], toan: ['Vì sao kinh tế học', 'cần đến', 'toán học'], xu: ['Làm sao ta biết', 'điều gì gây ra', 'điều gì'] };
 const tranh = h => `<svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMax meet">${HINH[h]}</svg>`;
 const bia = (h, so) => { const x = h === 'xu' || h === 'toan' || h === 'tau' || h === 'sach'; return `<svg viewBox="0 0 600 600"><g transform="translate(${h === 'sach' ? 318 : h === 'toan' ? 240 : x ? 262 : 306} ${h === 'sach' ? 333 : x ? 284 : 316}) scale(${h === 'sach' ? .66 : x ? .79 : .7})">${h === 'sach' ? HINH[h].replace('M200-400V-2', 'M200-12V-2') : HINH[h]}</g><g font-family="Anton,Impact,sans-serif" font-weight="400" font-size="${h === 'toan' ? 72 : x ? 78 : 90}" fill="var(--c)">${CHU[h].map((d, i) => `<text x="34" y="${112 + i * (x ? 98 : 108)}">${d.toUpperCase()}</text>`).join('')}</g><text x="36" y="589" font-family="BVP" font-weight="600" font-size="20" fill="#fff">Tập ${+so}</text></svg>` };
 const PHAT = '<svg viewBox="0 0 34 34" fill="currentColor"><path d="M11 6.500v21l17-10.500z"/></svg>', DUNG = '<svg viewBox="0 0 34 34" fill="currentColor"><path d="M9 7h6v20H9zM19 7h6v20h-6z"/></svg>';
