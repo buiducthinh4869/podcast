@@ -157,7 +157,7 @@ const CHU = { cay: ['Trồng cây', 'cho người', 'chưa ra đời'], nha: ['V
 const tranh = h => `<svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMax meet">${HINH[h]}</svg>`;
 const bia = (h, so) => { const x = h === 'xu' || h === 'toan' || h === 'tau' || h === 'sach'; return `<svg viewBox="0 0 600 600"><g transform="translate(${h === 'sach' ? 318 : h === 'toan' ? 240 : x ? 262 : 306} ${h === 'sach' ? 333 : x ? 284 : 316}) scale(${h === 'sach' ? .66 : x ? .79 : .7})">${h === 'sach' ? HINH[h].replace('M200-400V-2', 'M200-12V-2') : HINH[h]}</g><g font-family="Anton,Impact,sans-serif" font-weight="400" font-size="${h === 'toan' ? 72 : x ? 78 : 90}" fill="var(--c)">${CHU[h].map((d, i) => `<text x="34" y="${112 + i * (x ? 98 : 108)}">${d.toUpperCase()}</text>`).join('')}</g><text x="36" y="589" font-family="BVP" font-weight="600" font-size="20" fill="#fff">Tập ${+so}</text></svg>` };
 const PHAT = '<svg viewBox="0 0 34 34" fill="currentColor"><path d="M11 6.500v21l17-10.500z"/></svg>', DUNG = '<svg viewBox="0 0 34 34" fill="currentColor"><path d="M9 7h6v20H9zM19 7h6v20h-6z"/></svg>';
-let nay = null, url = null, daTai = new Set(), dangTai = {}, toc = nho.doc('toc', 1), henLuc = 0, henT = 0, luot = 0;
+let nay = null, url = null, daTai = new Set(), banCu = new Set(), dangTai = {}, toc = nho.doc('toc', 1), henLuc = 0, henT = 0, luot = 0;
 const vitri = nho.doc('vitri', {});
 const mb = b => Math.round(b / 1048576) + ' MB';
 
@@ -171,7 +171,7 @@ function veDs() {
     const el = $('tap-' + t.id), v = vitri[t.id] || 0, p = dangTai[t.id], xong = daTai.has(t.id);
     el.querySelector('[data-tt]').innerHTML = Math.round(t.giay / 60) + ' phút' + (v > 5 ? ', còn ' + Math.max(1, Math.round((t.giay - v) / 60)) + ' phút' : '') + (xong ? ', <b>đã tải</b>' : '');
     el.querySelector('[data-chu]').textContent = nay === t && !a.paused ? 'Tạm dừng' : v > 5 ? 'Nghe tiếp' : 'Nghe';
-    el.querySelector('[data-tai]').textContent = p != null ? `Đang tải ${p}%` : xong ? 'Xóa bản tải' : `Tải về (${mb(t.bytes)})`;
+    el.querySelector('[data-tai]').textContent = p != null ? `Đang tải ${p}%` : xong ? 'Xóa bản tải' : `${banCu.has(t.id) ? 'Tải bản mới' : 'Tải về'} (${mb(t.bytes)})`;
   }
   const con = TAP.filter(t => !daTai.has(t.id));
   $('tatca').hidden = !con.length || Object.keys(dangTai).length > 0;
@@ -190,11 +190,12 @@ async function tai(t) {
       const p = Math.min(99, Math.floor(n / t.bytes * 100)); if (p !== dangTai[t.id]) { dangTai[t.id] = p; veDs() } }
     const c = await caches.open(KHO);
     await c.put(t.file, new Response(new Blob(ds, { type: 'audio/mpeg' }), { headers: { 'Content-Type': 'audio/mpeg' } }));
-    daTai.add(t.id);
+    daTai.add(t.id); banCu.delete(t.id);
+    for (const k of await c.keys()) if (new URL(k.url).pathname === new URL(t.file, location.href).pathname && k.url !== new URL(t.file, location.href).href) await c.delete(k);
   } catch (e) { baoLoi(e?.name === 'QuotaExceededError' ? 'Máy không đủ chỗ để lưu tập này.' : `Chưa tải được "${t.ten}". Kiểm tra mạng rồi thử lại.`) }
   delete dangTai[t.id]; veDs();
 }
-async function xoa(t) { try { await (await caches.open(KHO)).delete(t.file) } catch {} daTai.delete(t.id); veDs() }
+async function xoa(t) { try { await (await caches.open(KHO)).delete(t.file, { ignoreSearch: true }) } catch {} daTai.delete(t.id); veDs() }
 
 async function chon(t, phat, tu) {
   const l = ++luot;
@@ -206,7 +207,7 @@ async function chon(t, phat, tu) {
     $('keo').max = t.giay;
     const v = tu ?? vitri[t.id] ?? 0; ve(v);
     let src = t.file;
-    try { const r = await (await caches.open(KHO)).match(t.file); if (r) src = URL.createObjectURL(await r.blob()) } catch {}
+    try { const c = await caches.open(KHO), r = await c.match(t.file) || (!navigator.onLine && await c.match(t.file, { ignoreSearch: true })); if (r) src = URL.createObjectURL(await r.blob()) } catch {}
     if (l !== luot) return;
     if (url) URL.revokeObjectURL(url); url = src.startsWith('blob:') ? src : null;
     a.src = src; a.defaultPlaybackRate = a.playbackRate = toc;
@@ -257,7 +258,7 @@ if ('mediaSession' in navigator) for (const [k, f] of [['play', choi], ['pause',
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
 
 (async () => {
-  try { const c = await caches.open(KHO); for (const t of TAP) if (await c.match(t.file)) daTai.add(t.id) } catch {}
+  try { const c = await caches.open(KHO); for (const t of TAP) if (await c.match(t.file)) daTai.add(t.id); else if (await c.match(t.file, { ignoreSearch: true })) banCu.add(t.id) } catch {}
   datToc(toc); nutPhat(); chon(TAP.find(t => t.id === nho.doc('nay')) || TAP[TAP.length - 1], false);
 })();
 }

@@ -42,23 +42,23 @@ const TAP = [
   chuong: [[0,'Mở đầu'],[51,'Người đốt những trang toán'],[153,'Khi lời nói đi vòng tròn'],[277,'Điều mà trực giác không ngờ tới'],[451,'Những đồng xu trên bàn cờ'],[548,'Khi định lý cứu người'],[679,'Tấm màn bằng ký hiệu'],[824,'Những gì không chịu nằm vào phương trình'],[979,'Vẻ đẹp và sự thật'],[1127,'Tấm bản đồ châu Phi'],[1250,'Bản đồ to bằng cả đế chế'],[1396,'Con số ba phần trăm'],[1501,'Lời cuối của hai bên'],[1601,'Ghế bồi thẩm']]
 },
 {
-  id: '05', hinh: 'tau', ten: 'Dân chủ từ đâu đến, và có làm nước giàu lên không?', file: 'audio/05-dan-chu.mp3', giay: 1699, bytes: 20384744,
+  id: '05', hinh: 'tau', ten: 'Dân chủ từ đâu đến, và có làm nước giàu lên không?', file: 'audio/05-dan-chu.mp3?v=2', giay: 1651, bytes: 19808588,
   cauhoi: 'Hai nghìn năm tranh cãi, hàng trăm nghiên cứu. Bằng chứng thật sự nói gì, và mạnh đến đâu?',
   tomtat: [
     'Tập này đi như một nhà nghiên cứu: bằng chứng nói gì, mạnh đến đâu, và ai phản đối. Mở đầu là con tàu của Plato, rồi đến câu hỏi vì sao có nơi người cầm quyền phải hỏi ý dân. Stasavage nhìn vào những nhà nước còn yếu, Acemoglu và Robinson nhìn vào nỗi sợ cách mạng, Lizzeri và Persico nhìn vào nhu cầu có cống thoát nước.',
     'Về kinh tế, một bên ước lượng rằng chuyển sang dân chủ nâng thu nhập đầu người khoảng 20% sau chừng 25 năm. Bên kia, từ Barro đến nhóm của Vuletin, không thấy tác động ấy, và nhắc đến những nền kinh tế châu Á tăng trưởng nhanh khi quyền lực tập trung.',
     'Phần sau nói về vai trò của từng người lãnh đạo, ánh đèn đêm nhìn từ vệ tinh, tranh luận về nạn đói quanh Amartya Sen, và hai cuộc tổng hợp hàng trăm nghiên cứu. Trong tập này, dân chủ được dùng theo nghĩa hẹp mà các nhà nghiên cứu hay đo: bầu cử có cạnh tranh.'],
   ynho: ['Giàu và dân chủ hay đi cùng nhau, nhưng đi cùng nhau chưa phải là nguyên nhân.', 'Kinh tế ở nơi quyền lực tập trung phụ thuộc nhiều hơn vào từng người lãnh đạo, theo cả hai hướng.', 'Hãy dùng cùng một thước đo cho hệ thống mình thích và hệ thống mình không thích.'],
-  chuong: [[0,'Mở đầu'],[80,'Con tàu của Plato'],[181,'Khi nhà vua còn yếu'],[318,'Lời hứa không ai tin'],[473,'Giàu lên rồi mới dân chủ?'],[593,'Bên cho rằng dân chủ giúp tăng trưởng'],[773,'Bên nghi ngờ'],[941,'Người cầm lái giỏi và người cầm lái tồi'],[1060,'Ánh đèn nhìn từ vũ trụ'],[1165,'Nạn đói và tờ báo'],[1311,'Hai nghìn phép tính'],[1426,'Con nước đang rút'],[1551,'Đôi giày và người đi giày']]
+  chuong: [[0,'Mở đầu'],[81,'Con tàu của Plato'],[182,'Khi nhà vua còn yếu'],[314,'Lời hứa không ai tin'],[471,'Giàu lên rồi mới dân chủ?'],[588,'Bên cho rằng dân chủ giúp tăng trưởng'],[764,'Bên nghi ngờ'],[923,'Người cầm lái giỏi và người cầm lái tồi'],[1038,'Ánh đèn nhìn từ vũ trụ'],[1140,'Nạn đói và tờ báo'],[1279,'Hai nghìn phép tính'],[1385,'Con nước đang rút'],[1500,'Đôi giày và người đi giày']]
 },
 {
-  id: '06', hinh: 'sach', ten: 'Vì sao người không theo Marx vẫn đọc Marx', file: 'audio/06-doc-marx.mp3', giay: 1628, bytes: 19531150,
+  id: '06', hinh: 'sach', ten: 'Vì sao người không theo Marx vẫn đọc Marx', file: 'audio/06-doc-marx.mp3?v=2', giay: 1545, bytes: 18538706,
   cauhoi: 'Một người có thể sai trong câu trả lời, mà vẫn đúng trong câu hỏi hay không?',
   tomtat: [
     'Raymond Aron dành cả đời phê phán chủ nghĩa Marx, và cũng dành cả đời đọc Marx. Vì sao? Tập này bắt đầu ở phòng đọc Bảo tàng Anh, đi qua nước Anh thời công nghiệp hóa, rồi kể lý thuyết giá trị thặng dư bằng chuyện một người thợ mộc.',
     'Bên phê phán nói trước. Lý thuyết giá trị lao động không còn được kinh tế học chính thống sử dụng, nhiều dự đoán không thành, và lịch sử thế kỷ hai mươi để lại những câu hỏi nặng nề về trách nhiệm cũng như về kế hoạch hóa tập trung.',
     'Bên còn đọc đáp lại bằng quan hệ quyền lực nơi làm việc theo cách nhìn của Bowles, phần thu nhập của người lao động đang giảm ở nhiều nước, ảnh hưởng đến Schumpeter, và cảm giác tha hóa. Tập này cũng nói về nghiên cứu cho rằng danh tiếng của Marx nhờ Cách mạng Nga, và những người phản bác nghiên cứu ấy.'],
   ynho: ['Đọc một tác giả không có nghĩa là tin theo tác giả ấy.', 'Người chủ mua thời gian của người thợ, chứ không mua được sự chăm chỉ. Điều này nay đã có trong các mô hình kinh tế.', 'Một lý thuyết mà không gì bác bỏ được thì không mạnh hơn, chỉ là không kiểm tra được.'],
-  chuong: [[0,'Mở đầu'],[76,'Người đàn ông ở phòng đọc'],[171,'Những gì ông nhìn thấy'],[283,'Chiếc ghế gỗ'],[393,'Chai rượu trong hầm'],[542,'Những lời tiên đoán'],[662,'Cái bóng của thế kỷ hai mươi'],[834,'Người ta mua thời gian, chứ không mua công sức'],[986,'Máy móc và những người khổng lồ'],[1158,'Ai đang đọc Marx?'],[1294,'Những thứ không đo bằng tiền'],[1403,'Vì sao phải đọc người mình không đồng ý'],[1512,'Phòng đọc lúc sắp đóng cửa']]
+  chuong: [[0,'Mở đầu'],[72,'Người đàn ông ở phòng đọc'],[159,'Những gì ông nhìn thấy'],[261,'Chiếc ghế gỗ'],[371,'Chai rượu trong hầm'],[515,'Những lời tiên đoán'],[631,'Cái bóng của thế kỷ hai mươi'],[791,'Người ta mua thời gian, chứ không mua công sức'],[937,'Máy móc và những người khổng lồ'],[1098,'Ai đang đọc Marx?'],[1226,'Những thứ không đo bằng tiền'],[1331,'Vì sao phải đọc người mình không đồng ý'],[1434,'Phòng đọc lúc sắp đóng cửa']]
 }
 ];
