@@ -90,5 +90,15 @@ const TAP = [
     'Lant Pritchett nhắc đến tăng trưởng, Guido Imbens bênh vực thí nghiệm, Martin Ravallion kể trò ném phi tiêu. Cuối tập, các bên ngồi lại một bàn, và hóa ra Banerjee, Deaton và Duflo từng cùng đứng tên một nghiên cứu.'],
   ynho: ['Người khá giả không phải lúc nào cũng quyết định giỏi hơn. Họ thường chỉ phải quyết định ít hơn.', 'Biết điều gì có tác dụng là chưa đủ. Phải hiểu vì sao, thì mới biết nó có đi sang nơi khác được không.', 'Phần bất đồng về bằng chứng có thể thu hẹp nhờ dữ liệu. Phần bất đồng về giá trị thì không.'],
   chuong: [[0,'Mở đầu'],[65,'Chiếc ti vi trong ngôi làng xa'],[155,'Một đô la một ngày thì tiêu thế nào?'],[280,'Một cân đậu lăng'],[417,'Cách hỏi mới'],[584,'Người đàn ông giơ tay'],[684,'Một ca sinh nở, và những con gà'],[820,'Ai cho phép?'],[917,'Con voi trong phòng'],[1029,'Lời đáp'],[1160,'Thêm hai người bước vào'],[1290,'Một con bò, và một ngưỡng cửa'],[1413,'Nếu họ ngồi cùng một bàn'],[1553,'Tắt ti vi']]
+},
+{
+  id: 'n2', loat: 2, so: '2', hinh: 'luat', ten: 'Luật chơi, hay con muỗi?', file: 'audio/n2-luat-choi.mp3', giay: 1654, bytes: 19852206,
+  cauhoi: 'Acemoglu, Johnson và Robinson, Nobel 2024, giữa những lời phản bác cuốn Why Nations Fail.',
+  tomtat: [
+    'Vì sao có nước giàu, có nước nghèo? Ba nhà kinh tế nhận Nobel 2024 trả lời: vì luật chơi. Tập này bắt đầu ở ngọn núi bạc Potosí, nơi một chế độ lao dịch bãi bỏ từ năm 1812 vẫn để lại dấu vết trong chiều cao của trẻ em hôm nay.',
+    'Rồi hàng xóm gõ cửa. David Albouy soi từng dòng số liệu và tìm thấy bốn vị giám mục. Jeffrey Sachs nhắc đến sốt rét, than đá và những nước không có biển. Bill Gates viết bài chê sách. Glaeser và cộng sự hỏi người di cư mang theo luật pháp hay những cuốn vở. Yuen Yuen Ang nói về Trung Quốc và cả nước Mỹ thế kỷ 19.',
+    'Nhóm Acemoglu đáp trả từng người, nhiều khi rất gắt, và cũng có chỗ nhường. Cuối tập, tất cả ngồi lại một bàn: họ khác nhau về dữ liệu, về việc thích một chiếc chìa khóa hay cả chùm, và về điều ta có thể làm cho nước nghèo.'],
+  ynho: ['Luật chơi của một xã hội có thể sống lâu hơn cả những người đặt ra nó.', 'Một lý thuyết có mười bảy nguyên nhân thì giống một danh sách. Một lý thuyết chỉ có một nguyên nhân thì dễ chẩn đoán nhầm.', 'Để người khác cãi được mình, bằng cách công khai dữ liệu, cũng là một dạng can đảm.'],
+  chuong: [[0,'Mở đầu'],[75,'Ngọn núi bạc'],[169,'Hai chiếc hộp'],[259,'Những nấm mồ của người đi trước'],[357,'Bốn vị giám mục'],[520,'Đến đây, và không đi xa hơn'],[687,'Ông đã quên con muỗi'],[852,'Nhà tỷ phú viết bài điểm sách'],[976,'Họ mang theo cái gì trong hành lý?'],[1128,'Người khổng lồ không vừa chiếc hộp'],[1284,'Lá thư từ Peru'],[1379,'Nếu họ ngồi cùng một bàn'],[1509,'Đêm trước ngày nhận giải']]
 }
 ];
