@@ -80,5 +80,15 @@ const TAP = [
     'Tập này cũng nói về tiền trợ cấp ở Hàn Quốc, bài học nặng nề khi nhà nước ép người dân sinh nhiều hay sinh ít, và Việt Nam từ quy định hai con đến Luật Dân số 2025. Phần sâu nhất dành cho câu hỏi của Derek Parfit: một người chưa từng được sinh ra có mất gì không?'],
   ynho: ['Ý tưởng không vơi đi khi được chia sẻ, nhưng vẫn cần có người nghĩ ra.', 'Thế giới có bao nhiêu người và con số ấy thay đổi nhanh đến đâu là hai chuyện khác nhau.', 'Mức sinh thấp vừa là dấu vết của tự do, vừa có thể che đi nỗi buồn của những người muốn có con mà không thể.'],
   chuong: [[0,'Mở đầu'],[91,'Quả bom không nổ'],[221,'Con số 2,1'],[381,'Vì sao người ta sinh ít hơn?'],[542,'Hành tinh trống'],[699,'Bên không lo lắng'],[853,'Trái đất có nhẹ hơn không?'],[972,'Ai sẽ dắt ai qua đường?'],[1109,'Có mua được tiếng trẻ con không?'],[1246,'Mâm cơm của chúng ta'],[1391,'Người chưa từng được sinh ra'],[1568,'Tiếng trống ở sân trường']]
+},
+{
+  id: 'n1', loat: 2, so: '1', hinh: 'ngheo', ten: 'Người nghèo có chọn sai không?', file: 'audio/n1-nguoi-ngheo.mp3', giay: 1691, bytes: 20296088,
+  cauhoi: 'Banerjee và Duflo, Nobel 2019, đối diện Angus Deaton, Nobel 2015.',
+  tomtat: [
+    'Một người đàn ông ở Maroc không đủ ăn mà vẫn mua ti vi. Tập này đi từ câu chuyện ấy trong cuốn Poor Economics đến câu hỏi đã chia đôi những nhà nghiên cứu hàng đầu về cái nghèo: làm sao để biết điều gì thật sự giúp được người nghèo?',
+    'Banerjee và Duflo đem bốc thăm ngẫu nhiên vào các ngôi làng: túi đậu lăng cho trẻ đi tiêm, màn chống muỗi phát không, tín dụng vi mô. Deaton đáp rằng đó là một công cụ có ích, nhưng không phải tiêu chuẩn vàng, và hỏi ai cho phép người giàu làm thí nghiệm trên người nghèo.',
+    'Lant Pritchett nhắc đến tăng trưởng, Guido Imbens bênh vực thí nghiệm, Martin Ravallion kể trò ném phi tiêu. Cuối tập, các bên ngồi lại một bàn, và hóa ra Banerjee, Deaton và Duflo từng cùng đứng tên một nghiên cứu.'],
+  ynho: ['Người khá giả không phải lúc nào cũng quyết định giỏi hơn. Họ thường chỉ phải quyết định ít hơn.', 'Biết điều gì có tác dụng là chưa đủ. Phải hiểu vì sao, thì mới biết nó có đi sang nơi khác được không.', 'Phần bất đồng về bằng chứng có thể thu hẹp nhờ dữ liệu. Phần bất đồng về giá trị thì không.'],
+  chuong: [[0,'Mở đầu'],[65,'Chiếc ti vi trong ngôi làng xa'],[155,'Một đô la một ngày thì tiêu thế nào?'],[280,'Một cân đậu lăng'],[417,'Cách hỏi mới'],[584,'Người đàn ông giơ tay'],[684,'Một ca sinh nở, và những con gà'],[820,'Ai cho phép?'],[917,'Con voi trong phòng'],[1029,'Lời đáp'],[1160,'Thêm hai người bước vào'],[1290,'Một con bò, và một ngưỡng cửa'],[1413,'Nếu họ ngồi cùng một bàn'],[1553,'Tắt ti vi']]
 }
 ];
