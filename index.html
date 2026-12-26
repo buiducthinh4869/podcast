@@ -233,7 +233,7 @@ const biaL = l => `<span class="bia" style="--n:${l.nen}"><svg viewBox="0 0 600 
 const thuoc = l => TAP.filter(t => (t.loat || 1) === l.ma), loatCua = t => LOAT.find(l => l.ma === (t.loat || 1)), so = t => +(t.so || t.id), tim = i => TAP.find(t => t.id === i);
 const biaT = t => bia(t.hinh, t.so || t.id).replace('<svg ', '<svg aria-hidden="true" ');
 
-let nay = null, url = null, daTai = new Set(), banCu = new Set(), dangTai = {}, toc = nho.doc('toc', 1), henLuc = 0, henT = 0, luot = 0, xep = nho.doc('xep', 'dau'), phanNay = -1, loiT = 0, mo = null, san = null, tuDong = nho.doc('tudong', true);
+let nay = null, url = null, daTai = new Set(), banCu = new Set(), dangTai = {}, toc = nho.doc('toc', 1), henLuc = 0, henT = 0, luot = 0, xep = nho.doc('xep', 'dau'), phanNay = -1, loiT = 0, mo = null, san = null, tuDong = nho.doc('tudong', true), henHet = false;
 const vitri = nho.doc('vitri', {}), xong = new Set(nho.doc('xong', []));
 
 /* ---- Mảnh giao diện dùng lại ---- */
@@ -367,7 +367,7 @@ async function chuanBi() { const t = keTu(); if (!t || san?.t === t) return; boS
 function veKe() {
   if (!nay) return; const x = ke(-1), y = ke(1);
   for (const [n, t, c] of [['truoc', x, 'Tập trước'], ['sau', y, 'Tập sau']]) for (const e of $$(`[data-lenh=${n}]`)) { e.disabled = !t; e.title = t ? `${c}: ${t.ten}` : c; e.setAttribute('aria-label', e.title) }
-  $('tieptheo').textContent = !y ? 'Đây là tập cuối của loạt' : tuDong ? 'Tiếp theo: ' + y.ten : 'Hết tập thì dừng';
+  $('tieptheo').textContent = henHet ? 'Đang hẹn tắt khi hết tập này' : !y ? 'Đây là tập cuối của loạt' : tuDong ? 'Tiếp theo: ' + y.ten : 'Hết tập thì dừng';
   for (const e of $$('[data-lenh=tudong]')) { e.setAttribute('aria-checked', tuDong); e.title = 'Tự chuyển sang tập sau: ' + (tuDong ? 'bật' : 'tắt') }
 }
 function sangTap(n) { const t = ke(n); if (t) chon(t, true) }
@@ -387,9 +387,9 @@ function ve(s) {
 function danhDauPhan() { if (nay) for (const b of $$('[data-cua]')) { const d = b.dataset.cua === nay.id && +b.dataset.s === nay.chuong[phanNay]?.[0]; b.classList.toggle('day', d); d ? b.setAttribute('aria-current', 'true') : b.removeAttribute('aria-current') } }
 function datToc(v) { toc = Math.min(2, Math.max(.6, Math.round(v * 20) / 20)); a.defaultPlaybackRate = a.playbackRate = toc; nho.ghi('toc', toc);
   for (const e of $$('.toc output')) e.textContent = toc.toFixed(2).replace(/0$/, '').replace('.', ',') + '×'; for (const e of $$('[data-lenh=cham]')) e.disabled = toc <= .6; for (const e of $$('[data-lenh=nhanh]')) e.disabled = toc >= 2; if (nay) ve(luc()) }
-function veHen() { const c = henLuc ? 'Tắt sau ' + gio((henLuc - Date.now()) / 1000) : 'Hẹn giờ tắt'; $$('.hentxt').forEach(e => e.textContent = c); $$('#thanh .hen option:checked').forEach(o => { if (henLuc) o.textContent = c }) }
-function datHen(m) { clearInterval(henT); henLuc = m ? Date.now() + m * 60000 : 0; henHtml(); for (const e of $$('.hen')) e.value = m; if (m) henT = setInterval(kiemHen, 1000); veHen() }
-const henHtml = () => { for (const e of $$('.hen')) e.innerHTML = `<option value="0">${e.closest('#thanh') ? 'Hẹn giờ tắt' : 'Không hẹn'}</option>` + [10, 20, 30, 45].map(m => `<option value="${m}">Sau ${m} phút</option>`).join('') };
+function veHen() { const c = henHet ? 'Tắt khi hết tập' : henLuc ? 'Tắt sau ' + gio((henLuc - Date.now()) / 1000) : 'Hẹn giờ tắt'; $$('.hentxt').forEach(e => e.textContent = c); $$('#thanh .hen option:checked').forEach(o => { if (henLuc) o.textContent = c }) }
+function datHen(m) { clearInterval(henT); henHet = m === 'het'; if (henHet) boSan(); m = henHet ? m : +m; henLuc = m > 0 ? Date.now() + m * 60000 : 0; henHtml(); for (const e of $$('.hen')) e.value = m; if (henLuc) henT = setInterval(kiemHen, 1000); veHen(); veKe() }
+const henHtml = () => { for (const e of $$('.hen')) e.innerHTML = `<option value="0">${e.closest('#thanh') ? 'Hẹn giờ tắt' : 'Không hẹn'}</option>` + [10, 20, 30, 45].map(m => `<option value="${m}">Sau ${m} phút</option>`).join('') + '<option value="het">Khi hết tập này</option>' };
 function kiemHen() { if (!henLuc) return; if (Date.now() >= henLuc) { datHen(0); a.pause() } else veHen() }
 
 /* ---- Màn hình lớn và màn hình tối ---- */
@@ -421,7 +421,7 @@ document.addEventListener('click', e => {
   else if ('xep' in d) { xep = xep === 'dau' ? 'moi' : 'dau'; nho.ghi('xep', xep); di(); document.querySelector('[data-xep]').focus() }
 });
 document.addEventListener('input', e => { if (e.target.matches('.keo')) nhay(+e.target.value) });
-document.addEventListener('change', e => { if (e.target.matches('.hen')) datHen(+e.target.value) });
+document.addEventListener('change', e => { if (e.target.matches('.hen')) datHen(e.target.value) });
 addEventListener('keydown', e => {
   if (e.key === 'Escape') { if (!$('dem').hidden) toi(false); else if (!$('to').inert) history.back(); return }
   if (e.target.closest('input,select,button,a') || e.ctrlKey || e.metaKey || e.altKey || !nay) return;
@@ -438,9 +438,9 @@ $('day').innerHTML = DI.map(([h, i, c]) => `<a href="${h}">${i}${c}</a>`).join('
 $('ben').innerHTML = '<div class="ten">Kinh tế học<br>trước giờ ngủ</div>' + DI.map(([h, i, c]) => `<a class="di" href="${h}">${i}${c}</a>`).join('') + `<button class="di" data-lenh="cach">${I.hoi}Cách tải về điện thoại</button>` + '<h2>Các loạt bài</h2>' + LOAT.map(l => `<a class="l" href="#/loat/${l.ma}">${biaL(l)}<span>${l.ten}<small>${thuoc(l).length} tập</small></span></a>`).join('');
 henHtml();
 let luuLan = 0;
-a.ontimeupdate = () => { if (!nay || mo !== nay || !a.readyState) return; ve(a.currentTime); kiemHen(); if (tuDong && !a.paused && nay.giay - a.currentTime < 90) chuanBi(); if (Date.now() - luuLan > 4000) { luuLan = Date.now(); if (!a.paused) { luu(); capNhat() } } };
+a.ontimeupdate = () => { if (!nay || mo !== nay || !a.readyState) return; ve(a.currentTime); kiemHen(); if (tuDong && !henHet && !a.paused && nay.giay - a.currentTime < 90) chuanBi(); if (Date.now() - luuLan > 4000) { luuLan = Date.now(); if (!a.paused) { luu(); capNhat() } } };
 const nutPhat = () => { for (const e of $$('[data-lenh=choi]')) { e.innerHTML = a.paused ? PHAT : DUNG; e.setAttribute('aria-label', a.paused ? 'Phát' : 'Tạm dừng') } const c = $('canhphai').firstElementChild; if (c) c.textContent = a.paused ? 'Đang chọn' : 'Đang nghe'; capNhat() };
-a.onplay = () => { baoLoi(''); nutPhat() }; a.onpause = () => { luu(); nutPhat() }; a.onended = () => { luu(); const t = tuDong && mo === nay && keTu(); if (t) chon(t, true); else nutPhat() }; a.onerror = () => { if (a.getAttribute('src')) hong() };
+a.onplay = () => { baoLoi(''); nutPhat() }; a.onpause = () => { luu(); nutPhat() }; a.onended = () => { luu(); const t = tuDong && !henHet && mo === nay && keTu(); if (henHet) datHen(0); if (t) chon(t, true); else nutPhat() }; a.onerror = () => { if (a.getAttribute('src')) hong() };
 addEventListener('pagehide', luu); document.addEventListener('visibilitychange', () => { if (document.hidden) luu() });
 const mang = () => { if ($('mang')) $('mang').hidden = navigator.onLine }; addEventListener('online', mang); addEventListener('offline', mang);
 if ('mediaSession' in navigator) for (const [k, f] of [['play', choi], ['pause', () => a.pause()], ['seekbackward', LENH.lui], ['seekforward', LENH.toi], ['previoustrack', LENH.truoc], ['nexttrack', LENH.sau], ['seekto', d => nhay(d.seekTime)]]) try { navigator.mediaSession.setActionHandler(k, f) } catch {}
