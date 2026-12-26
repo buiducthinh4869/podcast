@@ -50,5 +50,15 @@ const TAP = [
     'Phần sau nói về vai trò của từng người lãnh đạo, ánh đèn đêm nhìn từ vệ tinh, tranh luận về nạn đói quanh Amartya Sen, và hai cuộc tổng hợp hàng trăm nghiên cứu. Trong tập này, dân chủ được dùng theo nghĩa hẹp mà các nhà nghiên cứu hay đo: bầu cử có cạnh tranh.'],
   ynho: ['Giàu và dân chủ hay đi cùng nhau, nhưng đi cùng nhau chưa phải là nguyên nhân.', 'Kinh tế ở nơi quyền lực tập trung phụ thuộc nhiều hơn vào từng người lãnh đạo, theo cả hai hướng.', 'Hãy dùng cùng một thước đo cho hệ thống mình thích và hệ thống mình không thích.'],
   chuong: [[0,'Mở đầu'],[80,'Con tàu của Plato'],[181,'Khi nhà vua còn yếu'],[318,'Lời hứa không ai tin'],[473,'Giàu lên rồi mới dân chủ?'],[593,'Bên cho rằng dân chủ giúp tăng trưởng'],[773,'Bên nghi ngờ'],[941,'Người cầm lái giỏi và người cầm lái tồi'],[1060,'Ánh đèn nhìn từ vũ trụ'],[1165,'Nạn đói và tờ báo'],[1311,'Hai nghìn phép tính'],[1426,'Con nước đang rút'],[1551,'Đôi giày và người đi giày']]
+},
+{
+  id: '06', hinh: 'sach', ten: 'Vì sao người không theo Marx vẫn đọc Marx', file: 'audio/06-doc-marx.mp3', giay: 1628, bytes: 19531150,
+  cauhoi: 'Một người có thể sai trong câu trả lời, mà vẫn đúng trong câu hỏi hay không?',
+  tomtat: [
+    'Raymond Aron dành cả đời phê phán chủ nghĩa Marx, và cũng dành cả đời đọc Marx. Vì sao? Tập này bắt đầu ở phòng đọc Bảo tàng Anh, đi qua nước Anh thời công nghiệp hóa, rồi kể lý thuyết giá trị thặng dư bằng chuyện một người thợ mộc.',
+    'Bên phê phán nói trước. Lý thuyết giá trị lao động không còn được kinh tế học chính thống sử dụng, nhiều dự đoán không thành, và lịch sử thế kỷ hai mươi để lại những câu hỏi nặng nề về trách nhiệm cũng như về kế hoạch hóa tập trung.',
+    'Bên còn đọc đáp lại bằng quan hệ quyền lực nơi làm việc theo cách nhìn của Bowles, phần thu nhập của người lao động đang giảm ở nhiều nước, ảnh hưởng đến Schumpeter, và cảm giác tha hóa. Tập này cũng nói về nghiên cứu cho rằng danh tiếng của Marx nhờ Cách mạng Nga, và những người phản bác nghiên cứu ấy.'],
+  ynho: ['Đọc một tác giả không có nghĩa là tin theo tác giả ấy.', 'Người chủ mua thời gian của người thợ, chứ không mua được sự chăm chỉ. Điều này nay đã có trong các mô hình kinh tế.', 'Một lý thuyết mà không gì bác bỏ được thì không mạnh hơn, chỉ là không kiểm tra được.'],
+  chuong: [[0,'Mở đầu'],[76,'Người đàn ông ở phòng đọc'],[171,'Những gì ông nhìn thấy'],[283,'Chiếc ghế gỗ'],[393,'Chai rượu trong hầm'],[542,'Những lời tiên đoán'],[662,'Cái bóng của thế kỷ hai mươi'],[834,'Người ta mua thời gian, chứ không mua công sức'],[986,'Máy móc và những người khổng lồ'],[1158,'Ai đang đọc Marx?'],[1294,'Những thứ không đo bằng tiền'],[1403,'Vì sao phải đọc người mình không đồng ý'],[1512,'Phòng đọc lúc sắp đóng cửa']]
 }
 ];
