@@ -299,6 +299,30 @@ ${lap(5, i => `<ellipse cx="222" cy="${370 - i * 8}" rx="17" ry="6" fill="#ffd02
 <g transform="translate(262 376)"><path d="M4 0q-8-26 20-27h34q18 2 18 27z" fill="#8c93a8"/><circle cx="74" cy="-15" r="13" fill="#8c93a8"/><path d="M64-23l1-13 9 7zM78-28l8-7 1 13z" fill="#8c93a8"/><path d="M68-14q3 3 5 0M77-14q3 3 5 0" stroke="#1b1433" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M74-9l2 2 2-2" stroke="#e0527a" stroke-width="2.500" fill="none"/><path d="M6-4q-16 2-16-10t10-10" stroke="#8c93a8" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M26-27q3 9 0 15M40-27q3 9 0 15" stroke="#6b7187" stroke-width="4" fill="none" stroke-linecap="round"/></g>`;
 }
 
+function nen() {
+  const nha = (x, y, m, n, den) => `<path d="M${x + 8} ${y}V${y - 62}H${x + 98}V${y}z" fill="${m}" stroke="#1b1433" stroke-width="3"/><path d="M${x - 6} ${y - 60}L${x + 53} ${y - 104}L${x + 112} ${y - 60}z" fill="${n}" stroke="#1b1433" stroke-width="4" stroke-linejoin="round"/><path d="M${x + 14} ${y - 70}h78M${x + 28} ${y - 81}h50" stroke="#1b1433" stroke-width="2" opacity=".45"/><path d="M${x + 42} ${y}V${y - 38}h22V${y}z" fill="#5b2f16" stroke="#1b1433" stroke-width="2.500"/>${[16, 72].map(k => `<path d="M${x + k} ${y - 46}h18v20h-18z" fill="${den}" stroke="#1b1433" stroke-width="2.500"/><path d="M${x + k + 9} ${y - 46}v20M${x + k} ${y - 36}h18" stroke="#1b1433" stroke-width="1.800"/>`).join('')}`;
+  const da = (x, y, h, hang) => lap(hang, j => lap(5, i => `<path d="M${x + i * 24 - (j % 2) * 8} ${y - (j + 1) * h}h24v${h}h-24z" fill="${['#d9a066', '#c98a4b', '#e0b27c'][(i + j * 2) % 3]}" stroke="#1b1433" stroke-width="2.200"/>`));
+  const song = (y, m, d) => `<path d="M203 ${y}${lap(8, () => 'q12.500-9 25 0')}V301H203z" fill="${m}" opacity="${d}"/>`;
+  return `<path d="M200 14A172 172 0 0 0 200 358Z" fill="#9bbf3b"/><path d="M200 14A172 172 0 0 1 200 358Z" fill="#8c2f1b"/>
+<path d="M200 14V300" stroke="#f6ead2" stroke-width="6"/>
+<circle cx="140" cy="78" r="27" fill="#ffd02e"/>${lap(12, i => `<path d="M140 41v-10" stroke="#ffd02e" stroke-width="5" stroke-linecap="round" transform="rotate(${i * 30} 140 78)"/>`)}
+<path d="M56 134h44a11 11 0 0 0 0-22 17 17 0 0 0-32-5 13 13 0 0 0-18 9 9 9 0 0 0 6 18z" fill="#fff6e4"/>
+<path d="M262 60a26 26 0 1 0 24 36 22 22 0 0 1-24-36z" fill="#ffe6b8"/>${lap(9, i => `<circle cx="${[222, 232, 308, 330, 318, 346, 226, 296, 248][i]}" cy="${[70, 128, 62, 96, 128, 140, 100, 104, 44][i]}" r="${i % 3 ? 2 : 3.2}" fill="#ffd9a0"/>`)}
+<g>${da(30, 301, 15, 1)}${nha(36, 286, '#fff6e4', '#d7263d', '#9fd3ff')}</g>
+<g><path d="M169 268l-3 30M181 268l3 30" stroke="#1b1433" stroke-width="8" stroke-linecap="round"/><path d="M161 270v-32q0-12 14-12t14 12v32z" fill="#2b3fd6"/><path d="M164 236q-12 2-16-8M186 238q9-4 10-14" stroke="#2b3fd6" stroke-width="7" fill="none" stroke-linecap="round"/><circle cx="147" cy="226" r="4.500" fill="#e0a878"/><circle cx="196" cy="222" r="4.500" fill="#e0a878"/><circle cx="175" cy="211" r="12" fill="#e0a878"/><path d="M157 207l18-17 18 17z" fill="#ffe6b8" stroke="#1b1433" stroke-width="2.500" stroke-linejoin="round"/><path d="M170 216q5 4 10 0" stroke="#1b1433" stroke-width="2" fill="none" stroke-linecap="round"/></g>
+<g>${da(268, 301, 14, 4)}${nha(272, 245, '#ffe6b8', '#40309c', '#ffd02e')}</g>
+<g>${song(262, '#38a3d1', 1)}${song(276, '#2b6fb8', 1)}${song(290, '#1d4f8f', 1)}</g>
+<g><path d="M216 262q22 14 44 0l-6 14h-32z" fill="#d9a066" stroke="#1b1433" stroke-width="3" stroke-linejoin="round"/><circle cx="238" cy="238" r="9.500" fill="#f1c7a0"/><path d="M228 237q0-12 10-12t10 11q-7-5-20 1z" fill="#1b1433"/><path d="M229 262v-7q0-8 9-8t9 8v9q-9 3-18-2z" fill="#e0527a"/><path d="M246 252l9-9" stroke="#f1c7a0" stroke-width="4.500" stroke-linecap="round"/></g>
+<path d="M147 226H200" stroke="#ffd02e" stroke-width="3"/><path d="M200 226H268" stroke="#ffd02e" stroke-width="3" stroke-dasharray="6 6"/>
+<path d="M8 380L30 312M392 380L370 312" stroke="#1b1433" stroke-width="13" stroke-linecap="round"/><rect x="-22" y="301" width="444" height="20" rx="6" fill="#1b1433"/><path d="M-14 306H414" stroke="#51447d" stroke-width="3" stroke-linecap="round"/>
+<path d="M-900 378H1300V460H-900Z" fill="#e3cfa6"/><path d="M-900 378H1300" stroke="#1b1433" stroke-width="5"/>
+<g transform="translate(88 376)"><path d="M0-30l15-6 15 6v22L15-1 0-8z" fill="#fff6e4" stroke="#1b1433" stroke-width="3" stroke-linejoin="round"/><path d="M0-30l15 7 15-7M15-23v22" stroke="#1b1433" stroke-width="2.500" fill="none"/><g fill="#1b1433"><circle cx="7" cy="-16" r="2.500"/><circle cx="22" cy="-20" r="2"/><circle cx="22" cy="-10" r="2"/><circle cx="15" cy="-30" r="2.200"/></g></g>
+<g transform="translate(128 377) rotate(-7)"><path d="M0-26h26V0H0z" fill="#d7263d" stroke="#1b1433" stroke-width="3" stroke-linejoin="round"/><g fill="#fff6e4"><circle cx="7" cy="-19" r="2.400"/><circle cx="19" cy="-19" r="2.400"/><circle cx="13" cy="-13" r="2.400"/><circle cx="7" cy="-7" r="2.400"/><circle cx="19" cy="-7" r="2.400"/></g></g>
+<g transform="translate(182 376)"><path d="M0 0h26l-4-9H4z" fill="#8a4a20" stroke="#1b1433" stroke-width="2.500"/><path d="M4-9q-7-14 9-14t9 14z" fill="#b0672f" stroke="#1b1433" stroke-width="2.500"/><path d="M13-23q-7-9 0-18 7 9 0 18z" fill="#ffb31f"/></g>
+<g transform="translate(238 376)"><path d="M-7-10h14v10H-7z" fill="#8c93a8" stroke="#1b1433" stroke-width="2.500"/><path d="M-7-10q-10-9-10-18a17 17 0 0 1 34 0q0 9-10 18z" fill="#ffe27a" stroke="#1b1433" stroke-width="2.800"/><path d="M-5-12l-2-13 7 5 7-5-2 13" stroke="#e59a00" stroke-width="2.500" fill="none"/></g>
+<g transform="translate(276 377)">${lap(3, i => `<path d="M${i % 2 * 6} ${-(i + 1) * 12}h40v12h-40z" fill="${['#c9543a', '#d96a4a', '#c9543a'][i]}" stroke="#1b1433" stroke-width="2.500"/>`)}</g>`;
+}
+
 // Ảnh bìa của cả trang: cửa sổ nhìn ra thành phố ban đêm, khung 900 x 720.
 function bia() {
   const r = may(2026), nhaPho = (y, n, w0, w1, h0, h1, mau, tile) => { let x = 78, s = ''; while (x < 826) { const w = r(w0, w1), h = r(h0, h1), t = y - h; s += `<rect x="${n1(x)}" y="${n1(t)}" width="${n1(w)}" height="${n1(h + 4)}" fill="${mau}"/>`;
@@ -330,5 +354,5 @@ ${sach(598, 128, 118, '#2c7be5', '#fff')}${sach(578, 136, 104, '#17a06d', '#ffd0
 <g>${[[640, 52], [660, 36], [679, 20], [698, 0]].map(([x, g], i) => `<g transform="translate(${x} 618) rotate(${g})"><rect x="-13" y="-56" width="16" height="56" rx="3" fill="${i % 2 ? '#ffa3c4' : '#fff'}"/><path d="M-10-28h10" stroke="#1a1250" stroke-width="2"/><circle cx="-5" cy="-42" r="2.500" fill="#1a1250"/><circle cx="-5" cy="-14" r="2.500" fill="#1a1250"/></g>`).join('')}</g>
 <g>${lap(5, i => `<path d="M720 ${618 - i * 9 - 9}v7a24 6 0 0 0 48 0v-7z" fill="${i % 2 ? '#e0a800' : '#c98f00'}"/><ellipse cx="744" cy="${618 - i * 9 - 9}" rx="24" ry="6" fill="#ffd02e"/>`)}<path d="M730 572v-20l14-12 14 12v20z" fill="#fff3dc"/><path d="M725 555l19-17 19 17" stroke="#e8452c" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M740 572v-11h8v11z" fill="#1a1250"/></g>`;
 }
-return { cay: cay(), nha: nha(), xu: xu(), toan: toan(), tau: tau(), sach: sach(), gio: gio(), lang: lang(), ngheo: ngheo(), luat: luat(), vuon: vuon(), hang: hang(), cho: cho(), don: don(), luong: luong(), bia: bia() };
+return { cay: cay(), nha: nha(), xu: xu(), toan: toan(), tau: tau(), sach: sach(), gio: gio(), lang: lang(), ngheo: ngheo(), luat: luat(), vuon: vuon(), hang: hang(), cho: cho(), don: don(), luong: luong(), nen: nen(), bia: bia() };
 })();
