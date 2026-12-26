@@ -100,5 +100,15 @@ const TAP = [
     'Nhóm Acemoglu đáp trả từng người, nhiều khi rất gắt, và cũng có chỗ nhường. Cuối tập, tất cả ngồi lại một bàn: họ khác nhau về dữ liệu, về việc thích một chiếc chìa khóa hay cả chùm, và về điều ta có thể làm cho nước nghèo.'],
   ynho: ['Luật chơi của một xã hội có thể sống lâu hơn cả những người đặt ra nó.', 'Một lý thuyết có mười bảy nguyên nhân thì giống một danh sách. Một lý thuyết chỉ có một nguyên nhân thì dễ chẩn đoán nhầm.', 'Để người khác cãi được mình, bằng cách công khai dữ liệu, cũng là một dạng can đảm.'],
   chuong: [[0,'Mở đầu'],[75,'Ngọn núi bạc'],[169,'Hai chiếc hộp'],[259,'Những nấm mồ của người đi trước'],[357,'Bốn vị giám mục'],[520,'Đến đây, và không đi xa hơn'],[687,'Ông đã quên con muỗi'],[852,'Nhà tỷ phú viết bài điểm sách'],[976,'Họ mang theo cái gì trong hành lý?'],[1128,'Người khổng lồ không vừa chiếc hộp'],[1284,'Lá thư từ Peru'],[1379,'Nếu họ ngồi cùng một bàn'],[1509,'Đêm trước ngày nhận giải']]
+},
+{
+  id: 'n3', loat: 2, so: '3', hinh: 'vuon', ten: 'Người làm vườn và vòng xoáy', file: 'audio/n3-vuon-vong-xoay.mp3', giay: 1647, bytes: 19764442,
+  cauhoi: 'Hayek và Myrdal, gần như trái ngược nhau, mà chung một giải Nobel năm 1974.',
+  tomtat: [
+    'Hayek tin rằng xã hội quá phức tạp để ai có thể thiết kế, nên hãy chăm nó như chăm một khu vườn. Myrdal tin rằng cứ để yên thì cái nghèo sẽ sinh ra cái nghèo. Năm 1974, hai người được trao chung một giải, và cả hai đều không vui.',
+    'Tập này mở lại những lá thư đầu thập niên 1930, khi Hayek từng mời Myrdal viết bài. Rồi mỗi người trình bày lý lẽ của mình: sự giả vờ hiểu biết, và nguyên lý tích lũy trong cuốn An American Dilemma. Ralph Ellison và Joseph Stiglitz lần lượt hỏi vào chỗ khó của mỗi bên.',
+    'Tập cũng không bỏ qua hai trang mà người ta hay lật nhanh: đề xuất triệt sản của vợ chồng Myrdal, và chuyến đi Chile của Hayek. Cuối cùng là một điều bất ngờ: cả hai đều từng nói rằng giải Nobel kinh tế không nên tồn tại.'],
+  ynho: ['Hayek nói nhà kinh tế không biết nhiều như họ tưởng. Myrdal nói nhà kinh tế không vô tư như họ tưởng.', 'Ai muốn để yên thì phải trả lời cho góc vườn khô mãi. Ai muốn can thiệp thì phải trả lời ai canh người cầm bình tưới.', 'Chỗ mù của mỗi người thường nằm sát bên chỗ họ nhìn rõ nhất.'],
+  chuong: [[0,'Mở đầu'],[68,'Bức điện tín'],[202,'Lá thư bốn mươi năm trước'],[342,'Người làm vườn'],[479,'Vòng xoáy'],[599,'Hai lời phê bình'],[699,'Hai cuốn sách cùng một năm'],[833,'Hai vết bẩn trên áo'],[989,'Bài diễn từ thứ hai'],[1122,'Thời gian chấm điểm'],[1248,'Người làm vườn và vòng xoáy'],[1340,'Nếu họ ngồi cùng một bàn'],[1525,'Hai chiếc huy chương']]
 }
 ];
