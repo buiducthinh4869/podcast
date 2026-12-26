@@ -110,5 +110,12 @@ const TAP = [
     'Tập cũng không bỏ qua hai trang mà người ta hay lật nhanh: đề xuất triệt sản của vợ chồng Myrdal, và chuyến đi Chile của Hayek. Cuối cùng là một điều bất ngờ: cả hai đều từng nói rằng giải Nobel kinh tế không nên tồn tại.'],
   ynho: ['Hayek nói nhà kinh tế không biết nhiều như họ tưởng. Myrdal nói nhà kinh tế không vô tư như họ tưởng.', 'Ai muốn để yên thì phải trả lời cho góc vườn khô mãi. Ai muốn can thiệp thì phải trả lời ai canh người cầm bình tưới.', 'Chỗ mù của mỗi người thường nằm sát bên chỗ họ nhìn rõ nhất.'],
   chuong: [[0,'Mở đầu'],[68,'Bức điện tín'],[202,'Lá thư bốn mươi năm trước'],[342,'Người làm vườn'],[479,'Vòng xoáy'],[599,'Hai lời phê bình'],[699,'Hai cuốn sách cùng một năm'],[833,'Hai vết bẩn trên áo'],[989,'Bài diễn từ thứ hai'],[1122,'Thời gian chấm điểm'],[1248,'Người làm vườn và vòng xoáy'],[1340,'Nếu họ ngồi cùng một bàn'],[1525,'Hai chiếc huy chương']]
+},
+{
+  id: 'n4', loat: 2, so: '4', hinh: 'hang', ten: "Hàng người ấy biết điều gì?", file: 'audio/n4-hang-nguoi.mp3', giay: 1760, bytes: 21123334,
+  cauhoi: "Fama, Shiller và Hansen, Nobel 2013: giá trên thị trường biết điều gì, hay chỉ đang nhìn chính nó?",
+  tomtat: ["Hai quán phở cạnh nhau, một quán vắng, một quán có hàng người dài. Hàng người ấy biết điều gì, hay chỉ đang nhìn nhau? Năm 2013, Eugene Fama và Robert Shiller trả lời gần như trái ngược, mà chung một giải Nobel, cùng với Lars Peter Hansen, người hay bị bỏ quên.", "Fama kể về những công thức đoán giá luôn đúng trên số liệu cũ và luôn hỏng trên số liệu mới. Shiller vẽ giá cổ phiếu cạnh cổ tức, và thấy một dãy núi bên một con đường gần như thẳng. Hansen làm ra chiếc thước để đo cả hai câu chuyện.", "Rồi mỗi bên phải trả lời ba câu hỏi khó: khó đoán có nghĩa là đúng không, ai dám sửa một cái giá sai, và một lời cảnh báo sớm mấy năm thì đáng giá bao nhiêu. Cuối tập là lời phát biểu của Fama trong bữa tiệc ở Stockholm. Tập này không phải lời khuyên đầu tư."],
+  ynho: ["Khó đoán là một chuyện. Đúng là một chuyện khác.", "Muốn bảo giá sai, phải biết giá đúng. Mà giá đúng thì lại đến từ một mô hình do ta nghĩ ra.", "Hàng người chỉ khôn khi trong đó có vài người thật sự đã nếm."],
+  chuong: [[0, "Mở đầu"], [95, "Cuộc gọi buổi sớm"], [210, "Những công thức luôn luôn đúng"], [315, "Hàng người biết"], [489, "Đường thẳng và đường gấp khúc"], [629, "Hàng người nhìn nhau"], [782, "Người thứ ba"], [947, "Những câu hỏi cho Fama"], [1101, "Những câu hỏi cho Shiller"], [1270, "Thời gian chấm điểm"], [1452, "Nếu họ ngồi cùng một bàn"], [1642, "Quay lại con phố nhỏ"]]
 }
 ];
