@@ -182,7 +182,7 @@ const TAP = [
   chuong: [[0, "Mở đầu"], [90, "Một con điểm chứa những gì"], [266, "Cái ao và con cá"], [448, "Cánh cổng của trường chọn"], [590, "Giữa hồ"], [754, "Người từng là thủ khoa"], [868, "Quả bóng rơi về giữa"], [1017, "Chín mươi phần trăm là người khác"], [1170, "Cánh cửa và những người đứng trong phòng"], [1364, "Nhưng con điểm vẫn biết điều gì đó"], [1490, "Nhìn lại cậu ấy"], [1591, "Tờ giấy dán trên tường"]]
 },
 {
-  id: 'n11', loat: 2, so: '11', hinh: 'ghep', ten: "Ai được ghép với ai?", file: 'audio/n11-ai-duoc-ghep.mp3', giay: 1793, bytes: 21522056,
+  id: 'n11', loat: 2, so: '11', hinh: 'ghep', ten: "Ai được ghép với ai?", file: 'audio/n11-ai-duoc-ghep.mp3?v=2', giay: 1793, bytes: 21521743,
   cauhoi: "Roth và Shapley, Nobel 2012: khi không thể dùng giá tiền, xếp ai vào đâu cho phải?",
   tomtat: ["Tháng tám năm 2015, sân các trường đại học chật kín cha mẹ và học trò rút rồi lại nộp hồ sơ, căng như chơi chứng khoán. Câu hỏi trong sân trường ấy, Lloyd Shapley đã nghĩ đến từ năm 1962, còn Alvin Roth thì đem nó ra đời thật.", "Từ bác sĩ nội trú, trường học ở New York, đến những chuỗi ghép thận nối người lạ với người lạ. Rồi Gary Becker giơ tay hỏi: vì sao không trả tiền cho người cho thận? Tập đi đến Chennai và Iran để nghe chuyện những người đã bán.", "Những người phê bình cũng có chỗ: ba bác sĩ trẻ kiện hệ thống ghép vì đồng lương, và các nhà nghiên cứu nhắc rằng cái máy chia chỗ rất khéo, nhưng không xây thêm trường."],
   ynho: ["Người ta khổ vì phải quyết quá sớm. Cho phép tạm giữ thêm một lúc, bớt được rất nhiều hối tiếc.", "Có người nói vì quý nên phải trả giá cho xứng. Có người nói vì quý nên không được có giá.", "Người ta không cần đồng ý với nhau về tất cả, mới cùng nhau cứu được một người."],
