@@ -40,5 +40,15 @@ const TAP = [
     'Bên nghi ngờ nhắc đến mê cung ký hiệu mà Keynes phê phán, vẻ ngoài toán học theo cách gọi của Romer, sự giả vờ hiểu biết theo Hayek, những đồng cỏ chung của Ostrom, và công thức từng làm Phố Wall yên tâm trước năm 2008. Kết luận được để lại cho người nghe.'],
   ynho: ['Lời nói có thể đổi nghĩa giữa chừng mà ta không hay. Ký hiệu thì khó hơn.', 'Một định lý đúng về một thế giới không có thật vẫn là định lý đúng, nhưng chính sách được áp dụng cho thế giới này.', 'Chặt chẽ và ký hiệu không phải là một.'],
   chuong: [[0,'Mở đầu'],[51,'Người đốt những trang toán'],[153,'Khi lời nói đi vòng tròn'],[277,'Điều mà trực giác không ngờ tới'],[451,'Những đồng xu trên bàn cờ'],[548,'Khi định lý cứu người'],[679,'Tấm màn bằng ký hiệu'],[824,'Những gì không chịu nằm vào phương trình'],[979,'Vẻ đẹp và sự thật'],[1127,'Tấm bản đồ châu Phi'],[1250,'Bản đồ to bằng cả đế chế'],[1396,'Con số ba phần trăm'],[1501,'Lời cuối của hai bên'],[1601,'Ghế bồi thẩm']]
+},
+{
+  id: '05', hinh: 'tau', ten: 'Dân chủ từ đâu đến, và có làm nước giàu lên không?', file: 'audio/05-dan-chu.mp3', giay: 1699, bytes: 20384744,
+  cauhoi: 'Hai nghìn năm tranh cãi, hàng trăm nghiên cứu. Bằng chứng thật sự nói gì, và mạnh đến đâu?',
+  tomtat: [
+    'Tập này đi như một nhà nghiên cứu: bằng chứng nói gì, mạnh đến đâu, và ai phản đối. Mở đầu là con tàu của Plato, rồi đến câu hỏi vì sao có nơi người cầm quyền phải hỏi ý dân. Stasavage nhìn vào những nhà nước còn yếu, Acemoglu và Robinson nhìn vào nỗi sợ cách mạng, Lizzeri và Persico nhìn vào nhu cầu có cống thoát nước.',
+    'Về kinh tế, một bên ước lượng rằng chuyển sang dân chủ nâng thu nhập đầu người khoảng 20% sau chừng 25 năm. Bên kia, từ Barro đến nhóm của Vuletin, không thấy tác động ấy, và nhắc đến những nền kinh tế châu Á tăng trưởng nhanh khi quyền lực tập trung.',
+    'Phần sau nói về vai trò của từng người lãnh đạo, ánh đèn đêm nhìn từ vệ tinh, tranh luận về nạn đói quanh Amartya Sen, và hai cuộc tổng hợp hàng trăm nghiên cứu. Trong tập này, dân chủ được dùng theo nghĩa hẹp mà các nhà nghiên cứu hay đo: bầu cử có cạnh tranh.'],
+  ynho: ['Giàu và dân chủ hay đi cùng nhau, nhưng đi cùng nhau chưa phải là nguyên nhân.', 'Kinh tế ở nơi quyền lực tập trung phụ thuộc nhiều hơn vào từng người lãnh đạo, theo cả hai hướng.', 'Hãy dùng cùng một thước đo cho hệ thống mình thích và hệ thống mình không thích.'],
+  chuong: [[0,'Mở đầu'],[80,'Con tàu của Plato'],[181,'Khi nhà vua còn yếu'],[318,'Lời hứa không ai tin'],[473,'Giàu lên rồi mới dân chủ?'],[593,'Bên cho rằng dân chủ giúp tăng trưởng'],[773,'Bên nghi ngờ'],[941,'Người cầm lái giỏi và người cầm lái tồi'],[1060,'Ánh đèn nhìn từ vũ trụ'],[1165,'Nạn đói và tờ báo'],[1311,'Hai nghìn phép tính'],[1426,'Con nước đang rút'],[1551,'Đôi giày và người đi giày']]
 }
 ];

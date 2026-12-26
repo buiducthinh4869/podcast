@@ -82,6 +82,21 @@ function toan() {
 <g fill="#ffb03a">${lap(6, i => `<circle cx="${n1(r(8, 60))}" cy="${n1(r(270, 306))}" r="1.900"/>`)}</g>`;
 }
 
+function tau() {
+  const r = may(508), nguoi = (x, y, ao, toc, t = '') => `<g transform="translate(${x} ${y})"><path d="M-12 26q-2-26 12-27 14 1 12 27z" fill="${ao}"/><circle cy="-10" r="9" fill="#e9b48c"/><path d="M-10-10q0-11 10-11 9 1 10 10-8-4-20 1z" fill="${toc}"/>${t}</g>`,
+  song = (y, m, b, d) => `<path d="M-900 ${y}${lap(56, i => `q20-${b} 40 0`)}V460H-900Z" transform="translate(${d} 0)" fill="${m}"/>`;
+  return `<g fill="#fff" opacity=".8">${lap(70, () => `<circle cx="${n1(r(-880, 900))}" cy="${n1(r(-240, 200))}" r="${n1(r(.8, 2.4))}"/>`)}</g>
+<circle cx="200" cy="128" r="150" fill="#fff" opacity=".07"/><circle cx="200" cy="128" r="112" fill="#fff" opacity=".1"/><circle cx="200" cy="128" r="74" fill="#ffe9b0"/><g fill="#f3d283"><circle cx="178" cy="108" r="13"/><circle cx="226" cy="146" r="17"/><circle cx="214" cy="92" r="7"/><circle cx="180" cy="158" r="9"/></g>
+<g fill="#8a4df0"><path d="M-60 226h96a14 14 0 0 0-3-28 26 26 0 0 0-48-6 20 20 0 0 0-33 14 10 10 0 0 0-12 20z"/><path d="M356 190h84a12 12 0 0 0-3-24 24 24 0 0 0-44-5 18 18 0 0 0-28 13 9 9 0 0 0-9 16z"/></g>
+${song(292, '#3b1a86', 9, 0)}<g stroke="#ffe9b0" stroke-width="3" stroke-linecap="round" opacity=".7">${lap(11, i => `<path d="M${n1(200 - r(12, 46))} ${298 + i * 9}h${n1(r(30, 80))}"/>`)}</g>
+<g><path d="M96 92V304" stroke="#5f3a17" stroke-width="7" stroke-linecap="round"/><path d="M102 98Q182 170 168 270H102Z" fill="#fff3dc"/><path d="M90 116Q36 190 30 270H90Z" fill="#ff8d7c"/><path d="M102 150q38 6 52 24M102 206q48 2 64 14" stroke="#dcc79c" stroke-width="3" fill="none"/><path d="M96 92l30-8-30-10z" fill="#ffd02e"/><path d="M122 190l10-20 10 20-10 20z" fill="#e8452c"/>
+<path d="M14 284H176L154 330H44Z" fill="#8a5a2b"/><path d="M8 280H182" stroke="#c98a4b" stroke-width="9" stroke-linecap="round"/><path d="M26 304H166M36 318H160" stroke="#6b3f1d" stroke-width="3"/>${nguoi(52, 252, '#2c7be5', '#17124a', '<path d="M-13-17h26l-4-9h-18z" fill="#17124a"/><path d="M-15-17h30" stroke="#ffd02e" stroke-width="3"/><path d="M8 6l16-4" stroke="#4b93f2" stroke-width="7" stroke-linecap="round"/>')}<g transform="translate(84 258)"><path d="M0 0v22" stroke="#5f3a17" stroke-width="6"/><circle r="13" fill="none" stroke="#5f3a17" stroke-width="5"/><path d="M-18 0h36M0-18v36M-13-13l26 26M13-13l-26 26" stroke="#5f3a17" stroke-width="3"/></g></g>
+<g><path d="M306 92V304" stroke="#5f3a17" stroke-width="7" stroke-linecap="round"/><path d="M300 98Q220 170 234 270H300Z" fill="#fff3dc"/><path d="M312 116Q366 190 372 270H312Z" fill="#3cc78b"/><path d="M300 150q-38 6-52 24M300 206q-48 2-64 14" stroke="#dcc79c" stroke-width="3" fill="none"/><path d="M306 92l-30-8 30-10z" fill="#ffd02e"/><g fill="#6d2fd0">${[[276, 176], [262, 190], [280, 196], [266, 210], [284, 214]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="5"/>`).join('')}</g>
+<path d="M226 284H388L366 330H248Z" fill="#8a5a2b"/><path d="M220 280H394" stroke="#c98a4b" stroke-width="9" stroke-linecap="round"/><path d="M236 304H378M244 318H372" stroke="#6b3f1d" stroke-width="3"/>${nguoi(248, 252, '#e8452c', '#3b1f17')}${nguoi(276, 252, '#ffd02e', '#17124a')}${nguoi(330, 252, '#ffa3c4', '#8a8296')}${nguoi(358, 252, '#2c7be5', '#5f3a17')}<path d="M256 262l10-4M288 262l12-2M318 262l-8-2M348 262l-8-3" stroke="#e9b48c" stroke-width="6" stroke-linecap="round"/><path d="M376 262L404 326" stroke="#5f3a17" stroke-width="7" stroke-linecap="round"/><path d="M396 312l18 26-14 6-10-24z" fill="#6b3f1d"/></g>
+${song(326, '#2a1266', 10, -14)}${song(354, '#1b0b47', 9, 4)}<g stroke="#8a4df0" stroke-width="3" stroke-linecap="round" fill="none" opacity=".8">${lap(20, () => { const x = n1(r(-840, 420)), y = n1(r(338, 392)); return `<path d="M${x} ${y}q10-6 20 0"/>` })}</g>
+<g transform="translate(200 356)"><path d="M-14 6q14-18 28 0-14 18-28 0zM14 6l12-9v18z" fill="#ff8d7c"/><circle cx="-6" cy="3" r="1.800" fill="#1b0b47"/></g>`;
+}
+
 // Ảnh bìa của cả trang: cửa sổ nhìn ra thành phố ban đêm, khung 900 x 720.
 function bia() {
   const r = may(2026), nhaPho = (y, n, w0, w1, h0, h1, mau, tile) => { let x = 78, s = ''; while (x < 826) { const w = r(w0, w1), h = r(h0, h1), t = y - h; s += `<rect x="${n1(x)}" y="${n1(t)}" width="${n1(w)}" height="${n1(h + 4)}" fill="${mau}"/>`;
@@ -113,5 +128,5 @@ ${sach(598, 128, 118, '#2c7be5', '#fff')}${sach(578, 136, 104, '#17a06d', '#ffd0
 <g>${[[640, 52], [660, 36], [679, 20], [698, 0]].map(([x, g], i) => `<g transform="translate(${x} 618) rotate(${g})"><rect x="-13" y="-56" width="16" height="56" rx="3" fill="${i % 2 ? '#ffa3c4' : '#fff'}"/><path d="M-10-28h10" stroke="#1a1250" stroke-width="2"/><circle cx="-5" cy="-42" r="2.500" fill="#1a1250"/><circle cx="-5" cy="-14" r="2.500" fill="#1a1250"/></g>`).join('')}</g>
 <g>${lap(5, i => `<path d="M720 ${618 - i * 9 - 9}v7a24 6 0 0 0 48 0v-7z" fill="${i % 2 ? '#e0a800' : '#c98f00'}"/><ellipse cx="744" cy="${618 - i * 9 - 9}" rx="24" ry="6" fill="#ffd02e"/>`)}<path d="M730 572v-20l14-12 14 12v20z" fill="#fff3dc"/><path d="M725 555l19-17 19 17" stroke="#e8452c" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M740 572v-11h8v11z" fill="#1a1250"/></g>`;
 }
-return { cay: cay(), nha: nha(), xu: xu(), toan: toan(), bia: bia() };
+return { cay: cay(), nha: nha(), xu: xu(), toan: toan(), tau: tau(), bia: bia() };
 })();
