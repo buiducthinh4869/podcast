@@ -1,8 +1,8 @@
 // Giữ khung trang để mở được khi không có mạng. File âm thanh do trang tự lưu khi bấm Tải về.
-const KHUNG = 'khung-v4';
+const KHUNG = 'khung-v5';
 const FILES = ['./', 'index.html', 'tap.js', 'tranh.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-180.png', 'fonts/anton-latin.woff2', 'fonts/anton-vietnamese.woff2',
   ...['latin', 'vietnamese'].flatMap(s => [400, 600, 800].map(w => `fonts/${s}-${w}.woff2`))];
-self.addEventListener('install', e => e.waitUntil(caches.open(KHUNG).then(c => c.addAll(FILES)).then(() => self.skipWaiting())));
+self.addEventListener('install', e => e.waitUntil(caches.open(KHUNG).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys()
   .then(ks => Promise.all(ks.filter(k => k.startsWith('khung-') && k !== KHUNG).map(k => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
@@ -12,7 +12,7 @@ self.addEventListener('fetch', e => {
   e.respondWith((async () => {
     const c = await caches.open(KHUNG);
     try {
-      const r = await fetch(e.request, { signal: AbortSignal.timeout(4000) });
+      const r = await fetch(e.request.url, { cache: 'no-cache', signal: AbortSignal.timeout(4000) });
       if (r.ok) c.put(e.request, r.clone());
       return r;
     } catch {
