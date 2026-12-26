@@ -70,5 +70,15 @@ const TAP = [
     'Rồi đến những người đếm lại thời gian: Ramey và Francis, Aguiar và Hurst, và một phép tính cho thấy Keynes có thể không sai nhiều như ta tưởng. Tập này cũng so sánh Mỹ với châu Âu, nhìn sang các nước nghèo và Việt Nam, rồi trở về với hũ mứt của ngày mai.'],
   ynho: ['Lương tăng khiến ta đủ tiền để nghỉ, nhưng cũng làm mỗi giờ nghỉ trở nên đắt hơn.', 'Nghỉ ngơi đáng giá hơn khi người khác cùng nghỉ, nên một người khó tự dừng lại một mình.', 'Trước khi hỏi con số là bao nhiêu, hãy hỏi con số ấy đang đếm cái gì.'],
   chuong: [[0,'Mở đầu'],[66,'Bức thư gửi một trăm năm sau'],[201,'Nửa đoán đúng'],[330,'Nhà máy có ngày làm sáu giờ'],[483,'Bên cho rằng ta tự chọn'],[622,'Cuộc đua với người bên cạnh'],[785,'Chiếc bánh không chia đều'],[938,'Khi công việc là một phần của ta'],[1094,'Những giờ không ai trả lương'],[1257,'Hai bờ đại dương'],[1394,'Nhìn từ nơi chưa giàu'],[1507,'Hũ mứt của ngày mai'],[1633,'Buổi chiều năm 2030']]
+},
+{
+  id: '08', hinh: 'lang', ten: 'Nếu loài người ít dần đi thì sao?', file: 'audio/08-it-dan-di.mp3', giay: 1709, bytes: 20512658,
+  cauhoi: 'Nếu thế giới chỉ còn một nửa số người, nhưng ai cũng sống tốt, bạn thấy nhẹ nhõm hay thấy thiếu?',
+  tomtat: [
+    'Ở làng Nagoro, Nhật Bản, búp bê đông gấp mười lần người. Tập này bắt đầu từ ngôi làng ấy, quay lại nỗi sợ trái đất quá đông của Malthus và Ehrlich, rồi hỏi vì sao nỗi lo hôm nay lại đi theo hướng ngược lại.',
+    'Bên lo lắng có Charles Jones với viễn cảnh Hành tinh trống: ít người hơn thì ít ý tưởng hơn. Bên không lo nhắc đến những Einstein bị đánh mất, máy móc, và các bằng chứng trái chiều về dân số già. Spears và Geruso thì cho rằng ít người đi không cứu được khí hậu kịp lúc.',
+    'Tập này cũng nói về tiền trợ cấp ở Hàn Quốc, bài học nặng nề khi nhà nước ép người dân sinh nhiều hay sinh ít, và Việt Nam từ quy định hai con đến Luật Dân số 2025. Phần sâu nhất dành cho câu hỏi của Derek Parfit: một người chưa từng được sinh ra có mất gì không?'],
+  ynho: ['Ý tưởng không vơi đi khi được chia sẻ, nhưng vẫn cần có người nghĩ ra.', 'Thế giới có bao nhiêu người và con số ấy thay đổi nhanh đến đâu là hai chuyện khác nhau.', 'Mức sinh thấp vừa là dấu vết của tự do, vừa có thể che đi nỗi buồn của những người muốn có con mà không thể.'],
+  chuong: [[0,'Mở đầu'],[91,'Quả bom không nổ'],[221,'Con số 2,1'],[381,'Vì sao người ta sinh ít hơn?'],[542,'Hành tinh trống'],[699,'Bên không lo lắng'],[853,'Trái đất có nhẹ hơn không?'],[972,'Ai sẽ dắt ai qua đường?'],[1109,'Có mua được tiếng trẻ con không?'],[1246,'Mâm cơm của chúng ta'],[1391,'Người chưa từng được sinh ra'],[1568,'Tiếng trống ở sân trường']]
 }
 ];
