@@ -1,0 +1,141 @@
+Chào bạn. Đây là tập thứ tư, trong loạt chuyện về những cuộc tranh luận quanh giải Nobel.
+Đêm nay, tôi mời bạn đi dạo một chút trước khi ngủ.
+Hãy hình dung một con phố nhỏ, vào giờ ăn tối, ở một thành phố mà bạn mới đến lần đầu. Có hai quán phở nằm sát nhau. Quán bên trái vắng hoe. Quán bên phải thì có một hàng người, đứng dài ra tận vỉa hè.
+Bạn đói, và bạn không biết gì về hai quán này. Bạn sẽ vào quán nào?
+Nhiều người sẽ đứng vào hàng. Vì ta nghĩ, chừng ấy người thì hẳn phải biết điều gì đó. Có người từng ăn rồi. Có người được bạn bè mách. Mỗi người biết một chút, và hàng người ấy gom tất cả những chút ấy lại.
+Nhưng rồi, bạn đứng được vài phút, và bạn quay sang hỏi người đứng trước. Quán này ngon lắm hả anh? Và người ấy đáp, tôi cũng không biết. Tôi thấy đông nên tôi đứng.
+Vậy hàng người ấy đang biết điều gì? Hay nó chỉ đang nhìn chính nó?
+Năm 2013, có hai nhà kinh tế cùng nhận giải Nobel. Một người dành cả đời để nói rằng, hàng người ấy biết nhiều hơn bạn tưởng. Một người dành cả đời để nói rằng, hàng người ấy hay nhìn nhau hơn bạn tưởng. Hàng người của họ không đứng trước quán phở. Nó đứng trước thị trường chứng khoán.
+Và còn có một người thứ ba, mà ai cũng hay quên.
+Đây không phải là chuyện dạy bạn mua gì, bán gì. Đây là chuyện về một con số, và về việc ta nên tin nó đến đâu. Bạn cứ nằm xuống, và nghe.
+#
+Ngày mười bốn tháng mười năm 2013. Ở nước Mỹ, trời còn sớm lắm. Robert Shiller, giáo sư ở đại học Yale, vừa bước ra khỏi phòng tắm thì điện thoại reo. Vợ ông vẫn còn ngủ.
+Người ở đầu dây bên kia báo rằng ông được giải Nobel. Và ông sẽ chia giải này với Eugene Fama, ở đại học Chicago.
+Nhiều người nghe tin ấy thì ngạc nhiên. Vì trong nghề, hai cái tên này thường đứng ở hai đầu của một cuộc cãi nhau.
+Fama là người đã làm cho cả thế giới biết đến một ý tưởng, gọi là thị trường hiệu quả. Nói nôm na, giá của một cổ phiếu đã chứa sẵn những gì người ta biết về nó. Còn Shiller là người viết cuốn sách nổi tiếng về những cơn hưng phấn của thị trường, khi giá bay lên theo lòng người.
+Trao giải cho cả hai, nghe như trao cho người nói trời nắng, và cho cả người nói trời mưa.
+Nhưng ủy ban thì không đùa. Thông cáo của họ nói, đại ý thế này. Không có cách nào đoán được giá cổ phiếu trong vài ngày hay vài tuần tới. Nhưng nhìn xa hơn, chừng ba đến năm năm, thì lại có thể thấy trước một phần hướng đi của nó. Hai điều ấy, họ thừa nhận, nghe vừa đáng ngạc nhiên, vừa có vẻ mâu thuẫn.
+Người thứ ba nhận giải tên là Lars Peter Hansen, cũng ở Chicago. Ông làm ra chiếc thước, để đo xem những câu chuyện về giá có khớp với số liệu hay không. Ta sẽ gặp ông ở giữa đêm.
+Trong buổi lễ trao giải, vị giáo sư thay mặt ủy ban lấy một ví dụ rất gần. Năm hai nghìn, toàn bộ cổ phiếu ở Stockholm có giá gấp ba mươi lần lợi nhuận của các công ty. Năm 2008, chỉ còn gấp tám lần. Đến ngày trao giải, là khoảng mười lăm lần.
+Vậy những con số kia đang nói về công ty, hay đang nói về tâm trạng của chúng ta?
+#
+Ta mời Fama nói trước.
+Ông bà ông di cư từ đảo Sicilia, nước Ý. Cha ông lái xe tải. Ông là người đầu tiên trong dòng họ được vào đại học, và định sẽ làm thầy giáo trung học, kiêm huấn luyện viên thể thao. Ông học ngoại ngữ. Được hai năm, vì chán cảnh nhai đi nhai lại Voltaire, ông thử học một lớp kinh tế. Và ông ở lại đó.
+Năm cuối, ông làm thêm cho một thầy giáo có dịch vụ dự báo thị trường chứng khoán. Việc của chàng sinh viên là nghĩ ra những công thức để đoán giá. Công thức nào ông nghĩ ra, đem thử trên số liệu cũ, cũng ra tiền.
+Nhưng người thầy là một nhà thống kê giỏi. Ông bắt phải thử lại, trên một phần số liệu chưa từng dùng đến. Và lần nào cũng vậy. Công thức đẹp đẽ kia hỏng.
+Về sau Fama viết, đại ý, những công thức ấy luôn luôn đúng, trên chính những số liệu đã dùng để tạo ra chúng. Phải rất lâu, ông mới hiểu hết bài học này.
+Nhìn lại quá khứ, ta luôn tìm được một quy luật. Vì quá khứ thì đứng yên cho ta vẽ. Còn tương lai thì không chịu ngồi làm mẫu.
+Rồi tháng tư năm 1960, Fama chờ mãi không thấy thư của trường Chicago. Ông bèn gọi điện. Người phụ trách sinh viên nhấc máy, và bảo rằng, trường không hề có hồ sơ nào của ông cả. Hai người nói chuyện một lúc. Rồi người ấy bảo, có một suất học bổng dành cho sinh viên trường của anh, anh có muốn nhận không?
+Sau này ông tự hỏi, đời mình sẽ ra sao, nếu hôm ấy không ai nhấc máy. Người dạy chúng ta rằng giá cả rất khó đoán, đã bước vào nghề bằng một chuyện không ai đoán được.
+#
+Vậy lý lẽ mạnh nhất của Fama là gì? Ta hãy nghe cho kỹ, vì người ta hay kể nó rất sai.
+Ông không nói rằng ai trên thị trường cũng khôn ngoan. Ông nói một điều khiêm tốn hơn. Khi có một tin mới, và ai cũng đọc được, thì giá thay đổi nhanh đến mức, lúc bạn kịp nghĩ ra điều hay ho, thì điều ấy đã nằm trong giá rồi.
+Cuối những năm sáu mươi, ông cùng ba người bạn làm một nghiên cứu, về sau thành khuôn mẫu cho cả ngành. Họ xem lại những lần công ty chia nhỏ cổ phiếu, trong hơn ba mươi năm. Thường thì chuyện ấy đi kèm với tin tốt. Họ đặt tất cả những lần ấy chồng lên nhau, lấy ngày chia làm mốc.
+Trước mốc ấy, giá đi lên. Còn sau mốc ấy, trung bình, không có gì đáng kể xảy ra nữa. Tin tốt đã được ăn hết từ trước rồi. Ai đến sau, chỉ thấy bát không.
+Từ đó, có một câu hỏi rất thực tế. Trả tiền cho người khác để chọn cổ phiếu hộ mình, có đáng không? Những nghiên cứu từ cuối những năm sáu mươi trở đi, phần lớn trả lời là không. Sau khi trừ phí, các quỹ có người chọn lựa, tính chung lại, thua thị trường. Từ dòng nghiên cứu ấy mà có quỹ chỉ số, thứ quỹ không cố chọn gì cả, chỉ mua gần như cả khu chợ.
+Còn những cơn sốt giá thì sao? Fama nói, xin hãy định nghĩa cho tôi, bong bóng là gì. Với ông, nó phải là một lần giá tăng mạnh một cách vô lý, mà ta biết trước được rằng nó sẽ rơi. Biết trước, chứ không phải nhìn lại rồi gật gù. Mà bằng chứng đáng tin cho việc biết trước ấy, ông bảo, thì chưa có.
+Ông còn chỉ ra một cái bẫy trong trí nhớ của chúng ta. Lúc nào cũng có người bảo rằng giá quá cao. Khi giá rơi, ta tôn người ấy lên làm nhà tiên tri. Khi giá không rơi, ta quên mất rằng họ từng nói. Vậy nên trong ký ức, nhà tiên tri nào cũng đúng.
+Và ông nhìn lại năm lần thị trường Mỹ rơi nặng nhất, trong gần chín mươi năm. Cả năm lần đều đi cùng với suy thoái. Bốn trong năm lần, giá đã bắt đầu rơi trước khi kinh tế xuống dốc. Có thể đó không phải là cơn điên vừa tỉnh. Có thể đó là hàng người, đã ngửi thấy mùi mưa trước khi mưa đến.
+Đằng sau tất cả, có một ý sâu hơn. Bạn hãy nghĩ đến một chiếc cân ngoài chợ. Muốn bảo rằng chiếc cân ấy sai, bạn phải biết trước món hàng nặng bao nhiêu. Với giá cổ phiếu cũng vậy. Muốn bảo giá sai, bạn phải biết giá đúng. Mà giá đúng thì lấy ở đâu ra? Từ một mô hình, do ta nghĩ ra. Khi hai con số không khớp nhau, thì cái nào sai? Chiếc cân, hay cái đầu của ta? Người ta gọi đó là vấn đề giả thuyết kép.
+Trước khi bảo rằng cả hàng người kia dại, hãy tự hỏi, mình đã nếm bát phở ấy chưa?
+#
+Bây giờ, đến lượt Shiller.
+Ông bà của ông đến Mỹ từ nước Litva. Hồi trung học, vào một kỳ nghỉ, cậu bé Shiller đọc được cuốn sách giáo khoa kinh tế của Paul Samuelson, và mê luôn từ đó. Về sau, ông cưới một nhà tâm lý học. Có lẽ không phải tình cờ, mà ông cứ hỏi mãi, người ta đang nghĩ gì trong đầu, khi họ trả một cái giá.
+Năm 1981, ông công bố một bài báo, mà nhan đề là một câu hỏi. Có phải giá cổ phiếu nhảy nhót quá nhiều, so với những gì cổ tức về sau có thể biện minh?
+Ý của ông đơn giản đến mức, ta có thể vẽ nó trong bóng tối.
+Mua một cổ phiếu, suy cho cùng, là mua những khoản tiền mà công ty sẽ chia cho ta về sau. Nếu hàng người khôn ngoan, thì giá hôm nay phải là lời phỏng đoán tốt nhất, về tất cả những khoản tiền ấy.
+Vậy thì, ta nhìn ngược về năm 1871. Ta đã biết về sau các công ty chia bao nhiêu tiền. Ta tính xem, nếu ngày ấy có người biết trước tất cả, thì họ sẽ trả giá bao nhiêu.
+Vẽ ra, đó là một con đường đi lên từ tốn, gần như thẳng. Vì cổ tức của cả thị trường, tính trên nhiều năm, thay đổi khá chậm.
+Rồi ta vẽ giá thật lên cùng tờ giấy ấy. Đó là một dãy núi. Lên vút, xuống vực, rồi lại lên.
+Một lời phỏng đoán khôn ngoan, thì phải êm hơn cái mà nó phỏng đoán. Người dự báo thời tiết giỏi, không thể hôm nay báo bão, mai báo nắng cháy, trong khi suốt cả tháng trời chỉ se se lạnh. Vậy mà ở đây, lời phỏng đoán lại hoảng loạn hơn sự thật rất nhiều.
+Shiller nhắc đến năm 1932, đáy sâu của cuộc Đại suy thoái. Giá khi ấy như thể các công ty sẽ chẳng còn chia được bao nhiêu tiền nữa. Nhưng nhìn lại, cổ tức về sau không thấp đến vậy, cũng không thấp lâu đến vậy. Ngày tận thế mà giá đã báo trước, không đến.
+Bài báo ấy không được chào đón. Ông kể rằng, suốt ít nhất mười năm, nó nhận những lời phê bình khá thù địch. Có lần, ở một hội nghị, ông nói với đồng nghiệp, đại ý, giá mà tôi chưa từng viết nó.
+Hơn ba mươi năm sau, đó là một trong những lý do để ông nhận giải.
+#
+Nhưng nếu giá không chạy theo cổ tức, thì nó chạy theo cái gì?
+Theo Shiller, nó chạy theo những câu chuyện.
+Ông định nghĩa bong bóng khác hẳn Fama. Với ông, đó gần giống một cơn dịch. Giá tăng, và tin giá tăng làm người ta phấn khích. Sự phấn khích ấy lây từ người này sang người khác, kèm theo một câu chuyện nghe rất có lý. Rằng lần này thì khác. Rằng có công nghệ mới. Rằng đất thì chẳng bao giờ xuống giá. Người ta tham gia, một phần vì ghen tị với người đã thắng, một phần vì cái hồi hộp của canh bạc. Rồi báo chí kể lại chuyện ấy, và hàng người dài thêm.
+Ông không bảo rằng những người ấy điên. Trong bài diễn từ, ông nói rõ. Bong bóng không phải là chuyện người ta mất trí. Đó là chuyện cả một đám đông, cùng lúc bị cuốn từ lời giải thích này sang lời giải thích kia. Mà lời nào nghe cũng có lý. Vì sự thật là, không ai biết chắc một công ty đáng giá bao nhiêu.
+Bạn hãy nhớ lại quán phở. Nhìn đám đông để đoán, là một cách làm khá khôn. Chỉ có điều, khi tất cả mọi người đều khôn theo cách ấy, thì chẳng còn ai nếm phở nữa.
+Vậy sao những người tỉnh táo không vào sửa giá? Shiller trả lời rằng, người tỉnh táo thì có. Nhưng họ phải dè chừng đám đông. Biết rằng giá sẽ rơi, mà không biết ngày nào, thì vẫn có thể thua trước ngày ấy.
+Ông cũng không bỏ hẳn ý tưởng của Fama. Ông gọi thị trường hiệu quả là một nửa sự thật. Ông còn nhắc lại một nhận xét của chính Samuelson. Với từng cổ phiếu riêng lẻ, thị trường khá khôn. Nhưng với cả thị trường gộp lại, thì không. Có lẽ vì so hai công ty với nhau thì dễ. Còn hỏi rằng, cả thời đại này đáng giá bao nhiêu, thì ta biết lấy cái gì ra mà so?
+Rồi có một chuyện gần gũi hơn cổ phiếu. Nhà.
+Cùng với người bạn là Karl Case, Shiller dựng nên một bộ chỉ số giá nhà cho nước Mỹ, bằng cách theo dõi cùng một ngôi nhà, qua những lần bán khác nhau. Và họ thấy rằng, giá nhà đi thành từng đợt dài, như một đoàn tàu nặng. Ở đây, thị trường còn xa mới hiệu quả. Vì mua bán nhà thì tốn kém. Và người nghĩ rằng giá nhà quá cao, thì gần như chẳng có cách nào để đặt cược cho ý nghĩ của mình.
+Nhưng ông không muốn vứt bỏ tài chính. Ông muốn có những công cụ mới, để một gia đình bình thường có thể bảo hiểm cho giá trị ngôi nhà của mình.
+#
+Người ta hay kể về giải này như chuyện của hai người. Người thứ ba thì hay bị bỏ quên, vì công việc của ông khó kể.
+Để hiểu Lars Peter Hansen, ta cần thêm một ý, mà cho đến giờ ta mới lướt qua. Đó là rủi ro.
+Giả sử có hai cái ô. Một cái chỉ mở được khi trời nắng. Một cái mở được khi trời mưa. Bạn sẽ trả giá khác nhau, vì cái ô thứ hai giúp ta đúng vào lúc ta cần.
+Cổ phiếu thì thường giống cái ô thứ nhất. Khi kinh tế xuống, bạn dễ mất việc, và cổ phiếu cũng xuống theo. Nó bỏ ta đúng lúc ta cần. Cho nên người ta chỉ chịu giữ nó, nếu được trả công thêm. Và vào những lúc đáng sợ, người ta đòi trả công nhiều hơn. Muốn vậy, thì giá hôm nay phải thấp xuống.
+Đây là một con đường thứ ba. Giá có thể nhảy lên nhảy xuống rất mạnh, mà không ai điên cả. Chỉ là vì nỗi sợ thay đổi.
+Nhưng chuyện gì mà chẳng đổ cho nỗi sợ được? Phải có ai đó đem câu chuyện ấy ra đo.
+Khó ở chỗ, muốn kiểm tra nó cho đủ, ta phải mô tả cả nền kinh tế. Không ai làm nổi. Hansen tìm ra một cách để kiểm tra riêng một mảnh, mà không cần biết hết những mảnh còn lại. Ông gọi đó là làm được một việc, mà không phải làm tất cả mọi việc.
+Giống như bạn không cần biết cả công thức nồi phở, vẫn có thể thử xem nó có quá mặn không.
+Bản thảo đầu tiên, ông gửi cho một tạp chí hàng đầu vào năm 1979. Nó bị từ chối. Ông viết lại, làm cho nó rộng hơn, và bài báo ra đời ba năm sau. Ngày nay, nó là công cụ quen thuộc ở khắp ngành kinh tế.
+Rồi ông và một người bạn đem chiếc thước ấy, đo vào câu chuyện về rủi ro, bản đơn giản nhất. Và nó không khớp. Về sau, họ phát hiện trong số liệu có một lỗi. Sửa xong, nó lại càng không khớp hơn.
+Vậy là chiếc thước của Hansen không đứng về phía ai. Với phía nói về rủi ro, nó bảo, câu chuyện của các vị còn thiếu. Với phía nói về lòng người, ông cũng nhắc, đại ý, chỉ gọi tên bản năng thì chưa đủ. Phải viết nó ra cho rõ, để đem đi đo.
+Trong bài diễn từ, ông thêm một ý, mà tôi thấy rất đẹp. Nhà nghiên cứu, đứng ngoài nhìn vào, thì không chắc chắn. Nhưng chính những người ở trong thị trường cũng đang không chắc chắn. Có khi, chính cái không biết ấy, là một phần của thứ làm cho giá run rẩy.
+Ngay đầu phần trình chiếu, ông để một câu của Voltaire, đúng người mà chàng sinh viên Fama từng thấy chán. Đại ý là, nghi ngờ thì không dễ chịu gì. Nhưng chắc chắn thì thật là vô lý.
+#
+Bây giờ, mỗi bên sẽ bị hỏi, và hỏi cho đến nơi.
+Câu thứ nhất đến từ chính Shiller, từ năm 1984. Ông viết rằng, có một lập luận được dùng khắp nơi. Vì giá rất khó đoán trước, nên giá hẳn phải đúng. Ông gọi đó là một trong những sai lầm đáng kinh ngạc nhất, trong lịch sử tư tưởng kinh tế.
+Vì sao? Bạn thử nghĩ đến một người say rượu, đi trên phố. Bước tiếp theo của anh ta, không ai đoán được. Nhưng điều đó đâu có nghĩa là anh ta đang đi đúng đường về nhà. Khó đoán là một chuyện. Đúng là một chuyện khác.
+Câu thứ hai đến từ hai nhà kinh tế, Andrei Shleifer và Robert Vishny, năm 1997. Trong sách, hễ giá sai là có người khôn ngoan nhảy vào sửa, rồi kiếm lời. Nhưng ngoài đời, những người khôn ngoan ấy phần lớn dùng tiền của người khác. Họ đặt cược rằng giá sẽ về đúng chỗ. Giá lại đi lệch thêm. Khách hàng hoảng sợ, rút tiền về. Và thế là người đúng phải bỏ cuộc, đúng vào lúc cơ hội tốt nhất.
+Câu thứ ba thì lấy ngay vũ khí của ông ra để hỏi. Ông bảo, khi số liệu không khớp, thì có thể thị trường sai, mà cũng có thể mô hình sai. Đúng. Nhưng nếu lần nào không khớp, ta cũng đổ cho mô hình, thì liệu có cách nào để thị trường thua không? Một ý tưởng không bao giờ thua được, thì có còn là khoa học nữa không?
+Nói cho công bằng, Fama không trốn câu hỏi này. Ông là một trong những người đầu tiên viết rõ nó ra. Và trong bài diễn từ, ông kể cả những chỗ đau của mình.
+Có những cổ phiếu vừa tăng trong mấy tháng qua, thì hay tăng tiếp thêm một chút. Ông gọi đó là thách thức lớn nhất đối với thị trường hiệu quả. Còn những cổ phiếu rẻ so với tài sản của công ty, về lâu dài lại cho lời nhiều hơn. Vì chúng rủi ro hơn, hay vì người ta đã chê chúng quá đáng? Ông viết, chúng ta không biết.
+Rồi còn cuộc khủng hoảng năm 2008. Một nhà báo hỏi, lý thuyết của ông ra sao, sau tất cả chuyện này? Fama đáp, đại ý, nó qua được khá tốt. Giá đã rơi trước khi người ta nhận ra suy thoái, đúng như ta chờ đợi ở một thị trường hiệu quả. Còn bong bóng tín dụng ư? Tôi còn không biết chữ ấy nghĩa là gì.
+Với người ủng hộ, đó là sự nhất quán. Với người phê bình, đó là câu trả lời của một người đứng giữa đám cháy, mà đòi định nghĩa cho rõ thế nào là lửa.
+#
+Bây giờ, đến lượt Shiller ngồi vào chiếc ghế ấy. Và nó cũng không êm hơn.
+Câu thứ nhất là về thống kê. Mấy năm sau bài báo năm tám mươi mốt, một số nhà nghiên cứu, trong đó có Robert Merton, chỉ ra một chỗ yếu. Phép thử của ông chỉ đúng, nếu cổ tức luôn đi quanh một con đường cố định. Nhưng con đường cũng có thể đổi hướng mãi mãi. Nếu vậy, một tin nhỏ hôm nay có thể làm thay đổi cả tương lai xa, và giá có quyền nhảy mạnh.
+Shiller và người học trò cũ, John Campbell, làm lại phép thử, theo một cách tránh được chỗ yếu đó. Mô hình đơn giản vẫn bị bác bỏ. Nhưng cuộc cãi nhau thì chưa xong. Mới năm 2024, ba nhà kinh tế lại công bố một nghiên cứu, trả lời câu hỏi trong nhan đề của ông bằng một chữ. Không. Theo họ, giá không nhảy quá nhiều, nếu ta dựng số liệu theo một cách khác. Chính họ cũng dặn thêm rằng, đây chưa phải lời cuối cùng.
+Câu thứ hai là về dự báo. Nếu giá cao quá rồi sẽ thấp xuống, thì ta phải kiếm được tiền nhờ điều đó chứ? Hai nhà nghiên cứu, Ivo Welch và Amit Goyal, đem những công cụ dự báo nổi tiếng nhất ra thử. Trong đó có cả thước đo giá so với cổ tức. Họ kết luận rằng, nhìn chung, chúng đoán kém suốt ba mươi năm. Người sống ở thời ấy, chỉ có thông tin của thời ấy, thì khó mà dựa vào đó để chọn lúc vào, lúc ra.
+Bạn có nhớ người thầy bắt thử lại trên số liệu mới không? Vẫn là bài học ấy.
+Câu thứ ba, có lẽ là câu khó chịu nhất, là về thời điểm.
+Ngày mồng ba tháng mười hai năm 1996, Shiller ăn trưa cùng Alan Greenspan, người đứng đầu ngân hàng trung ương Mỹ. Ông cảnh báo rằng, giá cổ phiếu đã cao một cách vô lý. Hai ngày sau, Greenspan đọc bài diễn văn, có mấy chữ về sau nổi tiếng khắp thế giới. Hưng phấn phi lý.
+Rồi giá tăng tiếp. Hơn ba năm nữa. Tính cả cổ tức, nó tăng lên hơn gấp đôi. Đến đầu năm 2003, khi mọi thứ đã sụp xong, thì thị trường vẫn còn cao hơn khoảng mười lăm phần trăm, so với cái ngày ông cảnh báo.
+Fama đưa chính những con số này vào bài diễn từ của mình. Ông hỏi, đại ý, vậy vào cái ngày cảnh báo ấy, có bằng chứng gì rằng giá là vô lý?
+Người bênh Shiller sẽ nói, cảnh báo rằng dốc trơn, thì không cần phải đoán đúng giờ ngã. Và mười lăm phần trăm, sau hơn sáu năm, thì cũng chẳng phải là phần thưởng hậu hĩnh. Còn người phê bình sẽ đáp, một lời cảnh báo sớm đến mấy năm, mà không nói rõ khi nào, thì khó phân biệt với một chiếc đồng hồ chết. Nó vẫn đúng giờ hai lần mỗi ngày.
+#
+Mười ba năm đã qua, kể từ ngày trao giải. Thời gian chấm cho mỗi người ra sao?
+Với Fama, có một điểm rất cao. Có một bảng tổng kết hằng năm, so các quỹ có người chọn cổ phiếu với chỉ số chung của thị trường. Năm 2025, trong những quỹ mua cổ phiếu công ty lớn ở Mỹ, bảy mươi chín phần trăm thua chỉ số. Suốt hai mươi lăm năm theo dõi, chỉ có ba năm mà quá nửa số quỹ thắng. Hàng người vẫn thường đi trước cả những tay chuyên nghiệp.
+Nhưng hãy nhớ người say đi trên phố. Khó thắng thị trường, chưa có nghĩa là giá đúng. Và Shiller cũng không hề nói rằng thắng nó là dễ.
+Với Shiller, cũng có một điểm rất cao. Cuốn sách về cơn hưng phấn của ông ra đời tháng ba năm hai nghìn, đúng vào đỉnh của cơn sốt công nghệ. Lần in thứ hai, năm 2005, ông thêm vào chuyện nhà cửa. Hơn một năm sau, giá nhà ở các thành phố lớn nước Mỹ lên đến đỉnh, rồi rơi xuống hơn một phần ba.
+Nhưng chính ở đây, hai người lại đọc cùng một bảng số, theo hai cách. Fama lấy mốc là năm 2003, khi Shiller và Case viết bài về bong bóng nhà. Từ đó tính đến tận đáy, giá chỉ thấp hơn sáu, bảy phần trăm. Mà trong gần chín năm ấy, người ta vẫn được ở trong ngôi nhà của mình.
+Người bên kia sẽ bảo, xin hãy tính từ đỉnh, và hãy hỏi những người đã mua vào lúc đỉnh. Đằng sau con số trung bình, có những gia đình đã mất nhà.
+Thật ra, trong chính bài báo ấy, Shiller và Case viết khá thận trọng. Họ thấy rằng, ở phần lớn các bang, riêng thu nhập đã giải thích được gần hết giá nhà. Chỉ có tám bang là không. Điều làm họ lo là những người mua nhà mà họ hỏi chuyện. Họ trông đợi giá còn tăng mạnh, và thấy rất ít rủi ro.
+Rồi năm 2019, có một nhóm nghiên cứu, trong đó có chính Shleifer mà ta vừa gặp, đem ý của Fama ra thử. Nhan đề bài báo của họ rất dễ thương. Bong bóng dành cho Fama. Trong gần chín mươi năm số liệu của Mỹ, họ tìm những lần cả một ngành tăng giá gấp đôi trong hai năm, và bỏ xa thị trường chung. Có bốn mươi lần như thế.
+Chuyện gì xảy ra sau đó? Trung bình, không có gì đặc biệt cả. Vậy là Fama phần lớn đúng, và chính họ viết như thế.
+Nhưng trong bốn mươi lần ấy, hai mươi mốt lần kết thúc bằng một cú sụp, mất ít nhất bốn mươi phần trăm. Mười chín lần còn lại thì không. Giá tăng càng dữ, thì khả năng sụp càng lớn. Vậy là Shiller cũng có phần đúng. Nguy hiểm thì có thể ngửi thấy được.
+Chỉ có điều, trong những lần sụp ấy, tính từ lúc ngửi thấy, trung bình phải chừng nửa năm sau, giá mới lên đến đỉnh.
+Vậy là thời gian trả lại hai bài thi, với cùng một lời phê. Có chỗ đúng, có chỗ chưa, và hai em đang trả lời hai câu hỏi khác nhau.
+#
+Bây giờ, ta kê bàn ra. Cũng như tập trước, chiếc bàn này đã có thật. Đêm mười tháng mười hai năm 2013, ở Tòa thị chính Stockholm.
+Người đứng lên phát biểu là Fama. Bạn chờ một câu châm chọc ư? Không có.
+Ông cảm ơn Hansen, vì những lời góp ý sâu sắc trong các buổi hội thảo ở Chicago. Rồi ông nói về Shiller. Đại ý rằng, tôi đã học được rất nhiều từ những gì ông ấy viết. Chúng tôi đồng ý với nhau nhiều điều, và không đồng ý ở những điều khác. Nhưng bao giờ cũng thân tình, và luôn muốn học thêm từ một người nhìn khác mình.
+Ta hỏi câu thứ nhất. Các vị đồng ý với nhau ở đâu?
+Nhiều hơn ta tưởng. Cả hai đồng ý rằng, đoán giá ngày mai thì gần như vô vọng. Shiller cũng viết, đại ý, làm giàu nhanh bằng cách mua đi bán lại không thể là chuyện dễ. Và cả hai đều thấy, khi giá cao so với cổ tức, thì về lâu dài, phần lời thường thấp hơn. Chính Fama cũng đã viết về điều này, cùng với người bạn lâu năm là Ken French.
+Câu thứ hai. Vậy các vị thật sự khác nhau ở đâu?
+Họ nhìn thấy cùng một con sóng. Phía Fama nói, đó có thể là phần thưởng cho rủi ro, nó lên khi thời buổi đáng sợ, và xuống khi mọi người yên tâm. Shiller nói, đó phần nhiều là lòng người, lúc quá hứng khởi, lúc quá chán nản. Khác nhau ở một chữ thôi. Nỗi sợ ấy, là sợ đúng mức, hay sợ quá mức?
+Nghe thì nhỏ, mà hệ quả rất lớn. Nếu giá rơi vì rủi ro thật, thì nó chỉ là tấm gương, chẳng có gì phải sửa. Còn nếu giá bay lên vì một cơn dịch của những câu chuyện, thì có lẽ xã hội nên cảnh báo, nên dựng những hàng rào.
+Sau ngày công bố giải, một chương trình phát thanh hỏi Fama, làm thế nào thì ông mới tin? Ông đáp, đại ý, nếu Shiller đoán đúng được mười cái bong bóng tiếp theo. Một hai lần đúng thì chưa nói lên điều gì.
+Người ta đem câu ấy hỏi Shiller. Ông bảo, đại ý, những bong bóng lớn kéo dài nhiều năm, nên tôi phải sống đủ lâu đã. Ông nghĩ là mình làm được. Rồi ông nói thêm, rằng ông không phải là người tự tin nhất đời.
+Một người đòi thứ bằng chứng, mà một đời người khó đủ dài để đưa ra. Một người nhận rằng mình chưa đưa ra được nó. Cả hai đều có lý.
+Shiller từng ví rằng, giữa ông và Fama, nó giống như hai tôn giáo khác nhau. Nhưng tôi nghĩ có một chỗ không giống. Vì cả hai đều chịu nhìn vào cùng một bảng số.
+Cũng nên kể nốt một điều, cho công bằng. Cả hai đều không chỉ ngồi trong trường đại học. Theo lời ghi trong chính bài diễn từ, Fama là cổ đông, và ở trong hội đồng quản trị, của một công ty quản lý quỹ. Shiller thì từng cùng bạn lập công ty, để làm chỉ số giá nhà. Điều ấy không làm cho lý lẽ của họ sai. Nhưng người nghe thì có quyền được biết.
+Còn Hansen, ngồi ở góc bàn, có lẽ sẽ chỉ hỏi một câu. Các anh viết ra giấy đi, rồi ta cùng đo.
+#
+Khuya rồi. Ta quay lại con phố lúc đầu, có hai quán phở.
+Hàng người vẫn còn đó. Bây giờ bạn nhìn nó, có lẽ sẽ hơi khác một chút.
+Ở tập trước, ta có gặp một nghịch lý. Nếu ai cũng chỉ nhìn giá, thì chẳng còn ai đi tìm hiểu, và giá sẽ chẳng còn biết gì. Hàng người trước quán phở cũng thế. Nó chỉ khôn, khi trong đó có vài người thật sự biết nếm. Nó dại đi, khi ai cũng chỉ nhìn vào lưng người đứng trước.
+Vậy nên có lẽ, câu hỏi không phải là hàng người khôn hay dại. Mà là, đêm nay, trong hàng ấy, có bao nhiêu người đã nếm?
+Fama nhắc ta đừng vội nghĩ rằng mình khôn hơn tất cả mọi người. Shiller nhắc ta đừng vội nghĩ rằng, tất cả mọi người thì không thể cùng sai. Hansen nhắc ta rằng, dù nghiêng về phía nào, cũng nên biết mình đang chưa chắc điều gì.
+Trước khi ngủ, tôi xin để lại ba câu hỏi.
+Có điều gì trong đời, bạn đang tin, chỉ vì chung quanh ai cũng tin như thế? Bạn đã nếm thử nó chưa?
+Lần gần nhất bạn nghĩ rằng cả đám đông đều nhầm, thì bạn biết một điều mà họ không biết, hay bạn chỉ muốn mình là người khác biệt?
+Và khi bạn nhớ lại những lần mình đoán đúng, bạn có nhớ cả những lần mình đoán sai không?
+Tôi không trả lời hộ bạn được. Ba người ấy, học cả đời, rồi cùng đứng trên một sân khấu, mà vẫn chưa đồng ý hết với nhau. Tôi thấy điều đó không đáng buồn. Nó giống như một ngọn đèn, để ngoài hiên cho người đến sau.
+Bây giờ, quán đã dọn. Người chủ úp những chiếc ghế lên bàn. Hàng người đã tan, ai về nhà nấy. Những con số trên bảng điện cũng tắt rồi.
+Đêm nay, không có gì phải đoán trước cả. Giấc ngủ là thứ không cần phải xếp hàng.
+Cảm ơn bạn đã lắng nghe. Chúc bạn ngủ ngon.

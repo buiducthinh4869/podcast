@@ -1,0 +1,172 @@
+Chào bạn. Hôm nay, chúng ta sẽ đi cùng một câu hỏi lớn, có lẽ là câu hỏi lớn nhất của kinh tế học.
+Vì sao có những quốc gia giàu, và có những quốc gia nghèo? Và điều gì khiến một xã hội có thể khá lên, không phải trong một năm, mà trong cả trăm năm?
+Hãy bắt đầu bằng một hình ảnh. Bạn quay ngược thời gian hai trăm năm, và gõ cửa một ngôi nhà bất kỳ trên trái đất.
+Rất có thể, đó là một ngôi nhà nghèo. Người trong nhà làm ruộng. Họ thắp đèn dầu, hoặc không thắp gì cả. Và nếu nhà ấy sinh ba đứa con, thì trung bình có hơn một đứa không sống được đến năm tuổi.
+Điều ấy đúng ở Việt Nam. Nó cũng đúng ở nước Anh, ở Nhật Bản, ở Thụy Điển. Hồi đó, nghèo không phải là ngoại lệ. Nghèo là bình thường.
+Bây giờ, bạn quay về hiện tại. Trên toàn thế giới, cứ một trăm đứa trẻ sinh ra, thì khoảng chín mươi sáu đứa sống qua tuổi lên năm. Thu nhập trung bình của một người đã tăng hơn mười lần.
+Nhưng sự thay đổi ấy không đến đều. Hôm nay, nhóm một phần năm quốc gia giàu nhất, có thu nhập cao gấp khoảng ba mươi lần nhóm một phần năm nghèo nhất.
+Năm 1988, nhà kinh tế Robert Lucas viết rằng, một khi đã bắt đầu nghĩ về những câu hỏi này, thì khó mà nghĩ sang chuyện gì khác.
+Vậy thì, trong nửa giờ tới, ta hãy để mình nghĩ về chúng.
+#
+Năm 1776, một giáo sư người Scotland tên là Adam Smith, xuất bản một cuốn sách rất dày. Tên đầy đủ của nó là Tìm hiểu về bản chất và nguồn gốc của sự giàu có của các quốc gia.
+Thời ấy, nhiều người nghĩ rằng một nước giàu là nước có nhiều vàng bạc. Vua chúa tích trữ vàng. Triều đình cố bán ra thật nhiều, và mua vào thật ít.
+Smith nhìn sang chỗ khác. Theo ông, sự giàu có không nằm trong kho báu của nhà vua. Nó nằm ở những thứ mà người dân có thể dùng hằng ngày, và ở khả năng làm ra những thứ ấy.
+Rồi ông dẫn người đọc đến một nơi không ai ngờ tới. Một cái xưởng nhỏ, làm đinh ghim.
+Một người thợ không quen nghề, làm một mình từ đầu đến cuối, có khi cả ngày không xong nổi một chiếc đinh. Chắc chắn là không được đến hai mươi chiếc.
+Nhưng trong cái xưởng mà Smith kể, có mười người. Người này kéo dây thép. Người kia nắn thẳng. Người thứ ba cắt. Người thứ tư mài nhọn. Mỗi người chỉ làm một hai việc.
+Và mười người ấy, trong một ngày, làm ra khoảng bốn mươi tám nghìn chiếc đinh.
+Tính ra mỗi người bốn nghìn tám trăm chiếc. Vẫn con người ấy, vẫn đôi tay ấy. Thứ thay đổi là cách họ đứng cạnh nhau.
+Đây là ý tưởng đầu tiên về nguồn gốc của sự giàu có. Ta giàu lên, vì ta biết chia việc cho nhau.
+Nhưng Smith nhìn thấy thêm một điều nữa. Sự phân công ấy bị giới hạn bởi độ lớn của thị trường. Trong một ngôi làng hẻo lánh, không ai có thể sống chỉ bằng nghề mài đầu đinh. Muốn chuyên sâu, phải có đủ người để trao đổi.
+Vậy nên con đường, bến cảng, và sự bình yên trên đường đi, cũng là một phần của sự giàu có. Chúng cho phép những người ở xa nhau trở thành đồng nghiệp của nhau, mà không cần biết mặt.
+Có một đoạn rất đẹp, trong đó Smith nói về chiếc áo len thô của một người làm công. Để có chiếc áo ấy, cần người chăn cừu, người chải len, người nhuộm, người dệt, người lái buôn, người đóng tàu. Hàng nghìn bàn tay đã đi qua một chiếc áo tầm thường.
+Lần tới, khi bạn khoác một chiếc áo lên người, bạn có thể nhớ đến điều đó. Bạn đang mặc trên mình sự hợp tác của hàng nghìn người xa lạ.
+Tuy vậy, Smith cũng lo. Ông viết rằng, một người suốt đời chỉ làm vài động tác đơn giản, có thể sẽ mất dần khả năng suy nghĩ. Vì thế, ông muốn nhà nước lo cho việc học của người dân thường.
+Ngay từ đầu, câu chuyện về sự giàu có đã có hai mặt như vậy.
+#
+Nếu phân công lao động đã có từ xa xưa, thì vì sao loài người lại nghèo lâu đến thế?
+Hai mươi hai năm sau cuốn sách của Smith, một mục sư trẻ tên là Thomas Malthus đưa ra một câu trả lời ảm đạm.
+Ông nói rằng, đất đai thì có hạn, còn con người thì cứ sinh sôi. Khi mùa màng khá hơn, người ta sống sót nhiều hơn, và sinh con nhiều hơn. Rồi số miệng ăn đuổi kịp số lương thực. Mức sống lại rơi về chỗ cũ.
+Theo cách nhìn ấy, mỗi phát minh đều được đón nhận, rồi bị nuốt chửng. Chiếc cày tốt hơn không làm cho người nông dân giàu hơn. Nó chỉ làm cho số nông dân đông hơn.
+Ta dễ cười Malthus, vì ông đã đoán sai về tương lai. Nhưng khi nhìn về quá khứ, ông có phần đúng.
+Trong hàng nghìn năm, con người đã làm ra những điều phi thường. Chữ viết, bánh xe, la bàn, giấy, thuốc súng. Các đế chế mọc lên và sụp đổ. Vậy mà mức sống của người bình thường, qua các thế kỷ, gần như không tạo ra được một xu hướng đi lên bền vững.
+Điều trớ trêu là, Malthus viết những dòng ấy đúng vào lúc chiếc bẫy sắp mở ra. Quanh ông, ở nước Anh, những cỗ máy hơi nước đã bắt đầu chạy.
+Vậy vì sao lại là nước Anh? Và vì sao lại là lúc ấy?
+Các nhà sử học vẫn còn tranh luận. Có người chỉ vào than đá, nằm nông và dễ lấy. Có người chỉ vào tiền công, vốn khá cao ở nước Anh, khiến việc thay người bằng máy trở nên có lời.
+Có người nhìn sang vùng hạ lưu sông Trường Giang ở Trung Quốc, và nhận ra rằng, đến tận thế kỷ mười tám, nơi ấy không thua kém nước Anh nhiều như ta vẫn tưởng. Theo họ, than đá và thuộc địa ở châu Mỹ đã giúp châu Âu thoát khỏi giới hạn của đất đai.
+Và có một câu trả lời khác, tinh tế hơn. Ta sẽ gặp nó ở phần sau.
+#
+Trước khi đi tiếp, ta hãy dừng lại một chút, để cảm nhận sức mạnh của thời gian.
+Giả sử có ba ngôi làng, xuất phát giàu như nhau. Làng thứ nhất mỗi năm khá lên một phần trăm. Làng thứ hai, hai phần trăm. Làng thứ ba, bảy phần trăm.
+Trong một năm, bạn đi qua ba ngôi làng, sẽ khó thấy điều gì khác. Có lẽ làng thứ ba sửa được thêm vài mái nhà.
+Nhưng hãy để thời gian trôi. Làng thứ nhất cần khoảng bảy mươi năm để giàu gấp đôi. Làng thứ hai cần ba mươi lăm năm. Làng thứ ba chỉ cần mười năm.
+Sau một trăm năm, làng thứ nhất giàu gấp gần ba lần. Làng thứ hai giàu gấp hơn bảy lần. Còn làng thứ ba, nếu giữ được nhịp ấy, điều mà hầu như chưa nước nào làm được trong cả thế kỷ, thì sẽ giàu gấp hơn tám trăm lần.
+Đó là lý do vì sao, với các nhà kinh tế, chênh lệch một phần trăm không phải là chuyện nhỏ. Một phần trăm, kéo dài đủ lâu, là khoảng cách giữa một đứa trẻ được đi học, và một đứa trẻ phải ra đồng.
+Trong hai thế kỷ qua, nhiều nước công nghiệp tăng trưởng gần hai phần trăm mỗi năm. Con số ấy nghe khiêm tốn. Nhưng nó có nghĩa là, trong một đời đi làm, thu nhập tăng gấp đôi.
+Phép màu không nằm ở tốc độ. Phép màu nằm ở chỗ, nó không dừng lại.
+Và đó chính là điều cần giải thích. Loài người đã nhiều lần khá lên. Nhưng trước đây, lần nào cũng dừng lại.
+#
+Giữa thế kỷ hai mươi, Robert Solow, một nhà kinh tế ở Mỹ, tìm cách đưa câu hỏi ấy vào một mô hình thật đơn giản.
+Hãy tưởng tượng một bác nông dân có một mảnh ruộng. Bác mua chiếc máy cày đầu tiên. Sản lượng tăng vọt. Bác mua chiếc thứ hai. Sản lượng tăng thêm, nhưng ít hơn. Đến chiếc thứ mười, thì nó chỉ nằm trong kho, vì bác chỉ có hai tay.
+Đó là quy luật lợi ích giảm dần. Mỗi cỗ máy thêm vào, lại đem đến ít hơn cỗ máy trước.
+Trong khi đó, máy nào cũng hỏng dần. Càng có nhiều máy, càng tốn công sửa chữa. Đến một lúc, toàn bộ số tiền để dành chỉ vừa đủ để thay những cỗ máy cũ. Và nền kinh tế đứng yên.
+Kết luận của Solow khiến nhiều người bất ngờ. Tiết kiệm nhiều hơn, xây nhiều nhà máy hơn, có thể đưa một nước lên một mức sống cao hơn. Nhưng chỉ riêng điều đó, thì không thể khiến nó tăng trưởng mãi mãi.
+Năm 1957, ông đem ý tưởng ấy ra soi vào số liệu của nước Mỹ, trong bốn mươi năm đầu thế kỷ.
+Trong quãng thời gian đó, sản lượng mỗi giờ làm việc đã tăng gấp đôi. Ông hỏi, bao nhiêu phần là nhờ có thêm máy móc?
+Câu trả lời là, khoảng một phần tám.
+Bảy phần tám còn lại, không giải thích được bằng số máy móc. Ông gọi nó là thay đổi kỹ thuật. Người đời sau gọi nó là phần dư Solow.
+Một nhà kinh tế khác, vào khoảng thời gian ấy, còn gọi thẳng thứ này là thước đo sự thiếu hiểu biết của chúng ta.
+Hãy nghĩ về điều đó một lát. Các nhà kinh tế đi tìm nguồn gốc của sự giàu có. Họ đếm máy móc, đếm nhà xưởng, đếm giờ làm. Đếm xong, họ nhận ra rằng, phần lớn câu trả lời nằm ở chỗ không đếm được.
+Các nghiên cứu sau này đo lường cẩn thận hơn. Họ tính thêm việc người lao động được học hành nhiều hơn, và máy móc tốt hơn theo năm tháng. Phần không giải thích được nhờ vậy mà nhỏ lại. Nhưng nó chưa bao giờ biến mất.
+Mô hình của Solow còn gợi ra một hy vọng. Nếu máy móc đem lại nhiều lợi ích nhất ở nơi còn thiếu máy móc, thì nước nghèo có thể lớn nhanh hơn, và bắt kịp nước giàu.
+Điều đó đã xảy ra ở một số nơi. Nhật Bản, Hàn Quốc, Đài Loan, rồi Trung Quốc. Nhưng nó không xảy ra ở mọi nơi. Có những nước nghèo vẫn cứ đứng yên, từ thế hệ này sang thế hệ khác.
+Vậy là còn hai câu hỏi bỏ ngỏ. Thứ nhất, cái phần không đếm được ấy từ đâu mà ra? Thứ hai, vì sao nó đến được nơi này, mà không đến được nơi kia?
+#
+Câu hỏi thứ nhất dẫn ta đến với Paul Romer.
+Những năm tám mươi, Romer để ý một sự khác biệt rất đơn giản, giữa đồ vật và ý tưởng.
+Nếu tôi có một cái bánh và đưa cho bạn, thì tôi không còn cái bánh. Nếu tôi có một công thức làm bánh và đưa cho bạn, thì cả hai chúng ta đều có công thức.
+Đồ vật thì vơi đi khi chia sẻ. Ý tưởng thì không.
+Các nhà kinh tế gọi đó là tính không cạnh tranh. Cái tên khô khan ấy che giấu một điều gần như phép lạ.
+Hãy lấy một ví dụ. Nước sạch, một ít muối, một ít đường, pha đúng tỷ lệ. Hỗn hợp ấy đã cứu sống hàng chục triệu người bị tiêu chảy, phần lớn là trẻ em.
+Nước đã có từ thuở khai thiên lập địa. Muối và đường cũng đã có từ lâu. Thứ mới mẻ, chỉ là biết cách pha chúng lại với nhau. Và một khi đã biết, thì người thứ một triệu dùng công thức ấy, cũng không làm nó mòn đi chút nào.
+Ở Việt Nam, ta cũng có một câu chuyện như thế. Giữa những năm sáu mươi, các nhà khoa học ở Viện Lúa quốc tế tại Philippines, lai tạo ra một giống lúa thân thấp, chịu được nhiều phân bón mà không đổ. Về đến đồng bằng sông Cửu Long, nông dân gọi nó là Thần Nông tám.
+Vẫn mảnh ruộng ấy, vẫn mặt trời ấy. Nhưng trong hạt giống, có thêm một ý tưởng.
+Từ đây, Romer rút ra một điều quan trọng. Máy móc thì gặp lợi ích giảm dần. Nhưng ý tưởng, vì có thể dùng lại mãi, nên có thể nuôi dưỡng một sự tăng trưởng không dừng.
+Và có một hệ quả thật đáng ngẫm. Trong thế giới của Malthus, thêm một người là thêm một miệng ăn. Trong thế giới của Romer, thêm một người, là thêm một bộ óc có thể nghĩ ra điều gì đó cho tất cả.
+Cùng là một đứa trẻ chào đời. Một lý thuyết nhìn thấy gánh nặng. Một lý thuyết nhìn thấy món quà.
+Nhưng ý tưởng cũng có vấn đề riêng của nó. Nếu ai cũng dùng miễn phí được, thì ai sẽ bỏ công đi tìm?
+Người nghiên cứu cần được ăn. Phòng thí nghiệm cần có tiền. Nếu ý tưởng lập tức thuộc về tất cả, thì phần thưởng cho người tìm ra nó sẽ quá nhỏ. Còn nếu khóa ý tưởng lại quá kỹ, thì thế giới lại mất đi chính cái phép lạ của sự chia sẻ.
+Bằng sáng chế, trường đại học, tiền tài trợ của nhà nước, đều là những cách mà xã hội thử đi trên sợi dây ấy. Chưa có ai đi mà không chao đảo.
+#
+Bây giờ, ta có thể quay lại câu hỏi bỏ dở. Con người lúc nào cũng có ý tưởng. Vậy vì sao đến hai trăm năm trước, ý tưởng mới bắt đầu nuôi nhau lớn lên?
+Nhà sử học kinh tế Joel Mokyr đã dành cả đời cho câu hỏi này. Năm 2025, ông nhận giải Nobel kinh tế.
+Ông phân biệt hai loại hiểu biết. Một loại là biết cách làm. Loại kia là biết vì sao nó hiệu quả.
+Trong phần lớn lịch sử, con người chỉ có loại thứ nhất. Người thợ rèn biết nung sắt đến màu nào thì tốt. Người nông dân biết bón phân thì lúa xanh. Nhưng không ai biết vì sao.
+Khi chỉ biết cách làm, mỗi khám phá là một hòn đảo. Nó có ích, nhưng không chỉ đường đến hòn đảo tiếp theo. Người ta không biết nên thử gì, và không nên phí công vào việc gì.
+Có một câu chuyện buồn về điều này. Giữa thế kỷ mười chín, ở thành Viên, một bác sĩ trẻ tên là Semmelweis nhận thấy rằng, khi các bác sĩ rửa tay bằng dung dịch khử trùng trước khi đỡ đẻ, số sản phụ qua đời giảm hẳn.
+Ông đã đúng. Nhưng ông không giải thích được vì sao. Lúc ấy, người ta chưa hiểu về vi khuẩn. Nhiều đồng nghiệp không tin ông. Phải đến hàng chục năm sau, khi lý thuyết về mầm bệnh ra đời, việc rửa tay mới trở thành điều hiển nhiên.
+Biết cách làm, mà không biết vì sao, thì ngay cả sự thật cũng khó đứng vững.
+Theo Mokyr, điều đặc biệt của châu Âu trong thế kỷ mười bảy và mười tám, là hai loại hiểu biết ấy bắt đầu nói chuyện với nhau. Nhà khoa học tò mò về cái máy bơm. Người thợ máy đọc về áp suất của không khí. Lý thuyết soi đường cho bàn tay, và bàn tay đặt câu hỏi ngược lại cho lý thuyết.
+Nước Anh còn có thêm một thứ. Đó là rất nhiều người thợ khéo léo, những người có thể biến một bản vẽ thành một cỗ máy chạy được.
+Và còn một điều kiện cuối cùng. Xã hội phải chịu được sự thay đổi.
+Vì cái mới nào cũng có người mất. Khi khung cửi máy xuất hiện, người thợ dệt tay mất nghề. Trong lịch sử, đã nhiều lần, các phường hội và những người có quyền thế chặn một phát minh lại, chỉ vì nó đe dọa chỗ đứng của họ.
+Một xã hội có thể thông minh, có thể giàu có, mà vẫn đứng yên. Chỉ cần những người đang ở trên cao, có đủ sức để giữ cho mọi thứ y nguyên.
+#
+Hai người cùng nhận giải Nobel với Mokyr, là Philippe Aghion và Peter Howitt. Họ đưa chính cái mặt gai góc ấy vào trung tâm của lý thuyết.
+Ý tưởng có gốc từ một nhà kinh tế người Áo, Joseph Schumpeter. Ông gọi nó là sự phá hủy sáng tạo.
+Mỗi công ty bỏ tiền ra nghiên cứu, vì mơ được làm người dẫn đầu. Khi thành công, họ hưởng lợi nhuận. Nhưng chính lợi nhuận ấy lại mời gọi người khác đến lật đổ họ. Cây nến nhường chỗ cho đèn dầu. Đèn dầu nhường chỗ cho bóng điện.
+Trong mô hình ấy, nhìn từ xa, nền kinh tế đi lên khá êm ả. Nhưng nhìn gần, ở bên dưới là một cuộc xáo trộn không ngừng. Cửa hàng mở ra, rồi đóng lại. Nghề này sinh ra, nghề kia mất đi.
+Điều này đặt ra một câu hỏi khó. Tăng trưởng quá ít thì xã hội đứng yên. Nhưng những người bị cơn gió ấy thổi ngã, thì ai sẽ đỡ họ dậy?
+Người thợ dệt mất việc năm 1820, không được an ủi gì nhiều, khi biết rằng chắt của mình sẽ sống tốt hơn.
+Một hướng trả lời, là bảo vệ con người, thay vì bảo vệ công việc. Để cho cái cũ được phép ra đi, nhưng giúp người ta có tiền sống, và có cơ hội học nghề mới, trong lúc chuyển từ bờ này sang bờ kia.
+Đây không chỉ là lòng tốt. Nếu cái mới chỉ đem lại nỗi sợ, thì xã hội sẽ chống lại nó. Muốn cơn gió tiếp tục thổi, thì người ta phải tin rằng, mình sẽ không bị cuốn đi mất.
+#
+Ta đã đi được một nửa câu hỏi. Tăng trưởng dài hạn đến từ ý tưởng, và từ một xã hội cho phép ý tưởng sống. Nhưng ý tưởng thì có thể bay qua biên giới. Vậy vì sao có những nơi nó không hạ cánh?
+Hãy hình dung một thành phố tên là Nogales. Giữa thành phố có một hàng rào. Phía bắc là nước Mỹ. Phía nam là Mexico.
+Hai bên có cùng khí hậu. Người dân có chung nguồn gốc, ăn những món giống nhau, nghe những bản nhạc giống nhau. Nhưng phía bắc giàu hơn hẳn, và người ta sống thọ hơn.
+Daron Acemoglu, Simon Johnson và James Robinson dùng hình ảnh ấy để nói rằng, khác biệt không nằm ở đất, cũng không nằm ở người. Nó nằm ở luật chơi. Các nhà kinh tế gọi đó là thể chế.
+Nếu bạn mở một cửa hàng, có ai đến tịch thu nó không? Nếu bạn có tranh chấp, tòa án có nghe bạn không? Nếu người cầm quyền làm sai, có cách nào thay họ không?
+Ở nơi câu trả lời đáng tin, người ta dám đầu tư cho mười năm sau. Ở nơi câu trả lời là tùy vào việc bạn quen ai, thì người khôn ngoan sẽ giữ mọi thứ thật nhỏ, và thật kín.
+Nhưng làm sao biết được thể chế là nguyên nhân, chứ không phải là kết quả? Có thể các nước giàu lên trước, rồi mới có tiền để xây tòa án tốt.
+Ba nhà kinh tế này tìm đến một nơi bất ngờ. Đó là những ghi chép về bệnh tật, của lính tráng và giáo sĩ châu Âu ở các thuộc địa.
+Lập luận của họ như sau. Ở nơi người châu Âu dễ chết vì sốt rét, họ không ở lại. Họ dựng nên một bộ máy để rút của cải đi thật nhanh. Ở nơi họ sống được, họ định cư, và đòi hỏi những luật lệ bảo vệ chính mình. Những luật chơi ấy còn để lại dấu vết đến tận hôm nay.
+Bài báo ra đời năm 2001. Nó trở thành một trong những bài được bàn luận nhiều nhất của ngành. Và năm 2024, ba người nhận giải Nobel.
+Họ còn chỉ ra một sự đảo ngược. Trong số các vùng từng là thuộc địa, nhiều nơi giàu có và đông đúc nhất thời xưa, thì nay lại thuộc nhóm nghèo hơn. Nếu địa lý quyết định tất cả, thì thứ tự ấy đã không đổi chiều.
+#
+Câu chuyện ấy rất đẹp. Nhưng một câu chuyện đẹp, cũng cần được nghi ngờ một cách tử tế.
+Nhà kinh tế David Albouy đi đọc lại những ghi chép về tỷ lệ tử vong. Ông thấy rằng, trong sáu mươi tư nước của mẫu nghiên cứu, có ba mươi sáu nước được gán số liệu của một nước khác. Theo ông, khi sửa lại số liệu, bằng chứng trở nên yếu đi nhiều.
+Ba tác giả đã trả lời, và bảo vệ kết quả của mình. Cuộc tranh luận ấy đến nay vẫn chưa hoàn toàn khép lại.
+Có những người khác lại hỏi một câu khác. Khi người châu Âu đến định cư, họ mang theo luật lệ. Nhưng họ cũng mang theo chính họ. Họ mang theo việc biết chữ, mang theo tay nghề, mang theo thói quen lập trường học. Vậy thứ tạo ra khác biệt là luật chơi, hay là người chơi?
+Lại có người, như Jared Diamond, lùi xa hơn nữa, về tận mười nghìn năm trước. Ông hỏi vì sao có những vùng đất được trời cho lúa mì, bò và ngựa, còn những vùng khác thì không. Theo ông, địa lý đã chia bài từ rất sớm.
+Có lẽ, sẽ công bằng hơn nếu ta nói thế này. Bằng chứng cho thấy thể chế có vai trò, và nhiều nhà kinh tế tin rằng vai trò ấy lớn. Nhưng nói rằng nó là tất cả, thì đi quá xa so với điều mà số liệu cho phép.
+Lịch sử không phải là một phòng thí nghiệm. Ta chỉ có một thế giới, và nó chỉ chạy một lần.
+#
+Bây giờ, ta hãy trở về nhà.
+Vào cuối thế kỷ mười bảy, ở miền Nam nước ta, có một đường ranh giới. Một bên đã thuộc về Đại Việt. Bên kia vẫn nằm ở vùng rìa của đế chế Khơ me.
+Năm 2018, ba nhà kinh tế, trong đó có Melissa Dell, công bố một nghiên cứu về hai bên của đường ranh ấy.
+Phía Đại Việt, làng là đơn vị căn bản của nhà nước. Làng có sổ đinh, sổ điền, có hội đồng, có việc chung phải cùng nhau lo. Phía bên kia, quyền lực đi qua quan hệ cá nhân, giữa người bảo trợ và người đi theo.
+Rồi nhà Nguyễn mở rộng, người Pháp đến, chiến tranh nối tiếp chiến tranh. Cả hai nhà nước cũ đều không còn. Đường ranh ấy cũng không còn trên bản đồ hành chính.
+Vậy mà khi so sánh những ngôi làng nằm sát hai bên, các tác giả thấy rằng, phía từng thuộc Đại Việt lâu hơn, hôm nay có mức sống cao hơn. Trong suốt một trăm năm mươi năm qua, họ cũng khá hơn ở nhiều mặt.
+Cách giải thích mà các tác giả đưa ra, là thói quen làm việc chung. Dân ở những làng ấy tổ chức tốt hơn khi cần xây trường, lo trạm xá, hay giúp đỡ nhà nghèo. Nhà nước cũ đã mất, nhưng cách con người đối xử với nhau thì ở lại.
+Đây là kết quả tại một đường ranh cụ thể, và ta không nên vội suy ra cho cả hai miền. Nhưng nó gợi lên một ý thật đẹp. Thể chế không chỉ nằm trong bộ luật. Nó còn nằm trong ký ức của bàn tay, trong việc người ta có quen ngồi lại với nhau hay không.
+#
+Và còn một câu chuyện nữa, gần hơn nhiều.
+Giữa những năm tám mươi, Việt Nam là một trong những nước nghèo nhất thế giới. Có năm, giá cả tăng hơn bảy trăm phần trăm. Một đất nước của lúa nước mà vẫn thiếu gạo.
+Ruộng đất vẫn ở đó. Nắng mưa vẫn ở đó. Người nông dân vẫn biết cấy cày. Nhưng khi mọi thứ là của chung theo cách không ai thấy phần mình, thì buổi sáng ra đồng, tiếng kẻng gọi mãi mà chân vẫn bước chậm.
+Ngay từ những năm sáu mươi, ở Vĩnh Phúc, ông Kim Ngọc đã thử để người dân nhận khoán ruộng. Ông bị phê bình, và cuộc thử nghiệm phải dừng lại. Hơn hai mươi năm sau, năm 1988, chính sách khoán đến hộ nông dân được áp dụng trên cả nước.
+Năm tám mươi tám, Việt Nam còn phải nhập gạo. Năm tám mươi chín, Việt Nam xuất khẩu hơn một triệu tấn.
+Dĩ nhiên, không phải chỉ một chính sách làm nên tất cả. Giá cả được thả lỏng, thương mại được mở ra, thời tiết cũng góp phần. Nhưng ta khó mà không xúc động trước sự thật giản dị này. Vẫn những con người ấy, trên những thửa ruộng ấy. Thứ thay đổi trước hết, là luật chơi.
+Tính từ năm tám mươi sáu đến nay, sau khi trừ đi lạm phát, sản lượng trên mỗi người dân Việt Nam đã tăng khoảng bảy lần, trong chưa đầy một đời người.
+Nếu bạn hỏi cha mẹ mình về bát cơm độn khoai, độn sắn, rồi nhìn mâm cơm hôm nay, thì bạn đang nhìn thấy tăng trưởng dài hạn. Nó không phải là một đường kẻ trên biểu đồ. Nó ngồi ngay trước mặt bạn.
+Nhưng phần khó hơn có lẽ vẫn ở phía trước. Lớn lên nhờ đưa người từ ruộng vào nhà máy, nhờ học lại những gì thế giới đã biết, là một chặng đường. Lớn lên nhờ tự mình nghĩ ra điều thế giới chưa biết, là một chặng khác.
+Nhiều nước đã đi hết chặng thứ nhất, rồi dừng lại rất lâu ở ngưỡng cửa của chặng thứ hai.
+#
+Còn thế giới nói chung thì sao? Tăng trưởng có tiếp tục mãi được không?
+Có một nghiên cứu khiến người ta phải nghĩ ngợi. Bốn nhà kinh tế, trong đó có Nick Bloom và Chad Jones, đếm xem cần bao nhiêu nhà nghiên cứu để giữ nguyên nhịp tiến bộ.
+Họ nhìn vào con chíp máy tính. Suốt nửa thế kỷ, cứ khoảng hai năm, số linh kiện trên một con chíp lại tăng gấp đôi. Nhìn từ ngoài, đó là một nhịp đều đặn tuyệt đẹp.
+Nhưng để giữ được nhịp ấy, số người nghiên cứu cần có bây giờ, đã nhiều gấp hơn mười tám lần so với đầu những năm bảy mươi.
+Họ thấy chuyện tương tự ở nông nghiệp, ở y học. Ý tưởng dường như ngày càng khó tìm hơn. Quả ở cành thấp đã được hái. Ta vẫn hái được quả, nhưng phải bắc thang cao hơn, và cần nhiều người giữ thang hơn.
+Trong khi đó, ở nhiều nước, người ta sinh ít con đi. Nếu tăng trưởng đến từ số người đi tìm ý tưởng, thì một thế giới ít người hơn, có thể cũng là một thế giới đi chậm hơn.
+Có người hy vọng rằng máy móc biết suy nghĩ sẽ giúp ta tìm tiếp. Có người lo rằng nó sẽ là cơn gió phá hủy mạnh nhất từ trước đến nay. Có lẽ, ta chưa biết. Và nói chưa biết, trong trường hợp này, là câu trả lời thành thật.
+Lại có một câu hỏi khác, sâu hơn. Trái đất có chịu nổi không?
+Nếu tăng trưởng nghĩa là đốt nhiều than hơn, chặt nhiều rừng hơn, thì câu trả lời là không. Nhưng nếu tăng trưởng, như Romer nghĩ, là sắp xếp lại những thứ ta đã có theo cách khôn ngoan hơn, thì giới hạn không nằm ở lượng vật chất. Nó nằm ở trí tưởng tượng, và ở việc ta có chọn đúng hướng hay không.
+Tăng trưởng cho ta tốc độ. Nó không tự cho ta hướng đi. Hướng đi thì phải do con người chọn, cùng nhau.
+#
+Ta hãy gom lại những gì đã nhặt được trên đường.
+Smith cho ta thấy cách người ta đứng cạnh nhau trong một cái xưởng. Ta giàu lên vì biết chia việc.
+Solow cho ta thấy rằng, máy móc thôi thì chưa đủ.
+Romer cho ta thấy thứ duy nhất không vơi đi khi được cho đi.
+Mokyr nhắc rằng, biết cách làm thì chưa đủ, còn cần biết vì sao, và cần một xã hội không sợ câu trả lời.
+Aghion và Howitt nhắc rằng, cái mới nào cũng có cái giá, và có người phải trả.
+Acemoglu, Johnson và Robinson nhắc rằng, tài năng mà không có luật chơi công bằng, thì giống như hạt giống rơi trên đá.
+Và những ngôi làng cũ của Đại Việt nhắc rằng, điều bền nhất mà một xã hội để lại, có khi không phải là thành quách. Đó là thói quen tin nhau, và cùng nhau gánh việc chung.
+Nếu nhìn kỹ, bạn sẽ thấy một sợi chỉ chạy suốt qua tất cả. Nguồn gốc sâu xa của sự giàu có, hóa ra, ít khi nằm ở của cải. Nó nằm ở mối quan hệ giữa người với người.
+Xưởng đinh ghim là một mối quan hệ. Công thức được chia sẻ là một mối quan hệ. Lời hứa rằng không ai cướp mất mùa màng của bạn, cũng là một mối quan hệ.
+Vàng bạc thì có thể bị lấy đi. Nhà máy có thể bị bom san phẳng. Nhưng nhiều nước, sau chiến tranh, đã đứng dậy từ đống đổ nát nhanh hơn người ta tưởng. Bởi vì thứ quý nhất đã không nằm trong những tòa nhà. Nó nằm trong những người còn sống, trong điều họ biết, và trong việc họ còn muốn cùng nhau xây lại.
+Có lẽ, đó cũng là lý do vì sao câu hỏi về sự giàu có của các quốc gia không bao giờ chỉ là chuyện tiền bạc. Hỏi vì sao một nước nghèo, là hỏi vì sao có những đứa trẻ thông minh không được đến trường. Là hỏi bao nhiêu ý tưởng đã không bao giờ ra đời, vì người có thể nghĩ ra nó, phải đi gánh nước cả ngày.
+Và hỏi làm sao để một nước lớn lên, là hỏi làm sao để đứa trẻ tiếp theo không phải như vậy.
+Hai trăm năm trước, bạn gõ cửa một ngôi nhà bất kỳ, và gặp cái nghèo. Hôm nay, ở rất nhiều nơi, người mở cửa cho bạn là một người có đèn để đọc sách, có thuốc khi con ốm, có thời gian để ngồi nghe một câu chuyện.
+Đó không phải là phép màu. Đó là công sức của vô số người, phần lớn không có tên trong sách. Mỗi người thêm vào một chút. Hai phần trăm mỗi năm.
+Và nếu có một điều dịu dàng để mang theo, thì có lẽ là điều này. Những thay đổi lớn nhất của loài người, khi nhìn trong một ngày, đều trông như không có gì xảy ra.
+Vậy nên, nếu hôm nay bạn thấy mình chỉ nhích được một chút, thì cũng không sao. Một chút, mà không dừng lại, là cách mà cả thế giới đã đi được đến đây.
+Cảm ơn bạn đã lắng nghe. Chúc bạn một giấc ngủ yên, và một ngày mai nhích thêm một chút.

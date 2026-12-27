@@ -1,0 +1,136 @@
+Chào bạn. Đây là tập thứ bảy, trong loạt chuyện về những cuộc tranh luận quanh giải Nobel.
+Đêm nay, câu chuyện bắt đầu trong một quán phở, sau giờ đóng cửa.
+Ghế đã úp lên bàn. Cô chủ quán ngồi bên cuốn sổ, với một cây bút chì. Trong quán có ba người làm. Một bác đứng bếp, một cậu chạy bàn, và một chị rửa bát.
+Từ tháng sau, mức lương thấp nhất mà luật cho phép sẽ tăng lên. Cô chủ cộng lại một lần, rồi cộng lại lần nữa.
+Cô có thể tăng giá bát phở thêm một chút. Cô có thể chịu lãi ít đi. Hoặc, cô nhìn về phía bồn rửa bát, nơi nước vẫn đang chảy, và nghĩ, hay là bớt đi một người?
+Chị rửa bát không biết gì cả. Chị đang nghĩ xem, tháng sau có thêm tiền, thì mua cho con đôi giày nào.
+Và còn một người thứ tư, không có mặt trong quán. Đó là một cậu bé ở cuối phố, định tuần tới sẽ đến xin việc.
+Tăng lương tối thiểu, thì giúp chị rửa bát, hay làm chị mất việc? Hay là đóng cánh cửa trước mặt cậu bé kia?
+Câu hỏi nghe đơn giản, đến mức sách vở tưởng đã trả lời xong từ lâu. Rồi có hai người nhấc điện thoại lên, gọi đến bốn trăm quán ăn. Và cả một ngành học cãi nhau, từ ngày ấy đến tận bây giờ.
+Bạn cứ nằm xuống. Quán đóng cửa rồi, không ai gọi món nữa đâu.
+#
+Năm 2021, giải Nobel kinh tế chia làm hai nửa. Một nửa dành cho David Card, vì những nghiên cứu về lao động. Nửa kia dành chung cho Joshua Angrist và Guido Imbens, vì đã giúp ta hiểu, khi nào thì có thể nói rằng, cái này gây ra cái kia.
+Khi điện thoại từ Stockholm gọi đến, Card vừa đi xa về rất muộn, mới thay đồ ngủ, sắp lên giường. Ông tưởng một người bạn cũ ở quê trêu mình.
+Quê ấy là vùng Guelph, ở Canada. Ông lớn lên trong một trang trại bò sữa, mà gia đình đã giữ từ những năm 1820. Ngôi trường đầu tiên của ông chỉ có một phòng học. Hồi sinh viên, ông làm thêm trong xưởng thép, đứng máy cạnh một người thợ lớn tuổi. Được giải rồi, ông vẫn nhận mình là một người bình thường, và nói rằng đóng góp của mình cũng khiêm tốn thôi.
+Nhưng cái mà người đàn ông khiêm tốn ấy chạm vào, thì không khiêm tốn chút nào. Ông chạm vào bài học đầu tiên của kinh tế học.
+Bài học ấy thế này. Cái gì đắt lên, thì người ta mua ít đi. Táo đắt lên, ta ăn ít táo. Sức lao động cũng có giá, và giá ấy là tiền lương. Nếu luật bắt giá phải cao hơn, thì chủ quán sẽ thuê ít người đi. Không phải vì họ ác. Chỉ là phép tính.
+Và người mất việc trước tiên, sẽ là người yếu nhất. Người trẻ nhất, ít học nhất, vụng về nhất. Tức là đúng những người mà đạo luật muốn giúp.
+Lý lẽ này rất đẹp, và rất đáng nể. Nó cảnh báo rằng, lòng tốt có thể làm đau người ta. Suốt mấy chục năm, phần đông các nhà kinh tế tin như vậy.
+Hồi còn là nghiên cứu sinh, Card đã thấy có gì đó không ổn trong cách người ta chứng minh nó. Những nghiên cứu cũ theo dõi người lương thấp, và thấy một năm sau, họ hay mất việc hơn. Thế là họ kết luận, do lương tối thiểu tăng. Nhưng Card nhận ra rằng, người lương thấp thì năm nào cũng hay mất việc hơn, dù lương tối thiểu có tăng hay không.
+Vậy bài học có thể vẫn đúng. Chỉ là chưa ai thật sự kiểm tra nó cho đàng hoàng.
+#
+Nếu bạn đã nghe loạt bài trước, có thể bạn còn nhớ câu chuyện này. Hôm ấy ta chỉ đi ngang qua. Đêm nay, ta dừng lại lâu hơn.
+Ngày mồng một tháng tư, năm 1992, bang New Jersey của nước Mỹ tăng lương tối thiểu. Từ bốn đô la hai mươi lăm xu, lên năm đô la lẻ năm xu một giờ. Bên kia sông, bang Pennsylvania thì giữ nguyên.
+Đạo luật ấy suýt nữa đã không thành. Nó được thông qua từ mấy năm trước, lúc kinh tế còn khá. Đến khi sắp áp dụng, thì New Jersey đã rơi vào suy thoái. Nghị viện bỏ phiếu để giãn ra làm hai năm, và chỉ thiếu một chút là thành công. Cuối cùng, mức lương mới vẫn có hiệu lực, đúng ngày.
+Vậy là có hai vùng đất nằm cạnh nhau, cùng thời tiết, cùng một nền kinh tế đang ốm. Một bên tăng lương, một bên thì không. Người ta gọi đó là một thí nghiệm tự nhiên. Không ai định làm, nhưng cuộc đời đã làm hộ.
+Card cùng người bạn Alan Krueger chọn những quán bán thức ăn nhanh. Ở đó, lương thấp, việc giống nhau, bánh mì kẹp thịt bên này sông cũng như bên kia sông. Khoảng một tháng trước ngày tăng, nhóm của họ gọi điện đến bốn trăm mười quán. Ở đây có bao nhiêu người làm? Lương người mới vào là bao nhiêu? Một suất ăn giá bao nhiêu?
+Tám tháng sau, họ gọi lại.
+Có ba mươi chín quán không trả lời điện thoại. Và đây là chi tiết mà tôi thích. Họ cho người đến tận nơi, từng quán một, để xem vì sao. Quán đóng cửa hẳn rồi, hay chỉ đang sửa? Vì nếu có quán chết vì phải tăng lương, thì chính những quán ấy sẽ không nhấc máy. Quên đếm họ, là quên mất người đau nhất. Họ tìm thấy sáu quán đã đóng cửa vĩnh viễn.
+Rồi họ cộng lại. So với Pennsylvania, việc làm ở các quán bên New Jersey không giảm. Con số còn nghiêng về phía tăng, chừng mười ba phần trăm.
+Ngay trong New Jersey, có những quán vốn đã trả cao hơn mức mới, nên luật chẳng chạm đến. Những quán ấy thay đổi gần như y hệt các quán bên kia sông. Đó là một phép thử nữa, cho thấy hai bên có thể so được với nhau.
+Kết luận của họ viết rất chừng mực. Đại ý là, không tìm thấy bằng chứng nào cho thấy lần tăng lương ấy làm giảm việc làm, ở những quán ăn này.
+Bạn hãy để ý mấy chữ cuối. Lần tăng lương ấy. Ở những quán ăn này.
+#
+Trong nhiều nghề, nếu bạn tìm ra điều lạ, người ta sẽ tò mò. Ở đây, người ta nổi giận.
+James Buchanan, một nhà kinh tế từng nhận giải Nobel, viết rằng, đại ý, ai nói tăng lương tối thiểu mà việc làm lại tăng, thì cũng như nói rằng kinh tế học chẳng có lấy một chút khoa học nào. Ông còn dùng một lời mắng rất nặng, dành cho những đồng nghiệp tin vào chuyện ấy. Tôi xin không đọc lại nó, lúc đêm khuya thế này.
+Vì sao phải giận đến thế?
+Hãy thử đứng vào chỗ của ông. Với ông, đây không phải là chuyện mấy cái bánh mì. Nếu quy luật cầu không đúng với sức lao động, thì còn đúng với cái gì? Nếu mỗi khi có một bảng số liệu lạ, ta lại vứt đi một nguyên lý đã được kiểm nghiệm ở khắp nơi, thì ngành này còn lại gì? Có khi một cái nhiệt kế hỏng thì dễ tin hơn, là nước bỗng nhiên sôi ở nhiệt độ khác.
+Đó là một lập luận nghiêm túc. Trong khoa học, điều càng lạ thì càng cần bằng chứng chắc.
+Còn Card thì mất bạn. Nhiều năm sau, ông kể rằng, việc này làm ông mất rất nhiều bạn bè. Có cả những người ông quen từ hồi còn ở Chicago. Với họ, ông như đã phản bội cả ngành.
+Điều trớ trêu là, ông chưa từng kêu gọi tăng lương tối thiểu. Ông nói rõ rằng, không có chỗ nào trong cuốn sách, hay trong những bài viết khác, ông đề nghị như vậy. Với ông, lương tối thiểu giống như một cái đòn bẩy. Ông cắm nó vào, để xem thị trường lao động bên trong thật sự chạy ra sao.
+Ông đoán, có lẽ người ta sợ rằng, nghiên cứu ấy sẽ thành tấm giấy phép, cho những ai muốn đặt lương ở bất cứ mức nào cũng được. Ông bảo, đó không phải là tinh thần của nó.
+Rồi ông bỏ đi, sang những đề tài khác. Ông không muốn cả đời đứng gác cho một bài báo cũ.
+Nhưng cuộc cãi nhau thì ở lại. Và người đứng ra nhận nó, là một người cũng tên David.
+#
+David Neumark, cùng với William Wascher, đặt ra một câu hỏi rất thẳng. Các anh gọi điện hỏi người quản lý, hôm nay có bao nhiêu người làm. Liệu ông ấy có nhớ đúng không?
+Bạn thử nghĩ mà xem. Đang giờ đông khách, có người gọi đến hỏi, quán anh có bao nhiêu người làm trọn ngày, bao nhiêu người làm nửa buổi? Ông quản lý có thể nói đại một con số. Tám tháng sau, một người khác nhấc máy, và cũng nói đại một con số.
+Vậy thì đừng hỏi trí nhớ. Hãy hỏi cuốn sổ lương. Ở đó, mỗi giờ làm là một đồng tiền thật.
+Họ gom sổ lương của hai trăm ba mươi quán, thuộc đúng những chuỗi quán ấy, ở hai bên dòng sông. Và họ thấy hai điều.
+Điều thứ nhất. Trong số liệu gọi điện, việc làm ở các quán nhảy lên nhảy xuống, mạnh gấp ba lần so với trong sổ lương. Giống như một chiếc cân bị rung.
+Điều thứ hai thì làm người ta giật mình. Khi tính lại bằng sổ lương, kết quả đảo ngược. So với bên kia sông, việc làm ở New Jersey giảm khoảng bốn phẩy sáu phần trăm.
+Cùng một dòng sông. Cùng những chuỗi quán ấy. Cùng một mùa xuân. Một bên thấy tăng, một bên thấy giảm.
+Card và Krueger không ngồi yên. Họ xin được số liệu mà các chủ quán phải nộp cho cơ quan nhà nước, đầy đủ hơn nhiều. Trong đó, việc làm ở New Jersey tăng bằng, hoặc nhanh hơn một chút, so với bên kia sông. Rồi họ mở chính mẫu sổ lương kia ra xem. Họ cho rằng, chỗ khác biệt phần lớn nằm ở một nhóm nhỏ các quán, của cùng một người chủ, bên Pennsylvania.
+Hai bài ấy, một bài chất vấn và một bài trả lời, cùng được in trong một số tạp chí, năm hai nghìn. Bài nọ nằm ngay sau bài kia.
+Bên nào thắng? Sách không ghi. Nhưng nếu gạt hết giận dữ đi, thì có một điều cả hai bài cùng cho thấy. Không bên nào tìm được một cú sập. Người ta cãi nhau về vài phần trăm, tăng hay giảm. Còn cái cảnh các quán ăn đồng loạt đuổi người, thì không ai thấy.
+Neumark sẽ nhắc ta một câu, và câu ấy cũng đúng. Với người nằm trong vài phần trăm ấy, thì đó là cả một trăm phần trăm.
+Phía ông còn một lý lẽ nữa, mà tôi thấy nên nghe cho hết. Muốn giúp người nghèo, đâu chỉ có một cách. Nhà nước có thể bù thêm tiền cho những người đi làm mà lương thấp. Khi ấy, cả xã hội cùng góp. Còn lương tối thiểu thì trông như miễn phí, vì nó không nằm trong ngân sách nào. Nhưng nó không miễn phí. Có người đang trả, chỉ là không ai gửi hóa đơn cho ta xem.
+#
+Bây giờ, ta hỏi câu khó hơn. Nếu Card đúng, thì tại sao lại đúng? Vì sao thuê người đắt hơn, mà không thuê ít đi?
+Hãy trở lại với một chi tiết, mà chính Card đã nghĩ ngợi rất nhiều. Những chuỗi quán ăn nhanh ở Mỹ, có lúc treo thưởng một trăm đô la, cho nhân viên nào rủ được bạn vào làm.
+Nghe thì bình thường. Nhưng trong sách, điều ấy không thể xảy ra. Trong sách, cứ trả đúng giá thị trường, thì muốn bao nhiêu người cũng có. Vậy mà ở đây, quán thiếu người, thiếu hoài. Nếu thiếu người, sao không tăng lương lên?
+Vì tăng cho người mới, thì phải tăng cho cả những người đang làm. Đắt lắm. Thà để thiếu một chân.
+Hãy thử tính cho một quán nhỏ. Quán có ba người, mỗi người lĩnh mười đồng. Muốn có người thứ tư, phải trả mười một đồng. Mà ba người kia biết được, thì cũng đòi mười một. Vậy nên người thứ tư ấy không tốn mười một đồng. Người ấy tốn mười bốn đồng. Cô chủ thở dài, và gỡ tấm biển tuyển người xuống.
+Card nghĩ rằng, mỗi người chủ có một chút quyền lực trên tiền lương. Chỉ một chút thôi. Vì người làm công không thể đổi chỗ trong một buổi sáng. Quán khác thì xa hơn. Ở đây có người bạn thân. Ở đây được về đúng giờ đón con. Biết vậy, nên người chủ có thể trả thấp hơn một chút, mà người ta vẫn chưa bỏ đi.
+Ý tưởng này không mới. Nó đã được viết ra từ năm 1933, bởi một nhà kinh tế nữ người Anh, tên là Joan Robinson. Rồi nó nằm trong góc sách, suốt mấy chục năm.
+Trong một thế giới như thế, lương tối thiểu có thể làm một việc rất lạ. Nó không đập vỡ phép tính. Nó đổi phép tính. Nếu luật bảo rằng, ai cũng phải được mười một đồng, thì cô chủ đằng nào cũng đã trả mức ấy cho ba người kia rồi. Người thứ tư bây giờ chỉ tốn đúng mười một đồng. Lạ thế đấy. Lương cao hơn, mà thuê thêm một người lại rẻ đi. Chỗ trống lâu nay, bỗng có người đến ngồi.
+Nhưng hãy cẩn thận. Phép lạ này chỉ có một đoạn thôi. Luật mà bảo hai mươi đồng, thì cô chủ không những không thuê người thứ tư, mà còn phải nhìn lại ba người kia.
+Vài thập niên sau, có những nhà nghiên cứu đem ý này ra thử, trong ngành bán lẻ ở Mỹ. Họ chia các vùng theo số lượng nơi tuyển người. Ở vùng có nhiều chủ tranh nhau, lương tối thiểu tăng thì việc làm giảm. Đúng như sách cũ. Ở vùng chỉ có vài ông chủ lớn, thì gần như không giảm, có nơi còn tăng. Đúng như Robinson.
+Tôi nghĩ, đây là chỗ đẹp nhất của câu chuyện. Hai bên cãi nhau xem quy luật nào đúng. Rồi hóa ra, câu cần hỏi là, đúng ở đâu.
+#
+Đúng ở đâu? Đúng với ai? Hai người còn lại trong giải Nobel năm ấy đã dành cả sự nghiệp cho câu hỏi này.
+Năm 1990, Guido Imbens, một chàng trai người Hà Lan, đến Harvard xin việc. Trong số những người ở đó, có một người không muốn nhận anh. Người ấy là Joshua Angrist. Ông thấy đề tài của Imbens không thú vị lắm.
+Harvard vẫn nhận. Và hai người trở thành bạn.
+Sáng thứ bảy nào họ cũng gặp nhau, ở một nơi không sang trọng gì. Phòng giặt đồ, dưới tầng hầm khu nhà của Angrist. Họ ngồi lên những chiếc máy giặt đang trống, chờ quần áo khô, và nói về nguyên nhân và kết quả. Đến thứ hai, Imbens mang tới một tờ giấy, viết lại từng bước, rất ngay ngắn.
+Về sau, bảo tàng Nobel xin một kỷ vật. Imbens nói rằng, ông định gửi một hộp bột giặt.
+Trong căn phòng ấy, họ nghĩ về một chuyện nặng nề, mà ta đã kể ở loạt bài trước. Lá thăm nhập ngũ, trong thời chiến tranh Việt Nam. Có người đằng nào cũng tình nguyện đi. Có người có giấy miễn, gọi cũng không đi. Lá thăm chỉ thật sự đổi đời một nhóm. Đó là những người đi, chỉ vì bị gọi tên.
+Và họ nhận ra rằng, mọi con số rút ra từ lá thăm ấy, chỉ nói về nhóm người này mà thôi. Không phải về mọi người lính. Không phải về mọi thanh niên. Imbens có một câu rất thật thà. Đại ý là, đó có thể không phải điều bạn muốn biết nhất, nhưng bạn chỉ có được chừng ấy thôi.
+Hồi đầu, gần như chẳng mấy ai để ý đến bài viết của họ. Trong số ít người ủng hộ sớm, có Card và Krueger. Rồi dần dần, cả một thế hệ học theo.
+Có người thì không phục. Angus Deaton, mà ta đã gặp ở tập đầu tiên của loạt này, có một hình ảnh rất đau. Đại ý là, anh để cho ánh đèn rơi vào đâu thì rơi, rồi tuyên bố rằng, chỗ sáng ấy chính là chỗ tôi muốn tìm từ đầu.
+Bây giờ, hãy đem ngọn đèn ấy soi lại New Jersey. Nó chiếu rất rõ. Nhưng nó chiếu vào đâu? Vào quán ăn nhanh. Vào một lần tăng, chưa đến một đô la. Vào tám tháng. Nó không chiếu vào xưởng may, không chiếu vào mười năm sau. Và nó không chiếu vào một mức tăng gấp đôi.
+#
+Ta kê ghế nóng ra. Người ngồi trước là Card.
+Câu thứ nhất. Tám tháng thì có đủ không? Khi lương tăng, người chủ không đuổi ai ngay. Họ còn cái chảo, cái bàn, còn hợp đồng thuê nhà. Nhưng đến khi cái bếp hỏng, họ mua một cái bếp cần ít người hơn. Đến khi hết hợp đồng, họ không mở thêm quán nữa. Việc làm không mất đi trong một ngày. Nó chỉ lặng lẽ không sinh ra. Chính Card và Krueger cũng viết rằng, nghiên cứu của họ không đo được hết chuyện những quán mới có mở ra hay không, dù họ có thử một phép kiểm tra, và không thấy điều gì xấu.
+Câu thứ hai. Cậu bé ở cuối phố đâu rồi? Đếm số người trong quán, thì có thể thấy vẫn ba người. Nhưng có khi, đó là ba người khác. Lương cao hơn thì người giỏi hơn cũng muốn vào. Cô chủ chọn một chị có kinh nghiệm, và cậu bé không bao giờ được gọi. Con số thì đứng yên. Mà người bên trong con số thì đã đổi.
+Câu thứ ba, và chính Card với Krueger đã nêu ra trước. Ở New Jersey, giá một suất ăn tăng nhanh hơn bên kia sông, khoảng bốn phần trăm. Vừa đủ để bù cho tiền lương. Nhưng theo cái lý thuyết về ông chủ có quyền lực, nếu thuê thêm người, bán thêm hàng, thì giá phải giảm chứ, sao lại tăng? Họ thừa nhận thẳng rằng, lý thuyết ấy giải thích được chuyện việc làm, mà không giải thích được chuyện giá cả. Bức tranh vẫn còn thiếu một mảnh.
+Và mảnh ấy đưa ta đến một câu hỏi nữa. Nếu người chủ không trả, thì ai trả? Phần nào, là người ngồi ăn. Mà ai hay ngồi ăn ở những quán rẻ tiền? Có khi, lại chính là một chị rửa bát ở quán khác.
+Câu cuối cùng là về ranh giới. Năm 2006, có người hỏi ông về những mức tăng rất lớn. Card không hề né. Ông nói rằng, đại ý, nếu bắt trả đến hai mươi đô la một giờ, và làm thật nghiêm, thì sẽ có rắc rối rất lớn. Rồi ông nói thêm rằng, ông không nghĩ chuyện ấy sẽ xảy ra ở Mỹ.
+Bạn hãy nhớ giúp tôi con số này. Hai mươi đô la.
+#
+Đến lượt Neumark, và những người bênh bài học cũ.
+Câu thứ nhất là thế này. Nếu sách đúng, và đúng ở khắp nơi, thì sao những vụ mất việc lại khó tìm đến thế? Bốn nhà kinh tế đã gom một trăm ba mươi tám lần tăng lương tối thiểu ở các bang của Mỹ, trong gần bốn mươi năm. Họ làm một việc rất khéo. Họ đếm những việc trả dưới mức mới, bị biến mất. Rồi họ đếm những việc trả ngay trên mức mới, vừa xuất hiện. Hai con số ấy gần như bằng nhau. Nghĩa là, phần lớn những việc ấy không chết đi. Nó chỉ bước lên một bậc. Năm năm sau, vẫn vậy.
+Nói cho đủ, chính họ cũng thấy có dấu hiệu việc làm giảm, ở những ngành phải bán hàng đi xa, cạnh tranh với nơi khác. Quán phở thì không dọn ra nước ngoài được. Xưởng may thì có thể.
+Câu thứ hai. Neumark từng gom gần như mọi bài đã công bố về chuyện này ở Mỹ, từ đầu những năm chín mươi. Rồi ông viết cho chính tác giả của chúng để hỏi, con số chính của anh chị là con số nào? Kết quả là, phần nhiều con số nằm về phía mất việc. Rõ nhất là với người trẻ, và người ít học.
+Đó là một điểm rất nặng cho phía ông. Nhưng người bên kia sẽ hỏi lại. Cộng nhiều nghiên cứu lại, có làm cho nó đúng hơn không, nếu nhiều cái cùng mắc một lỗi? Những bang hay tăng lương tối thiểu, và những bang không bao giờ tăng, vốn đã đi trên hai con đường khác nhau. Còn Card và Krueger thì từ lâu đã ngờ rằng, tạp chí thích in những kết quả giống sách hơn. Khi cái cân đã nghiêng từ lúc người ta chọn đồ đặt lên, thì đọc số cũng chưa chắc đã công bằng. Và chính bài của Neumark cũng ghi rằng, với những nghiên cứu chỉ nhìn vào các ngành lương thấp, thì bằng chứng không nghiêng hẳn về một phía như vậy.
+Câu thứ ba. Khi thấy việc làm giảm một chút, có thể nói ngay rằng, luật ấy có hại không? Nếu một trăm người được thêm tiền, và một người mất việc, thì xã hội được hay mất?
+Đây không còn là câu hỏi về con số. Năm 2021, văn phòng ngân sách của Quốc hội Mỹ thử ước tính một dự luật, đưa lương tối thiểu cả nước lên mười lăm đô la. Theo họ, mười bảy triệu người sẽ được tăng lương. Gần một triệu người thoát nghèo. Và một triệu tư người sẽ không còn việc.
+Con số ấy cũng bị cãi. Có người bảo, phần mất việc đã bị tính quá tay. Nhưng cứ tạm cho là nó đúng đi. Cùng một tờ giấy ấy, có người đọc rồi thấy phải làm ngay. Có người đọc rồi thấy không thể làm. Họ không hề khác nhau về phép tính. Họ khác nhau ở chỗ, nỗi khổ của ai thì nặng hơn.
+#
+Khoa học đôi khi phải chờ rất lâu, mới có người dám thử.
+Lần thứ nhất là ở thành phố Seattle. Từ năm 2015, thành phố này nâng lương tối thiểu lên từng bước, tới mười ba đô la, rồi hơn nữa. Hai nhóm nghiên cứu cùng nhìn vào đó.
+Một nhóm ở Berkeley xem các quán ăn, và không thấy mất việc. Một nhóm ngay tại thành phố thì có trong tay thứ rất hiếm. Đó là số giờ làm của từng người. Ở bước tăng thứ hai, trong những việc lương thấp, họ thấy tiền công mỗi giờ tăng khoảng ba phần trăm. Nhưng số giờ làm thì giảm chừng chín phần trăm. Tính ra, người lương thấp lại mang về ít tiền hơn.
+Người bên kia phản bác ngay. Số liệu ấy đã bỏ ra ngoài những chuỗi có nhiều cửa hàng. Mà thành phố lúc ấy đang phất lên, nhiều việc lương thấp biến thành việc lương cao hơn, chứ không phải biến mất.
+Rồi chính nhóm nghiên cứu ấy làm thêm một việc rất đáng trọng. Họ đi theo từng con người. Và bức tranh mềm ra. Người đang có việc thì phần lớn vẫn giữ được việc. Tính trung bình, mỗi tuần có thêm chừng mười đô la. Nhưng gần như toàn bộ số tiền ấy về tay những người đã có kinh nghiệm. Người mới thì không được gì đáng kể. Và những người chưa kịp vào, thì vào ít đi.
+Chị rửa bát thì khá hơn một chút. Cậu bé cuối phố thì chờ lâu hơn một chút.
+Lần thứ hai thì còn ly kỳ hơn. Bạn còn nhớ con số hai mươi đô la không?
+Tháng tư năm 2024, bang California bắt các chuỗi quán ăn nhanh lớn trả đúng hai mươi đô la một giờ. Từ mười sáu đô la, nhảy lên trong một lần. Công bằng mà nói, hai mươi đô la hồi Card trả lời phỏng vấn thì đáng giá hơn bây giờ nhiều. Dù vậy, đây là một phép thử mà mấy chục năm trước, không ai dám mơ tới. Lại đúng là quán ăn nhanh.
+Và kết quả là gì? Bạn đoán xem.
+Hai người ở Berkeley nói rằng, lương tăng rõ, giá nhích lên khoảng một phần trăm rưỡi, việc làm không giảm. Một nhóm khác thì nói rằng, việc làm giảm khoảng ba phần trăm sau một năm, và nhiều hơn sau hai năm. Tức là chừng hai mươi nghìn chỗ làm.
+Ba mươi mấy năm. Máy tính mạnh hơn biết bao nhiêu lần. Vậy mà ta lại đứng đúng bên dòng sông cũ.
+Nhưng có một điều đã khác. Nhóm thứ hai không chỉ đưa ra một con số. Họ thử một nghìn bốn trăm bốn mươi cách tính khác nhau, mà cách nào cũng có vẻ hợp lý. Hơn chín phần mười cho kết quả âm. Nhưng nhẹ hay nặng thì trải ra rất rộng, tùy vào bang nào được chọn để so. Phía bên kia thì vẫn giữ kết luận của mình, và nói rằng, nhóm ấy chưa xử lý đúng chuyện mùa vụ. Đây đều là những nghiên cứu còn rất mới. Bạn hãy nghe với một chút dè dặt.
+Còn một nghiên cứu nữa đi vào từng cửa hàng. Ở những chuỗi lớn nhất, việc làm gần như không đổi. Ở những chuỗi nhỏ hơn, việc làm giảm, cửa hàng đóng nhiều hơn, và mở ít đi. Vậy là có khi cả hai bên cùng đúng. Con số chung đã giấu đi, người nào phải gánh.
+#
+Bây giờ, ta kê bàn ra. Tôi chưa tìm thấy buổi nào mà Card, Neumark, Angrist và Imbens ngồi lại, chỉ để nói về chuyện này. Họ có một cái bàn bằng giấy, là số tạp chí năm hai nghìn ấy. Còn bàn đêm nay thì do tôi hình dung, dựa trên những gì họ đã viết. Alan Krueger thì không còn nữa. Ông mất hai năm trước ngày trao giải. Ta để cho ông một chiếc ghế trống.
+Câu hỏi thứ nhất. Có ai ở đây tin rằng, tăng lương tối thiểu bao nhiêu cũng được, mà không mất gì không?
+Không ai cả. Card lắc đầu trước tiên.
+Câu thứ hai. Có ai tin rằng, cứ tăng một xu là việc làm sẽ sập không?
+Cũng không. Trong những bài ta vừa kể, con số của Neumark là vài phần trăm. Đó không phải là một cơn bão.
+Vậy là khoảng cách giữa họ hẹp hơn ta tưởng, khi nghe họ mắng nhau. Một người bảo, với mức tăng vừa phải, thiệt hại gần như bằng không. Một người bảo, nhỏ, nhưng có thật, và rơi vào người trẻ, người ít học. Ủy ban Nobel thì chọn cách nói ở giữa. Đại ý là, tác động xấu có, nhưng nhỏ, và nhỏ hơn nhiều so với điều người ta tin, ba mươi năm về trước.
+Vậy họ còn khác nhau ở đâu?
+Một là ở chỗ, nghi ngờ thì nên nghiêng về phía nào. Khi số liệu mờ, Neumark tin vào quy luật cũ, vì nó đã đúng ở rất nhiều nơi. Card thì để cho nơi ấy tự nói, vì mỗi ông chủ có thể là một câu chuyện riêng.
+Hai là ở chỗ, ta nhìn vào ai. Người này nhìn chị rửa bát, và thấy đôi giày mới của con chị. Người kia nhìn ra cửa, và thấy một cậu bé vừa quay đi. Cả hai người ấy đều có thật. Chỉ có điều, chị rửa bát thì có thể lên tiếng cảm ơn. Còn cậu bé thì không biết rằng mình vừa mất một điều gì.
+Imbens ngồi nghe, rồi có lẽ sẽ hỏi rất nhẹ. Các anh đang nói về quán nào, mức tăng nào, thành phố nào, và trong bao lâu? Bởi vì có thể, các anh không cãi nhau về cùng một câu hỏi.
+Tôi nghĩ, đó là món quà thật của giải Nobel năm ấy. Nó không cho ta câu trả lời về tiền lương. Nó dạy ta hỏi thêm một câu, trước khi nổi giận. Câu trả lời này, đúng với ai?
+#
+Ta quay lại quán phở. Cô chủ vẫn ngồi bên cuốn sổ. Bút chì đã mòn đi một chút.
+Những con số đêm nay là của nước Mỹ. Chúng không cho cô biết phải làm gì. Ở một nơi khác, với nhiều người làm không có hợp đồng, thì câu chuyện có thể khác hẳn. Phải có ai đó, ở ngay đây, chịu khó đi gõ cửa từng quán một.
+Còn cô chủ, thì cô làm điều mà rất nhiều người chủ vẫn làm. Cô tăng giá một chút. Cô chịu lãi ít đi một chút. Cô bảo cậu chạy bàn, em rửa giúp chị mấy cái bát lúc vắng khách. Và chưa có ai phải nghỉ. Ít ra là tháng này.
+Rồi cô gạch đi một dòng nhỏ ở cuối trang. Dòng ấy ghi, tuyển thêm một người. Không ai nhìn thấy cô gạch.
+Chị rửa bát có đôi giày cho con. Điều đó là thật. Cái dòng bị gạch kia, cũng là thật.
+Trước khi ngủ, tôi xin để lại ba câu hỏi.
+Lần gần nhất bạn thấy vui vì một điều tốt vừa xảy ra, có ai đứng ở ngoài cửa, mà bạn không nhìn thấy không?
+Nếu một việc giúp được một trăm người, và làm khổ một người, thì bạn sẽ nói gì, với riêng người ấy?
+Và trong những điều bạn tin chắc nhất, có điều nào bạn học được từ sách, mà chưa từng nhấc điện thoại lên để hỏi thử?
+Tôi không trả lời hộ bạn được. Những người thông minh nhất trong nghề đã hỏi suốt hơn ba mươi năm, và đêm nay họ vẫn còn thức. Bạn thì không cần phải thức cùng họ.
+Trong quán, nước ở bồn đã khóa. Bát đã úp lên giá, từng cái một, ráo dần. Nồi nước dùng để lửa thật nhỏ, cho sáng mai. Cô chủ gấp cuốn sổ lại, và tắt ngọn đèn cuối cùng.
+Con phố yên rồi. Mai còn dài.
+Cảm ơn bạn đã lắng nghe. Chúc bạn ngủ ngon.

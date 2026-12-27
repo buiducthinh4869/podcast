@@ -1,0 +1,166 @@
+Chào bạn. Hôm nay, câu hỏi của chúng ta nghe rất nhỏ, nhưng nó nằm bên dưới gần như mọi câu hỏi khác.
+Làm sao ta biết được điều gì gây ra điều gì?
+Bạn đau đầu, bạn uống thuốc, rồi bạn hết đau. Có phải nhờ thuốc không? Hay là cơn đau vốn dĩ đã sắp qua?
+Bạn học đại học, và bây giờ bạn có việc làm tốt. Có phải nhờ tấm bằng không? Hay một người như bạn, dù không học, cũng sẽ tìm được đường đi?
+Một thành phố tuyển thêm cảnh sát. Năm sau, tội phạm lại nhiều hơn. Vậy cảnh sát làm tăng tội phạm sao? Hay thành phố tuyển thêm người, chính vì đã thấy tội phạm đang tăng?
+Cả đời, ta sống bằng những câu trả lời cho loại câu hỏi này. Ta chọn nghề, chọn thuốc, chọn chính sách. Vậy mà phần lớn thời gian, ta chỉ thấy hai điều đi cùng nhau, rồi đoán rằng điều này kéo theo điều kia.
+Khoảng bốn mươi năm trước, các nhà kinh tế nhận ra rằng, chính họ cũng đang đoán nhiều hơn họ tưởng.
+Câu chuyện hôm nay kể về việc họ đã học cách nghi ngờ mình như thế nào. Người ta gọi nó là cuộc cách mạng độ tin cậy.
+#
+Hãy bắt đầu từ chỗ khó nhất.
+Giả sử có một cô gái tên là Mai. Năm mười tám tuổi, Mai đứng trước hai con đường. Một con đường dẫn đến giảng đường. Con đường kia dẫn đến một xưởng may gần nhà.
+Mai chọn giảng đường. Mười năm sau, cô kiếm được hai mươi triệu một tháng.
+Vậy đại học đã đem lại cho Mai điều gì? Muốn biết, ta phải so sánh Mai của hôm nay, với một cô Mai khác. Đó là cô Mai đã đi vào xưởng may, cũng vào buổi sáng năm ấy, cũng với tính cách ấy, cũng với cha mẹ ấy.
+Nhưng cô Mai kia không tồn tại. Không ai gặp được cô. Không có bộ số liệu nào ghi lại lương của cô.
+Đó là vấn đề căn bản của suy luận nhân quả. Với mỗi con người, ta chỉ thấy một cuộc đời. Cuộc đời còn lại, cuộc đời không được sống, thì mãi mãi nằm trong im lặng.
+Các nhà thống kê, từ Neyman đến Donald Rubin, đã cho ý tưởng này một ngôn ngữ chính xác. Họ gọi đó là những kết quả tiềm năng. Mỗi người mang trong mình nhiều kết quả có thể xảy ra. Nhưng cuộc sống chỉ mở một chiếc hộp. Những chiếc còn lại, đóng kín.
+Có lẽ, bạn đã từng nằm trong đêm và nghĩ về những chiếc hộp đóng kín của mình. Nếu ngày ấy mình đi. Nếu ngày ấy mình ở lại. Nếu mình đã nói câu ấy.
+Nhân quả, hóa ra, là một câu hỏi về nỗi tiếc nuối. Chỉ có điều, nó được viết bằng ký hiệu toán học.
+Vì không thể gặp cô Mai kia, ta đành đi tìm một người giống Mai. Ta lấy những người không học đại học, rồi so lương của họ với lương của Mai.
+Nhưng ở đây có một cái bẫy. Người không học đại học, đâu chỉ khác Mai ở tấm bằng. Có thể nhà họ nghèo hơn. Có thể trường cấp ba của họ xa hơn. Có thể họ yêu một công việc khác. Khi ta so sánh hai nhóm, ta đang so tất cả những khác biệt ấy cùng một lúc.
+Các nhà kinh tế gọi đó là thiên lệch chọn mẫu. Nói cho giản dị, thì con người không ngẫu nhiên mà ở vào chỗ của mình. Họ đã chọn, hoặc đã được chọn, trước khi ta đến.
+#
+Trước khi đến với các nhà kinh tế, ta hãy ghé qua London, năm 1854.
+Thành phố đang có dịch tả. Người ta đổ bệnh vào buổi sáng, và có khi mất ngay trong ngày. Phần lớn thầy thuốc tin rằng, bệnh lan theo khí độc, theo mùi hôi của những khu phố nghèo.
+Bác sĩ John Snow thì nghĩ khác. Ông ngờ rằng bệnh nằm trong nước.
+Nhưng làm sao chứng minh? Khu có nước bẩn thường cũng là khu nghèo. Khu nghèo thì không khí cũng tệ. Mọi thứ đi cùng nhau. Đúng cái bẫy mà ta vừa nói.
+Rồi Snow tìm thấy một điều lạ. Ở phía nam thành phố, có hai công ty cùng bán nước. Đường ống của họ đan xen nhau, trên cùng những con phố. Nhà này mua của công ty này. Nhà sát vách mua của công ty kia. Nhiều người thậm chí không biết mình đang dùng nước của ai.
+Trước đó không lâu, một công ty đã dời chỗ lấy nước lên thượng nguồn, nơi dòng sông sạch hơn. Công ty kia thì vẫn lấy nước ở chỗ cũ, nơi cống rãnh đổ ra.
+Vậy là, không ai cố ý, thành phố đã tự làm một thí nghiệm khổng lồ. Hàng trăm nghìn người, giàu có, nghèo có, được chia thành hai nhóm. Họ hít cùng một bầu không khí. Họ chỉ khác nhau ở dòng nước.
+Snow đi gõ cửa từng nhà. Rồi ông đếm.
+Ở những nhà dùng nước bẩn, cứ mười nghìn nhà, có ba trăm mười lăm người chết vì dịch tả. Ở những nhà dùng nước sạch hơn, con số ấy là ba mươi bảy.
+Chuyện này xảy ra nhiều năm trước khi người ta thật sự nhìn nhận vi khuẩn gây bệnh tả. Snow không biết thủ phạm trông như thế nào. Nhưng ông biết nó đi bằng đường nào.
+Điều đáng nhớ ở đây, không phải là một phép tính khó. Phép tính của Snow chỉ là một phép chia. Thứ quý giá, là con mắt đã nhận ra rằng, ở góc phố ấy, cuộc đời vô tình chia bài một cách công bằng.
+Hơn một trăm năm sau, các nhà kinh tế sẽ quay lại với đúng con mắt ấy.
+#
+Đầu thế kỷ hai mươi, ở nước Anh, có một buổi uống trà đã đi vào lịch sử.
+Một nữ khoa học nói rằng, bà có thể nếm ra, một tách trà sữa được rót trà trước, hay rót sữa trước. Những người ngồi quanh bàn mỉm cười. Nhưng một người trong số đó, nhà thống kê Ronald Fisher, lại nghiêm túc hỏi, làm sao kiểm tra được điều này?
+Ông nghĩ ra cách pha tám tách. Bốn tách rót trà trước. Bốn tách rót sữa trước. Rồi đưa cho bà theo một thứ tự ngẫu nhiên.
+Nếu chỉ đoán mò, khả năng đoán đúng tất cả là một phần bảy mươi. Vậy nếu bà đoán đúng hết, ta có lý do để tin rằng, bà thật sự nếm ra được.
+Cái hay nằm ở chữ ngẫu nhiên. Phít sơ không cần liệt kê mọi thứ có thể gây nhiễu. Độ nóng của trà, độ dày của tách, tâm trạng của người nếm. Ông để cho sự ngẫu nhiên lo tất cả những điều ấy, kể cả những điều ông chưa nghĩ tới.
+Đây là một ý tưởng sâu hơn vẻ ngoài của nó. Ta thường nghĩ ngẫu nhiên là kẻ thù của hiểu biết. Nhưng ở đây, ngẫu nhiên là bạn. Chính vì đồng xu không biết gì về ta, nên nó công bằng với ta.
+Nếu ta tung đồng xu để quyết định ai được uống thuốc thật, ai uống thuốc giả, thì hai nhóm sẽ giống nhau, về trung bình, ở mọi thứ khác. Giống về tuổi, về giàu nghèo, về can đảm, về nỗi buồn. Giống cả ở những thứ không ai đo được.
+Khi đó, nhóm này trở thành cuộc đời không được sống của nhóm kia. Ta không gặp được cô Mai thứ hai. Nhưng ta gặp được cả một nhóm người, mà tính chung lại, đóng được vai của cô.
+Y học đã đi theo con đường này. Còn kinh tế học thì đứng nhìn, với một chút ghen tị. Ta đâu thể tung đồng xu để cho người này học đại học, còn người kia thì không. Ta đâu thể tung đồng xu để quyết định nước nào có lạm phát.
+Hay ít ra, người ta đã từng nghĩ vậy.
+#
+Không làm được thí nghiệm, các nhà kinh tế trông cậy vào một công cụ khác. Đó là hồi quy.
+Ý tưởng thật hấp dẫn. Nếu hai nhóm khác nhau về tuổi, ta kiểm soát tuổi. Nếu khác nhau về thu nhập của cha mẹ, ta kiểm soát thu nhập của cha mẹ. Cứ thế, ta thêm vào từng biến, cho đến khi hai nhóm trở nên có thể so sánh được.
+Những năm bảy mươi, máy tính trở nên phổ biến hơn. Trước đây, chạy một hồi quy mất cả buổi. Giờ thì chạy một trăm cái trong một đêm cũng được.
+Và ở đó, một điều không hay bắt đầu nảy sinh.
+Khi bạn chạy được một trăm cái, thì bạn sẽ báo cáo cái nào? Thêm biến này, kết quả là dương. Bỏ biến kia, kết quả thành âm. Người viết biết điều đó. Người đọc thì không.
+Năm 1983, nhà kinh tế Edward Leamer viết một bài báo với cái tên đầy châm chọc. Có thể dịch thoáng là, hãy lấy trò bịp ra khỏi kinh tế lượng.
+Ông kể rằng, thời còn đi học, ông thấy việc chạy mô hình diễn ra ở tầng hầm, còn lý thuyết kinh tế lượng thì được giảng ở tầng trên. Ở tầng trên, mọi thứ thanh sạch. Dưới hầm, người ta thử hết cách này đến cách khác. Điều khiến ông ngỡ ngàng là, vẫn những con người ấy, đi lên đi xuống cầu thang, mà không thấy có gì mâu thuẫn.
+Rồi ông viết một nhận xét buồn. Đại ý là, gần như chẳng ai còn coi trọng phân tích số liệu của người khác nữa.
+Ba năm sau, một nhà nghiên cứu trẻ tên là Robert LaLonde làm một việc rất khéo.
+Ở Mỹ, từng có một chương trình đào tạo nghề, trong đó người tham gia được chọn ngẫu nhiên. Vì là ngẫu nhiên, nên ta biết khá rõ tác động thật của nó.
+LaLonde giả vờ như mình không biết. Ông bỏ nhóm đối chứng thật đi, và thay vào đó là những người lấy từ các cuộc khảo sát thông thường, giống như các nhà kinh tế vẫn làm. Rồi ông dùng những phương pháp tốt nhất thời ấy, để xem chúng có tìm lại được câu trả lời đúng hay không.
+Phần nhiều là không. Có phương pháp cho kết quả quá cao, có phương pháp cho kết quả quá thấp. Và nếu không có đáp án trong tay, bạn không có cách nào biết ai đúng.
+Hãy thử hình dung cảm giác khi đọc bài báo ấy, vào năm 1986. Giống như bạn đã dùng một chiếc la bàn suốt nhiều năm, rồi có người đem nó đến một nơi mà ai cũng biết hướng bắc ở đâu. Và chiếc kim chỉ sang phía khác.
+#
+Từ sự bối rối ấy, một nhóm nhà kinh tế trẻ, nhiều người ở quanh trường Princeton, rút ra một bài học giản dị.
+Đừng hỏi trước tiên là, tôi nên chạy mô hình nào. Hãy hỏi, trong thế giới này, ở đâu đã có một đồng xu được tung lên?
+Joshua Angrist tìm thấy một đồng xu theo đúng nghĩa đen. Và nó gắn với một chương đau thương, mà người Việt Nam chúng ta biết rất rõ.
+Trong thời kỳ chiến tranh Việt Nam, nước Mỹ tổ chức bốc thăm để gọi nhập ngũ. Người ta bốc ngày sinh. Hai thanh niên cùng tuổi, cùng khu phố. Một người sinh ngày này, được gọi. Người kia sinh hôm sau, được ở nhà.
+Bình thường, nếu so lương của cựu binh với người không đi lính, ta sẽ gặp lại cái bẫy cũ. Người đi lính vốn đã khác người ở nhà. Nhưng ngày sinh bốc trúng thì không liên quan gì đến tài năng, hay hoàn cảnh.
+Angrist dùng lá thăm ấy để tính. Ông thấy rằng, vào đầu những năm tám mươi, rất lâu sau khi rời quân ngũ, những cựu binh da trắng kiếm được ít hơn khoảng mười lăm phần trăm, so với những người tương tự không phải đi.
+Một lá thăm, mười mấy năm sau, vẫn còn nằm trong phiếu lương.
+Đằng sau con số ấy là những con người. Và ở phía bên kia đại dương, có hàng triệu người mà cuộc chiến lấy đi nhiều hơn thế rất nhiều, nhưng không nằm trong bộ số liệu nào. Số liệu cho ta thấy rõ một góc. Nó không cho ta quyền quên những góc còn lại.
+Kỹ thuật mà Angrist dùng, gọi là biến công cụ. Ý tưởng là tìm một thứ đẩy nhẹ người ta về một phía, mà bản thân nó không dính líu gì đến kết quả, ngoài con đường ấy.
+Giống như bạn muốn biết ánh sáng có giúp cây lớn nhanh hơn không. Bạn không thể tin vào những cái cây tự mọc ở chỗ nắng, vì có thể đất ở đó cũng tốt hơn. Nhưng nếu một cơn gió tình cờ làm gãy một cành lớn, và để nắng rọi xuống một khoảng vườn, thì cơn gió ấy là công cụ của bạn.
+Năm 1991, Angrist cùng Alan Krueger còn dùng một cơn gió nhẹ hơn nữa. Đó là quý sinh.
+Ở nhiều bang của Mỹ, trẻ em được nghỉ học khi đến một độ tuổi nhất định. Em nào sinh đầu năm, thường vào lớp khi đã lớn hơn, nên được phép nghỉ học khi mới học được ít hơn một chút. Chỉ là vài tuần, vài tháng. Nhưng trên hàng trăm nghìn người, sự chênh lệch nhỏ xíu ấy hiện ra. Và họ dùng nó để ước lượng xem, một năm đi học đáng giá bao nhiêu.
+Thật khó mà không thấy thú vị. Sinh vào tháng Một hay tháng Mười hai, lại có thể nói cho ta biết điều gì đó về giá trị của trường học.
+#
+Có một người bạn khác trong nhóm ấy. Tên ông là David Card.
+Năm 1992, bang New Jersey tăng lương tối thiểu, từ bốn đô la hai mươi lăm xu, lên năm đô la lẻ năm xu một giờ. Ngay bên kia sông, bang Pennsylvania thì giữ nguyên.
+Lý thuyết đơn giản trong sách giáo khoa nói rằng, giá của lao động tăng thì người ta sẽ thuê ít đi. Nghe rất hợp lý.
+Card và Krueger đi hỏi hơn bốn trăm cửa hàng bán thức ăn nhanh, ở cả hai bên. Họ hỏi trước khi luật có hiệu lực. Rồi họ quay lại hỏi, sau đó vài tháng.
+Điều họ làm thật khéo. Họ không chỉ so New Jersey trước và sau. Vì trong mấy tháng ấy, kinh tế cũng có thể tự thay đổi. Họ cũng không chỉ so hai bang với nhau. Vì hai bang vốn đã khác nhau.
+Họ lấy sự thay đổi ở bên này, trừ đi sự thay đổi ở bên kia. Bang hàng xóm trở thành tấm gương, cho thấy điều gì có lẽ đã xảy ra, nếu không có luật mới.
+Sinh viên ngày nay gọi đó là khác biệt trong khác biệt. Bác sĩ Snow ngày xưa cũng đã từng nghĩ gần như thế.
+Kết quả là, họ không thấy việc làm ở New Jersey giảm đi, so với bang bên cạnh.
+Bài báo gây ra một cơn bão. Có người nổi giận. Có người dùng số liệu khác, và tìm thấy kết quả ngược lại. Card và Krueger trả lời. Cuộc tranh luận về lương tối thiểu còn kéo dài đến tận bây giờ.
+Nhưng hãy để ý xem, người ta tranh luận về điều gì. Không phải là, lý thuyết của ai đẹp hơn. Mà là, bang bên cạnh có phải là tấm gương tốt không? Số liệu thu thập có đáng tin không? Mấy tháng có đủ dài không?
+Đó là sự thay đổi thật sự. Người ta vẫn bất đồng. Nhưng họ bất đồng về những thứ có thể kiểm tra được.
+Mà giả định của phương pháp này cũng rất dễ nói thành lời. Nếu không có chính sách, hai bên sẽ đi song song với nhau. Ta không bao giờ chứng minh được điều đó, vì nó lại nói về một thế giới không xảy ra. Ta chỉ có thể nhìn lại quá khứ, xem trước kia hai bên có đi song song hay không, rồi lấy đó làm một lý do để tin.
+Một lý do để tin. Không phải là một bằng chứng tuyệt đối.
+#
+Có một loại đồng xu mà bạn đã gặp rất gần. Đó là điểm chuẩn.
+Hãy nghĩ về một trường đại học lấy điểm chuẩn hai mươi bảy. Em này được hai mươi bảy, và đỗ. Em kia được hai mươi sáu phẩy chín, và trượt.
+So sánh tất cả những em đỗ với tất cả những em trượt thì không công bằng. Em ba mươi điểm khác xa em mười lăm điểm. Nhưng hai em ở sát hai bên vạch thì sao?
+Giữa hai mươi bảy và hai mươi sáu phẩy chín, có khi chỉ là một câu khoanh vội. Một đêm khó ngủ. Một dòng đọc sót. Về năng lực, về ý chí, về gia cảnh, các em gần như giống nhau. Vậy mà cuộc đời rẽ sang hai hướng.
+Các nhà kinh tế gọi đó là hồi quy gián đoạn. Ý tưởng này do hai nhà tâm lý giáo dục đưa ra từ năm 1960, khi nghiên cứu về học bổng. Nó ngủ yên gần bốn mươi năm, rồi mới được kinh tế học đánh thức.
+Đẹp, và cũng hơi buồn. Nơi mà chính sách khắc nghiệt nhất, nơi một vạch kẻ mỏng chia đôi những người giống nhau, lại là nơi ta nhìn thấy sự thật rõ nhất.
+Nhưng cũng phải nhớ rằng, kết quả ở sát vạch chỉ nói về những người ở sát vạch. Nó không nói cho ta biết, một em mười lăm điểm sẽ ra sao, nếu được nhận vào.
+Và điều kiện là không ai tự đẩy mình qua vạch được. Nếu điểm có thể xin, có thể sửa, thì những người ở ngay trên vạch không còn giống những người ở ngay dưới nữa. Khi ấy, đồng xu đã bị ai đó cầm trong tay.
+#
+Giữa những năm chín mươi, một số người đi thêm một bước. Nếu không tìm thấy đồng xu, thì sao ta không tự tung?
+Ở miền tây nước Kenya, trẻ em thiếu sách giáo khoa. Điều hiển nhiên là phải phát thêm sách. Michael Kremer và các đồng nghiệp chọn ngẫu nhiên một số trường để phát trước, rồi so sánh.
+Hóa ra, điểm số trung bình gần như không nhúc nhích. Chỉ những em vốn đã giỏi nhất là khá lên. Một lý do mà các tác giả nêu, là sách viết bằng tiếng Anh, trong khi với phần lớn các em, đó không phải là tiếng mẹ đẻ. Cuốn sách nằm trong tay, mà cánh cửa vẫn đóng.
+Lòng tốt đã có. Tiền đã có. Chỉ là, vấn đề nằm ở một chỗ khác.
+Ở miền bắc Ấn Độ, Abhijit Banerjee, Esther Duflo và các cộng sự nghiên cứu về tiêm chủng. Ở những ngôi làng ấy, chỉ một phần rất nhỏ trẻ em được tiêm đủ mũi.
+Có phải vì cha mẹ không tin vắc xin? Hay vì trạm xá quá xa, mà y tá lại thường vắng mặt?
+Họ đưa đội tiêm lưu động về làng, có mặt đúng hẹn. Tỷ lệ tiêm đủ tăng lên khoảng mười tám phần trăm. Ở một số làng, họ tặng thêm cho mỗi lần tiêm một túi đậu lăng nhỏ. Tỷ lệ ấy lên đến ba mươi chín phần trăm.
+Một túi đậu. Nó không thuyết phục ai thay đổi niềm tin. Nó chỉ biến việc để mai tính, thành việc hôm nay làm luôn.
+Có một điều dịu dàng trong những nghiên cứu này. Chúng không coi người nghèo là người thiếu hiểu biết. Chúng hỏi rất kiên nhẫn, điều gì đang thật sự cản đường họ. Và đôi khi, câu trả lời nhỏ đến mức, từ xa không ai nhìn thấy.
+Năm 2019, Banerjee, Duflo và Kremer nhận giải Nobel. Hai năm sau, đến lượt Card, Angrist, và Guido Imbens.
+Alan Krueger không có mặt trong ngày ấy. Ông đã qua đời hai năm trước đó. Giải Nobel không trao cho người đã khuất. Nhưng trong những lời phát biểu hôm đó, nhiều người đã nhắc đến tên ông.
+#
+Mọi cuộc cách mạng, khi thắng rồi, đều có nguy cơ tin vào mình quá mức. Vậy nên, bây giờ ta hãy lắng nghe những tiếng nói phản biện.
+Hãy trở lại với quý sinh. Ba nhà nghiên cứu ở Michigan, trong đó có hai người khi ấy còn là học viên, thử một trò tinh quái. Họ bỏ quý sinh thật ra khỏi số liệu, và thay bằng quý sinh giả, do máy tính bốc ngẫu nhiên.
+Quý sinh giả thì không thể cho ta biết điều gì về trường học. Vậy mà khi chạy theo cách dùng rất nhiều công cụ cùng lúc, họ vẫn nhận được một con số trông rất tử tế, với sai số trông rất nhỏ.
+Bài học là, khi cơn gió quá nhẹ, ta dễ nghe thấy tiếng của chính mình, mà tưởng đó là tiếng gió. Các nhà kinh tế gọi đó là công cụ yếu. Và hơn ba trăm nghìn quan sát cũng không cứu được ta khỏi nó.
+Rồi còn câu chuyện về bến cảng Mariel.
+Năm 1980, khoảng một trăm hai mươi lăm nghìn người Cuba vượt biển sang Mỹ, trong vài tháng. Rất nhiều người ở lại Miami. Lực lượng lao động của thành phố bỗng tăng khoảng bảy tám phần trăm.
+David Card xem xét điều gì đã xảy ra với tiền lương của người lao động ở đó. Ông gần như không thấy tác động nào.
+Hơn hai mươi lăm năm sau, George Borjas, bản thân cũng là một người Cuba di cư sang Mỹ từ nhỏ, mở lại đúng sự kiện ấy. Ông chỉ nhìn vào những người đàn ông chưa học hết phổ thông, và thấy lương của họ giảm rất mạnh.
+Những người khác lại xem xét kết quả của Borjas. Họ chỉ ra rằng, nhóm mà ông chọn rất nhỏ. Và đúng vào những năm ấy, thành phần của mẫu khảo sát cũng thay đổi. Borjas trả lời rằng, sự thay đổi đó không giải thích được kết quả của ông.
+Cùng một sự kiện. Cùng một thành phố. Những người thông minh, thành thật, vẫn đọc ra những câu chuyện khác nhau.
+Đồng xu đã được tung. Nhưng ta vẫn phải quyết định, nhìn vào ai, so với ai, và trong bao lâu. Mỗi quyết định ấy là một ngã rẽ nhỏ. Và chiếc cầu thang của Leamer, vẫn còn ở đó.
+Có một nghiên cứu rất hay về điều này. Người ta đưa cho hai mươi chín nhóm phân tích cùng một bộ số liệu, và cùng một câu hỏi. Trọng tài bóng đá có rút thẻ đỏ nhiều hơn với cầu thủ da sẫm màu hay không? Hai mươi nhóm thấy có mối liên hệ có ý nghĩa thống kê. Chín nhóm thì không.
+Không ai gian dối. Họ chỉ rẽ ở những ngã rẽ khác nhau.
+#
+Và có một phản biện sâu hơn nữa. Nó đến từ Angus Deaton, và từ James Heckman, đều là những người từng nhận giải Nobel.
+Họ hỏi, giả sử bạn đã biết chắc rằng, chương trình này có hiệu quả ở ngôi làng này. Vậy thì sao? Nó có hiệu quả ở ngôi làng khác không? Mười năm nữa thì thế nào? Nếu cả nước cùng làm thì sao?
+Một thí nghiệm nói cho ta biết điều gì đã xảy ra. Nó không tự nói cho ta biết vì sao. Mà nếu không biết vì sao, thì ta không biết có mang nó đi nơi khác được hay không.
+Tập trước, ta đã gặp ý này rồi. Biết cách làm, và biết vì sao nó hiệu quả, là hai loại hiểu biết khác nhau. Muốn đi xa, ta cần cả hai.
+Imbens và Angrist cũng đã rất thành thật về giới hạn này. Năm 1994, họ chỉ ra rằng, một biến công cụ chỉ cho ta biết tác động đối với một nhóm người. Đó là những người thay đổi quyết định, chính vì cú đẩy ấy.
+Lá thăm nhập ngũ không nói gì về người đằng nào cũng tình nguyện đi. Nó cũng không nói gì về người tìm được mọi cách để không phải đi. Nó chỉ nói về người đi vì bị gọi.
+Vậy nên, mỗi con số ta tìm được, đều có một địa chỉ. Đọc con số mà quên địa chỉ, là đọc sai.
+Còn một nỗi lo khác. Khi ta chỉ được phép trả lời những câu hỏi có đồng xu, ta dễ thôi không hỏi những câu không có đồng xu.
+Có một câu chuyện cũ về người say đánh rơi chìa khóa. Anh ta loay hoay tìm dưới cột đèn. Có người hỏi, anh đánh rơi ở đây à? Anh đáp, không, tôi đánh rơi ở đằng kia. Nhưng ở đây mới có ánh sáng.
+Vì sao có nước giàu, có nước nghèo? Điều gì gây ra khủng hoảng? Trật tự thế giới rồi sẽ đi về đâu? Đó là những chiếc chìa khóa rơi trong bóng tối. Không có thí nghiệm nào thật gọn cho chúng.
+Bỏ rơi những câu hỏi ấy, chỉ vì chúng khó trả lời cho sạch sẽ, thì cũng là một cách đánh mất sự thật.
+Có lẽ, vì thế mà nhiều nhà kinh tế hôm nay cố đi bằng cả hai chân. Dùng một thí nghiệm tự nhiên để đứng cho vững. Rồi dùng lý thuyết, để bước sang nơi mà thí nghiệm không với tới.
+#
+Trước khi khép lại, tôi muốn kể một câu chuyện, trong đó mọi thứ gặp nhau.
+Những năm bảy mươi, giá dầu tăng, và chính phủ Indonesia có tiền. Họ quyết định xây trường tiểu học. Trong khoảng năm năm, hơn sáu mươi mốt nghìn ngôi trường mọc lên. Tính trung bình, cứ một nghìn trẻ em, có thêm khoảng hai ngôi trường.
+Gần ba mươi năm sau, Esther Duflo, khi ấy còn rất trẻ, đặt câu hỏi. Những ngôi trường ấy có thay đổi được cuộc đời của ai không?
+So sánh nơi có nhiều trường với nơi có ít trường thì không được. Vì chính phủ cố ý xây nhiều hơn ở nơi trẻ em ít đi học. Nhìn thoáng qua, ta sẽ thấy nơi nhiều trường lại học kém hơn, rồi rút ra một kết luận ngược đời.
+Bà nhận ra rằng, có hai sự khác biệt chồng lên nhau. Thứ nhất là nơi sinh. Có vùng xây nhiều, có vùng xây ít. Thứ hai là năm sinh. Có đứa trẻ còn đủ nhỏ để kịp bước vào ngôi trường mới. Có đứa trẻ đã mười hai tuổi, và lỡ mất rồi.
+Hai anh em trong cùng một nhà. Người anh sinh sớm vài năm, lớn lên trước khi có trường. Người em sinh sau, vừa kịp nghe tiếng trống khai giảng đầu tiên.
+Khi so sánh như vậy, Duflo thấy rằng, những đứa trẻ kịp lứa ở vùng được xây nhiều trường, đi học lâu hơn, và khi lớn lên, kiếm được nhiều hơn. Theo ước lượng của bà, mỗi năm đi học thêm, làm tiền lương tăng khoảng bảy đến mười phần trăm.
+Các kỹ thuật dùng những mô hình kiểu này, sau đó còn được xem xét lại rất kỹ. Mấy năm gần đây, nhiều nhà kinh tế lượng chỉ ra rằng, khi chính sách đến từng nơi vào những thời điểm khác nhau, cách tính quen thuộc có thể cho ra kết quả lệch lạc. Thế là cả ngành lại quay về, sửa công cụ của mình.
+Có người thấy điều đó đáng nản. Còn tôi thấy nó đáng quý. Một ngành khoa học đáng tin, không phải là ngành chưa bao giờ sai. Đó là ngành có thói quen đi tìm chỗ sai của mình.
+Nhưng điều khiến câu chuyện này ở lại lâu, không phải là phương pháp. Mà là hình ảnh người anh và người em.
+Ta hay nghĩ cuộc đời mình là do mình làm nên. Rồi ta nhìn vào số liệu, và thấy có những ngã rẽ lớn, được quyết định bởi năm ta sinh ra, ngôi làng ta lớn lên, lá thăm có ngày sinh của ta, hay một phần mười điểm.
+Các nhà kinh tế đi tìm sự ngẫu nhiên, để hiểu nguyên nhân. Nhưng dọc đường, họ cũng tình cờ cho ta thấy một điều khác. Đó là, có bao nhiêu may rủi nằm trong mỗi đời người.
+#
+Vậy ta mang theo được gì từ cuộc cách mạng này?
+Có thể bạn sẽ quên biến công cụ, quên hồi quy gián đoạn. Nhưng có ba câu hỏi nhỏ, đáng để giữ lại.
+Câu thứ nhất là, so với cái gì? Khi ai đó nói rằng một điều có hiệu quả, hãy nhẹ nhàng hỏi, so với cái gì? Điều gì sẽ xảy ra, nếu ta không làm?
+Câu thứ hai là, vì sao người này có, mà người kia không? Ai đã chọn? Nếu câu trả lời là vì họ vốn đã khác nhau, thì hãy cẩn thận.
+Và câu thứ ba là, điều gì sẽ khiến tôi đổi ý? Nếu không có gì khiến mình đổi ý được, thì thứ mình đang giữ có lẽ không phải là hiểu biết. Nó là niềm tin.
+Ba câu hỏi ấy không chỉ dành cho nghiên cứu. Chúng dành cho cả những lúc ta phán xét người khác.
+Ta thấy một người thành công, và nghĩ, vì họ giỏi. Ta thấy một người thất bại, và nghĩ, vì họ lười. Nhưng ta có thấy được cuộc đời không được sống của họ đâu. Ta không biết, ở vào chỗ của họ, chính mình sẽ ra sao.
+Và chúng cũng dành cho những lúc ta phán xét chính mình.
+Có những đêm, ta nằm nghĩ rằng, giá như ngày ấy mình chọn khác, thì mọi thứ đã tốt đẹp hơn. Nhưng sự thật là, ta không biết. Không ai biết cả. Con đường không đi, luôn trông có vẻ phẳng phiu, vì ta chưa từng vấp ngã trên đó.
+Ta đang so một cuộc đời có thật, đầy bụi và mồ hôi, với một cuộc đời tưởng tượng, nơi mọi thứ đều diễn ra suôn sẻ. Bất kỳ nhà kinh tế lượng nào cũng sẽ nói với bạn rằng, đó là một phép so sánh không công bằng.
+Nhóm đối chứng của đời bạn, không tồn tại. Vậy nên, bạn được phép thôi trách mình vì đã không giống nó.
+Kinh tế học đã mất nhiều thập kỷ, để học nói một câu rất ngắn. Chúng tôi không chắc. Và sau đó, học thêm một câu nữa. Nhưng đây là lý do vì sao chúng tôi nghĩ vậy, và đây là chỗ mà chúng tôi có thể sai.
+Có lẽ, độ tin cậy không đến từ việc nói to hơn. Nó đến từ việc chỉ cho người khác thấy, cần gõ vào đâu để kiểm tra bức tường của mình.
+Ngoài kia, có vô số đồng xu vẫn đang được tung lên. Phần lớn, ta không nhìn thấy. Cơn mưa đến muộn một ngày. Chuyến xe lỡ một phút. Một người ngồi xuống bên cạnh ta, thay vì ngồi ở hàng ghế khác.
+Ta không điều khiển được chúng. Ta chỉ có thể nhìn chúng bằng đôi mắt tò mò, và sống thật tử tế, với mặt đồng xu mà mình nhận được.
+Bây giờ, bạn có thể để những câu hỏi ấy nằm yên. Chúng đã đợi rất lâu rồi. Đợi thêm một đêm nữa, cũng không sao.
+Cảm ơn bạn đã lắng nghe. Chúc bạn ngủ ngon.

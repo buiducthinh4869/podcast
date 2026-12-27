@@ -1,0 +1,156 @@
+Chào bạn. Hôm nay, tôi mời bạn đến dự một phiên tòa.
+Phiên tòa này không có thẩm phán. Cũng không ai bị kết án. Chỉ có hai bên, và một câu hỏi mà những người học kinh tế đã cãi nhau hơn một trăm năm.
+Vì sao kinh tế học lại cần đến toán học?
+Hay hỏi cho công bằng hơn. Toán học cho kinh tế học nhìn thấy điều gì? Và nó khiến kinh tế học không nhìn thấy điều gì?
+Bạn sẽ ngồi ở ghế bồi thẩm. Tôi sẽ cố gắng trình bày lý lẽ của cả hai bên cho thật đầy đủ. Còn kết luận, tôi xin để lại cho bạn.
+Trước khi bắt đầu, ta hãy nhìn vào cái tên. Kinh tế học được gọi là một môn khoa học xã hội. Khoa học, và xã hội. Hai chữ ấy đứng cạnh nhau rất yên bình trên giấy. Nhưng có lẽ, toàn bộ cuộc tranh luận hôm nay nằm ở khoảng trống giữa chúng.
+#
+Hãy bắt đầu với một người thuộc về cả hai phía.
+Alfred Marshall là một trong những người xây nền cho kinh tế học hiện đại. Đường cung và đường cầu cắt nhau, hình vẽ mà sinh viên nào cũng thuộc, trở nên phổ biến phần lớn là nhờ ông.
+Ông vốn là dân toán. Ở trường đại học Cambridge, ông tốt nghiệp ngành toán với thứ hạng nhì toàn khóa. Nếu có ai đủ sức viết kinh tế học bằng phương trình, thì đó là ông.
+Vậy mà năm 1906, trong một lá thư gửi người học trò cũ, ông chia sẻ những quy tắc của riêng mình.
+Hãy dùng toán như một thứ chữ viết tắt, chứ đừng dùng nó như một cỗ máy để đi tìm sự thật. Giữ nó cho đến khi làm xong. Rồi dịch nó ra lời. Rồi minh họa bằng những ví dụ quan trọng trong đời sống. Và sau đó, hãy đốt phần toán đi.
+Quy tắc cuối cùng còn thú vị hơn. Nếu không tìm được ví dụ nào trong đời sống, thì hãy đốt luôn cả phần lời. Ông nói thêm rằng, việc này ông làm khá thường xuyên.
+Bạn hãy hình dung cảnh ấy. Một người giỏi toán, ngồi bên lò sưởi, bỏ từng trang giấy vào lửa.
+Bên nào cũng có thể gọi ông làm nhân chứng. Người nghi ngờ toán sẽ nói, bạn thấy không, chính ông ấy đã đốt nó. Còn người bênh vực toán sẽ đáp, nhưng ông ấy phải viết nó ra trước đã.
+Và ông cũng không hẳn đã đốt hết. Trong cuốn sách lớn nhất của mình, ông đặt phần toán vào phụ lục, ở cuối sách. Nó vẫn ở đó, lặng lẽ, dành cho ai muốn kiểm tra.
+#
+Bên bênh vực lên tiếng.
+Lý lẽ đầu tiên của bên bênh vực rất giản dị. Lời nói thì trơn. Ta có thể nói một điều nghe rất xuôi tai, mà không nhận ra rằng nó tự mâu thuẫn.
+Hãy nghe thử đoạn lập luận này. Giá gạo tăng, nên người ta mua gạo ít đi. Vì người ta mua ít đi, nên giá gạo giảm. Vì giá giảm, nên người ta lại mua nhiều lên. Vì mua nhiều lên, nên giá lại tăng.
+Vậy cuối cùng, giá gạo tăng hay giảm? Từng câu nghe đều đúng. Ghép lại, ta đi hết một vòng tròn, và trở về nơi xuất phát mà chẳng biết thêm gì.
+Chỗ nhầm rất tinh tế. Chữ mua, trong đoạn ấy, đã âm thầm đổi nghĩa. Có lúc, nó nói về việc người ta phản ứng với giá. Có lúc, nó nói về việc chính nhu cầu đã thay đổi. Hai điều khác nhau, nhưng dùng chung một chữ.
+Khi viết ra thành hai đường, một đường cho người bán, một đường cho người mua, thì sự nhầm lẫn biến mất. Giá và lượng được xác định cùng một lúc, ở nơi hai đường gặp nhau. Không có cái nào chạy trước, cái nào chạy sau.
+Nhà kinh tế Paul Samuelson, người ta đã gặp ở những tập trước, mở đầu cuốn sách nổi tiếng của mình bằng một câu rất ngắn, mượn của một nhà vật lý. Toán học là một ngôn ngữ.
+Nếu nó là một ngôn ngữ, thì nó là một ngôn ngữ khó tính. Nó không cho phép bạn đổi nghĩa một chữ ở giữa câu. Nó bắt bạn khai ra mọi thứ mình đang giả định. Và nếu bạn nói sai, thì người khác có thể chỉ tay vào đúng dòng sai ấy.
+Đó là một điều đáng quý mà ta ít để ý. Với một bài văn hay, người ta có thể cãi nhau hàng chục năm, xem tác giả thật sự muốn nói gì. Với một phép chứng minh, một sinh viên năm nhất cũng có thể giơ tay và nói, thưa thầy, dòng thứ ba chưa đúng.
+Ở điểm này, toán có một thứ gần như là bình đẳng. Nó không quan tâm bạn là ai.
+#
+Lý lẽ thứ hai của bên bênh vực còn mạnh hơn. Toán không chỉ giúp ta nói rõ điều đã biết. Đôi khi, nó đưa ta đến một nơi mà trực giác không tự tìm đến được.
+Có một giai thoại thế này. Nhà toán học Stanisław Ulam hay trêu Samuelson. Ông thách bạn mình kể ra một mệnh đề, trong toàn bộ khoa học xã hội, vừa đúng, lại vừa không hiển nhiên.
+Samuelson không trả lời được. Phải khoảng ba mươi năm sau, ông mới nghĩ ra. Đó là lợi thế so sánh của Ricardo. Một nước làm gì cũng kém hơn nước khác, vẫn có thể cùng có lợi khi buôn bán với nhau.
+Ông nói rằng, điều đó đúng về mặt logic thì không cần phải tranh luận trước một nhà toán học. Còn việc nó không hiển nhiên, thì đã được chứng thực bởi hàng nghìn người thông minh, quan trọng, mà vẫn không tự nghĩ ra, hoặc không chịu tin, ngay cả sau khi được giải thích.
+Bây giờ, ta hãy thử một ví dụ gần gũi hơn. Có ba người bạn đi ăn tối. Họ có ba lựa chọn. Phở, bún chả, và cơm tấm.
+An thích phở nhất, rồi đến bún chả, rồi cơm tấm. Bình thích bún chả nhất, rồi cơm tấm, rồi phở. Chi thích cơm tấm nhất, rồi phở, rồi bún chả.
+Họ quyết định biểu quyết, từng cặp một. Giữa phở và bún chả, phở thắng, hai phiếu trên ba. Giữa bún chả và cơm tấm, bún chả thắng, cũng hai trên ba.
+Vậy phở hơn bún chả, bún chả hơn cơm tấm. Theo lẽ thường, phở phải hơn cơm tấm. Nhưng khi biểu quyết, thì cơm tấm lại thắng phở, hai phiếu trên ba.
+Từng người trong nhóm đều rất hợp lý. Nhưng cả nhóm, thì đi thành một vòng tròn. Và ai là người sắp xếp thứ tự biểu quyết, người ấy có thể quyết định bữa tối.
+Năm 1951, Kenneth Arrow, khi ấy còn rất trẻ, đi xa hơn nhiều. Ông hỏi, có cách nào khác để gộp ý muốn của mọi người mà tránh được rắc rối này không?
+Ông viết ra vài điều kiện, nghe rất khiêm tốn. Nếu tất cả đều thích món này hơn món kia, thì cả nhóm cũng phải thích như vậy. Việc so sánh hai món không nên phụ thuộc vào món thứ ba. Kết quả phải nhất quán. Và không có ai là nhà độc tài.
+Rồi ông chứng minh rằng, khi có từ ba lựa chọn trở lên, không tồn tại một quy tắc xếp hạng nào thỏa mãn tất cả những điều kiện ấy, trong mọi trường hợp. Không phải là chưa ai tìm ra. Mà là không thể có.
+Hãy dừng lại một chút ở mấy chữ không thể có. Kinh nghiệm có thể cho ta biết rằng, cách bầu này có vấn đề, cách bầu kia cũng có vấn đề. Nhưng để nói rằng mọi cách, kể cả những cách chưa ai nghĩ ra, đều có vấn đề, thì chỉ có phép chứng minh mới làm được.
+#
+Còn một câu chuyện nữa mà bên bênh vực muốn kể. Lần này, gần như không có công thức nào cả.
+Thomas Schelling nhìn vào các thành phố ở nước Mỹ, và thấy các khu dân cư tách biệt nhau rất rõ, theo màu da. Trực giác của nhiều người sẽ nói rằng, thành phố chia rẽ đến thế, thì con người trong đó hẳn phải ghét nhau lắm.
+Schelling lấy một bàn cờ, và hai loại đồng xu. Mỗi đồng xu là một gia đình. Ông đặt ra một luật rất nhẹ nhàng. Mỗi gia đình không đòi hỏi phải sống giữa toàn những người giống mình. Họ chỉ muốn có hơn một phần ba hàng xóm là giống mình. Nếu không được vậy, họ dọn đi.
+Rồi ông bắt đầu dời từng đồng xu.
+Một gia đình dọn đi, làm cho hàng xóm cũ thiếu người giống mình, nên gia đình ấy cũng dọn. Gia đình ấy đến nơi mới, làm cho nơi mới thay đổi. Cứ thế lan ra. Khi mọi thứ dừng lại, bàn cờ đã chia thành những mảng tách biệt.
+Không ai trên bàn cờ ấy muốn điều đó. Nhưng tất cả cùng nhau tạo ra nó.
+Ta cần cẩn thận ở đây. Mô hình này không nói rằng sự phân biệt chủng tộc không tồn tại. Lịch sử có đầy những luật lệ và những hành vi rất cố ý. Nó chỉ nói một điều hẹp hơn, nhưng sâu. Từ kết quả của cả xã hội, ta không thể đọc ngược ra trái tim của từng người.
+Trực giác của ta quen nghĩ rằng, chuyện lớn phải có nguyên nhân lớn. Chuyện xấu phải có người xấu. Một mô hình, dù chỉ là vài đồng xu trên bàn cờ, có thể nhẹ nhàng gỡ bỏ thói quen ấy.
+#
+Bên bênh vực gọi nhân chứng cuối cùng.
+Năm 1962, hai nhà toán học là David Gale và Lloyd Shapley đăng một bài báo ngắn, với cái tên khá dễ thương. Tuyển sinh đại học, và sự bền vững của hôn nhân.
+Họ hỏi một câu như trò chơi. Có một nhóm chàng trai, một nhóm cô gái. Ai cũng có một danh sách xếp hạng trong lòng. Có cách nào ghép đôi, sao cho không có hai người nào muốn bỏ người của mình để đến với nhau?
+Họ đưa ra một thủ tục đơn giản. Mỗi chàng trai ngỏ lời với người mình thích nhất. Mỗi cô gái tạm giữ lời đề nghị tốt nhất, và từ chối những lời còn lại. Ai bị từ chối thì đi hỏi người tiếp theo. Cứ thế cho đến khi không còn ai bị từ chối nữa.
+Rồi họ chứng minh rằng, thủ tục ấy lúc nào cũng dừng lại. Và lúc nào cũng cho ra một cách ghép đôi bền vững.
+Nghe như một câu đố để giải trí. Nhưng nhiều năm sau, nhà kinh tế Alvin Roth nhận ra rằng, việc phân bổ bác sĩ trẻ về các bệnh viện ở Mỹ vận hành theo một logic rất gần với nó. Rồi ông dùng những ý tưởng ấy để thiết kế lại các hệ thống thật. Ghép học sinh với trường học. Ghép bác sĩ với bệnh viện.
+Và ghép người cần thận, với người cho thận.
+Hãy hình dung một người chồng muốn cho vợ một quả thận, nhưng hai người không tương thích. Ở một thành phố khác, có một cặp đôi cũng gặp cảnh như vậy. Nếu người chồng này cho người vợ kia, và ngược lại, thì cả hai người bệnh đều được cứu.
+Tìm ra một cặp như vậy thì có thể chỉ cần may mắn. Nhưng tìm ra những chuỗi dài, giữa hàng trăm gia đình, thì trực giác không đủ. Cần có lý thuyết, cần có thuật toán.
+Năm 2012, Roth và Shapley nhận giải Nobel kinh tế. Có những người hôm nay vẫn còn được ngồi ăn tối với gia đình, một phần vì năm mươi năm trước, có hai nhà toán học đã nghĩ về một câu đố ghép đôi.
+Bên bênh vực xin dừng lời ở đây.
+#
+Bên nghi ngờ lên tiếng.
+Bây giờ, xin mời bên còn lại.
+Người của phía này không phải là những người dốt toán. Trái lại. Nhiều người trong số họ giỏi toán, và chính vì vậy mà họ lo.
+Nhân chứng đầu tiên là Keynes. Ông cũng từng học toán ở Cambridge, và từng viết cả một cuốn sách về xác suất. Trong cuốn Lý thuyết tổng quát, năm 1936, ông có một đoạn rất gay gắt.
+Ông cho rằng, phần quá lớn của thứ kinh tế học toán thời ấy chỉ là những món pha chế, thiếu chính xác hệt như các giả định ban đầu của nó. Và nó khiến tác giả quên mất sự phức tạp của thế giới thật, giữa một mê cung những ký hiệu kiêu kỳ mà chẳng giúp ích gì.
+Lo ngại của ông rất cụ thể. Khi nói bằng lời, ta có thể giữ ở trong đầu những điều còn dè dặt. Ta biết rằng chỗ này là tạm coi như vậy, chỗ kia sẽ phải điều chỉnh sau. Còn khi viết thành phương trình, những dè dặt ấy bị cất đi. Và qua vài trang biến đổi, ta quên mất là mình đã cất.
+Nhân chứng thứ hai đến từ thời của chúng ta. Đó là Paul Romer, người nói về ý tưởng không vơi đi khi được chia sẻ, mà ta đã gặp ở tập trước. Lý thuyết của ông đầy toán. Không ai có thể nói rằng ông ghét nó.
+Năm 2015, ông viết một bài báo ngắn, đặt ra một cái tên cho điều khiến ông khó chịu. Tạm dịch, là vẻ ngoài toán học.
+Ông phân biệt như sau. Toán học thật nối chặt ký hiệu với lời nói, và nối lý thuyết với thực tế. Còn vẻ ngoài toán học thì cũng có chữ, cũng có ký hiệu. Nhưng giữa chúng, có những chỗ lỏng lẻo. Người viết chứng minh một điều hẹp bằng ký hiệu, rồi kể một điều rộng hơn nhiều bằng lời.
+Người đọc thì mệt. Họ thấy công thức, và cho rằng phần khó đã được kiểm tra. Thế là một quan điểm có thể khoác áo khoa học mà đi qua cửa.
+Bạn có nhớ không, lúc nãy bên bênh vực nói rằng, toán buộc người ta khai ra giả định. Bên nghi ngờ gật đầu, rồi hỏi lại. Đúng là có khai. Nhưng khai ở trang bốn mươi bảy, bằng ngôn ngữ mà chín mươi chín phần trăm người chịu ảnh hưởng của chính sách ấy không đọc được, thì có còn là khai hay không?
+#
+Lý lẽ thứ hai của bên nghi ngờ đi sâu hơn. Vấn đề không chỉ là toán bị dùng sai. Vấn đề là, có những thứ quan trọng mà nó khó nắm được, ngay cả khi dùng đúng.
+Năm 1974, Hayek nhận giải Nobel. Bài diễn từ của ông có một cái tên lạ, đối với một dịp vui như thế. Sự giả vờ hiểu biết.
+Ông nói rằng, các nhà kinh tế có xu hướng bắt chước, càng giống càng tốt, cách làm của các ngành khoa học tự nhiên rất thành công. Và trong lĩnh vực của chúng ta, sự bắt chước ấy có thể dẫn đến sai lầm.
+Vì sao? Vì trong kinh tế, những gì đo được không nhất thiết là những gì quan trọng. Nhưng khi người ta chỉ chịu công nhận điều đo được, thì điều không đo được bị coi như không tồn tại.
+Hãy nghĩ về bà bán rau ở đầu ngõ nhà bạn. Bà biết ai hay mua chịu mà vẫn trả đúng hẹn. Bà biết hôm nay trời oi, nên rau muống sẽ bán chạy hơn. Bà biết cô khách kia vừa mất việc, nên lặng lẽ bớt cho vài nghìn.
+Trong mô hình, bà là một điểm trên đường cung.
+Đó có phải là một sự phản bội không? Hay chỉ là một sự giản lược cần thiết? Bạn hãy tạm giữ câu hỏi ấy lại.
+Có một nhà nghiên cứu dành cả đời cho những điều như thế. Tên bà là Elinor Ostrom.
+Trong nhiều năm, có một lập luận rất gọn về đồng cỏ chung. Mỗi người chăn nuôi đều có lợi khi thả thêm một con bò. Ai cũng nghĩ vậy, nên cỏ sẽ hết. Lô gích thì kín kẽ. Kết luận dường như không tránh được. Hoặc là phải chia đất cho tư nhân, hoặc là nhà nước phải quản lý.
+Ostrom đi đến tận nơi. Những đồng cỏ trên núi ở Thụy Sĩ. Những hệ thống thủy lợi ở Tây Ban Nha, ở Philippines. Những làng chài. Và bà thấy rằng, ở nhiều nơi, người dân đã cùng nhau giữ gìn tài sản chung, có nơi suốt hàng trăm năm.
+Họ có luật riêng. Họ canh chừng nhau. Họ phạt nhẹ trước, rồi mới phạt nặng. Họ có chỗ để ngồi xuống và giải quyết với nhau.
+Phép tính trên giấy không sai. Nhưng nó đã bỏ sót một điều, đó là con người biết nói chuyện với nhau.
+Năm 2009, bà trở thành người phụ nữ đầu tiên nhận giải Nobel kinh tế.
+Có điều, để công bằng, tôi phải kể nốt. Ostrom không hề vứt bỏ toán. Bà dùng cả lý thuyết trò chơi, và cả thí nghiệm. Bà chỉ không để cho mô hình được nói thay cho đồng cỏ.
+#
+Lý lẽ thứ ba của bên nghi ngờ, là về sự quyến rũ.
+Giữa thế kỷ hai mươi, Kenneth Arrow và Gérard Debreu làm được một việc mà nhiều thế hệ mơ ước. Họ chứng minh rằng, trong những điều kiện nhất định, tồn tại một bộ giá cả khiến tất cả các thị trường cùng cân bằng một lúc.
+Bàn tay vô hình của Adam Smith, cuối cùng cũng có một định lý.
+Đó là một công trình rất đẹp. Nhưng những điều kiện nhất định ấy thì khá nặng. Phải có thị trường cho mọi thứ, kể cả cho những điều sẽ xảy ra trong tương lai. Không ai đủ lớn để làm thay đổi giá. Sở thích và công nghệ phải ngoan ngoãn theo một cách nào đó.
+Người bênh vực sẽ nói, chính vì vậy mà định lý có ích. Nó cho ta danh sách chính xác những gì phải đúng, để thị trường vận hành hoàn hảo. Mỗi dòng trong danh sách ấy, khi đem so với đời thật, là một chỗ để ta đi tìm vấn đề.
+Người nghi ngờ thì đáp, về nguyên tắc là thế. Nhưng trong thực tế, người ta nhớ cái kết luận, và quên cái danh sách.
+Rồi đến câu chuyện của những năm hai nghìn.
+Một chuyên gia tên là David Li đưa ra một công thức gọn gàng, để ước lượng khả năng nhiều người vay cùng vỡ nợ một lúc. Trước đó, đây là một bài toán rất khó chịu. Công thức của ông biến nó thành gần như một con số.
+Phố Wall rất thích. Người ta dùng nó khắp nơi, để định giá những sản phẩm tài chính phức tạp. Từ năm 2005, báo chí đã đưa tin về việc công thức ấy bị dùng quá xa giới hạn của nó. Nhưng khi tiền đang chảy vào, cảnh báo thường nghe rất nhỏ.
+Rồi giá nhà ở Mỹ đi xuống, ở nhiều nơi cùng một lúc. Những người vay cùng vỡ nợ với nhau, theo cách mà con số kia không lường hết.
+Nói rằng một công thức gây ra khủng hoảng thì không công bằng. Có lòng tham, có luật lệ lỏng lẻo, có những người biết mà im lặng. Nhưng nó đã góp vào đó một thứ nguy hiểm. Đó là cảm giác yên tâm.
+Sau khủng hoảng, nhà kinh tế Paul Krugman viết rằng, giới kinh tế đã lạc lối, vì đã nhầm cái đẹp, khoác bộ áo toán học trông rất ấn tượng, với sự thật.
+Mà trớ trêu là, chính ông cũng là người nổi tiếng nhờ các mô hình.
+#
+Hãy để hai bên nghỉ một chút. Tôi muốn kể một câu chuyện mà tôi nghĩ là cả hai bên đều thích. Và người kể lại nó, cũng chính là Krugman.
+Ngày xưa, bản đồ châu Phi của người châu Âu đầy ắp chi tiết. Bên trong lục địa có sông, có thành phố, có những vương quốc. Có cả những điều hoang đường. Người vẽ bản đồ ghi lại những gì họ nghe được từ khách buôn và thủy thủ. Cái đúng nằm lẫn với cái sai.
+Rồi kỹ thuật vẽ bản đồ tiến bộ. Người ta đòi hỏi phải đo đạc bằng dụng cụ, phải có người đáng tin tận mắt nhìn thấy. Đường bờ biển trở nên chính xác hơn nhiều.
+Nhưng phần bên trong thì trống dần. Những gì chỉ là nghe kể, bị xóa đi. Trong đó có cả những điều vốn đúng. Có một thời gian, vì muốn chính xác hơn, người ta lại biết ít hơn về lòng châu Phi so với trước.
+Mãi sau này, khi có người đi vào tận nơi và đo đạc cẩn thận, khoảng trống ấy mới được lấp lại.
+Krugman cho rằng, kinh tế học cũng đã đi qua một chuyện như vậy. Giữa thế kỷ hai mươi, có những nhà kinh tế phát triển viết rất hay, về việc các ngành công nghiệp nâng đỡ lẫn nhau, về cú hích lớn giúp một nước thoát nghèo. Họ viết bằng lời.
+Khi ngành này chuyển sang nói bằng mô hình, người ta chưa biết cách viết những ý tưởng ấy thành toán. Và thế là, chúng bị bỏ quên trong nhiều năm. Không phải vì ai đó chứng minh là chúng sai. Mà chỉ vì chúng không vừa với khung.
+Rồi công cụ tốt lên. Người ta quay lại, và viết được chúng ra. Lúc ấy, nhiều người mới nhận ra rằng, các bậc tiền bối đã thấy điều gì đó từ rất lâu.
+Bạn đọc câu chuyện này theo hướng nào? Có người sẽ nói, đó là cái giá đáng trả, vì cuối cùng tấm bản đồ đã tốt hơn. Có người sẽ hỏi, thế còn những người đã sống trong khoảng trống ấy, trong lúc bản đồ còn để trắng, thì sao?
+#
+Câu chuyện bản đồ còn dẫn ta đến một câu hỏi khác. Một mô hình phải giống đời thật đến mức nào, thì mới dùng được?
+Nhà văn Borges từng kể về một đế chế say mê bản đồ. Họ vẽ những tấm bản đồ ngày càng lớn, ngày càng chi tiết. Cuối cùng, họ làm ra một tấm bản đồ to bằng chính đế chế ấy, khớp nhau từng điểm một.
+Thế hệ sau thấy nó vô dụng, và bỏ mặc nó cho nắng mưa.
+Bên bênh vực rất thích câu chuyện này. Họ nói rằng, trách mô hình vì nó đơn giản, thì cũng như trách tấm bản đồ vì nó không có bụi đường. Đơn giản không phải là khuyết điểm. Đơn giản là lý do để nó tồn tại.
+Nhà kinh tế Milton Friedman còn đi xa hơn. Ông bảo, hãy nhìn một tay chơi bi a giỏi. Anh ta không hề giải phương trình về góc và lực. Nhưng nếu muốn đoán cú đánh của anh ta, ta cứ giả định như thể anh ta biết giải, thì sẽ đoán khá đúng. Với ông, một lý thuyết nên được đánh giá qua việc nó đoán đúng đến đâu, chứ không phải qua việc giả định của nó có giống thật hay không.
+Bên nghi ngờ lắc đầu. Bản đồ có quyền bỏ qua bụi đường. Nhưng nó không có quyền bỏ qua một vực thẳm. Vấn đề là, ai quyết định đâu là bụi, và đâu là vực?
+Họ kể về hai nhà tâm lý học, Daniel Kahneman và Amos Tversky. Trong nhiều năm, các mô hình giả định rằng con người cân nhắc rủi ro một cách nhất quán. Hai ông làm một việc rất đơn giản. Họ hỏi người thật.
+Họ thấy rằng, mất một trăm nghìn đồng thì đau hơn nhiều, so với niềm vui khi được một trăm nghìn đồng. Họ thấy rằng, cùng một lựa chọn, chỉ cần đổi cách nói, thì câu trả lời cũng đổi theo.
+Những điều ấy, người bán hàng nào cũng biết. Bà ngoại của bạn cũng biết. Nhưng các phương trình thì chưa biết.
+Bên nghi ngờ mỉm cười, như thể vừa thắng một điểm. Nhưng hãy khoan. Hai nhà tâm lý ấy làm gì tiếp theo? Năm 1979, họ đăng bài báo nổi tiếng nhất của mình trên một tạp chí kinh tế lượng rất nặng về toán. Và họ viết phát hiện của mình thành một hàm số.
+Vậy câu chuyện này thuộc về bên nào? Trực giác đã nhìn ra chỗ sai của phương trình. Rồi một phương trình khác giúp trực giác ấy đi được xa hơn, đến với hàng nghìn nhà nghiên cứu mà hai ông chưa từng gặp.
+Tôi để chỗ này cho bạn cân nhắc.
+#
+Trước khi hai bên nói lời cuối, ta hãy nhìn vào một sự kiện.
+Debreu, người mà ta vừa nhắc đến, có lần ngồi đếm các trang của một tạp chí kinh tế hàng đầu ở Mỹ. Năm 1940, chưa đến ba phần trăm số trang có những biểu thức toán, dù chỉ là sơ đẳng. Năm mươi năm sau, con số ấy là gần bốn mươi phần trăm.
+Một ngành học đã đổi ngôn ngữ, chỉ trong vòng một đời người.
+Sự thay đổi ấy đem đến điều tốt. Một sinh viên ở Hà Nội, một giáo sư ở Chicago, và một nhà nghiên cứu ở Nairobi, có thể đọc cùng một mô hình, và hiểu cùng một điều. Người trẻ có thể chỉ ra lỗi của người nổi tiếng. Kiến thức có thể xếp chồng lên nhau, từng viên gạch một.
+Nó cũng có cái giá. Có những người hiểu rất sâu về làng xã, về lịch sử, về nỗi lo của người nghèo, mà không bước qua được cánh cửa, vì cánh cửa có khắc phương trình. Có những câu hỏi lớn bị bỏ lại, vì không dễ viết thành bài báo.
+Và có những sinh viên học bốn năm kinh tế, giải được rất nhiều bài tối ưu, mà vẫn lúng túng khi mẹ hỏi, sao dạo này giá thịt lại lên.
+Nhưng cũng hãy công bằng với chiều ngược lại. Trong bốn mươi năm qua, chính số liệu đã trở về giữa sân khấu. Ở tập trước, ta đã nghe về lá thăm nhập ngũ, về lương tối thiểu, về những túi đậu ở Ấn Độ. Những nghiên cứu ấy cần cả hai thứ. Cần toán để biết phép so sánh nào là công bằng. Và cần hiểu đời, để nhận ra đồng xu nằm ở đâu.
+#
+Bây giờ, xin mời hai bên nói lời cuối cùng.
+Bên bênh vực nói.
+Trực giác là món quà quý. Nhưng trực giác của ai? Người giàu có trực giác của người giàu. Người nghèo có trực giác của người nghèo. Người mua và người bán nhìn cùng một mức giá, mà cảm thấy hai điều khác nhau. Khi hai trực giác va vào nhau, ta cần một nơi để phân xử, mà không phải nhờ vào ai nói to hơn. Toán học, với tất cả sự lạnh lùng của nó, cho ta một nơi như thế.
+Và họ nói thêm. Ai cũng dùng mô hình cả. Người bảo rằng mình không cần mô hình, chỉ là người đang dùng một mô hình mà không chịu viết ra.
+Bên nghi ngờ nói.
+Chúng tôi không xin bỏ toán. Chúng tôi chỉ xin nhớ rằng, nguyên tử không biết người ta đang viết về nó, còn con người thì biết. Con người đọc báo, thay đổi ý định, biết xấu hổ, biết hy vọng. Một định lý đúng về một thế giới không có thật, thì vẫn là một định lý đúng. Nhưng chính sách được áp dụng cho thế giới này.
+Nhà khoa học Herbert Simon từng viết, đại ý rằng, khoa học xã hội có dùng toán, thì trước hết vẫn phải là khoa học xã hội. Nếu nó sai với thực tế, thì việc nó đúng về mặt toán học chẳng an ủi được bao nhiêu.
+Và họ cũng nói thêm. Có những bài viết đã thay đổi cả ngành, mà gần như không cần đến phương trình. Bài của Hayek về mẩu thiếc. Bài của Ronald Coase về ngọn hải đăng. Chúng vẫn chặt chẽ. Vì chặt chẽ và ký hiệu, không phải là một.
+#
+Vậy là đến lượt bạn.
+Tôi đã hứa là sẽ không kết luận thay bạn. Nhưng tôi có thể để lại vài câu hỏi, để bạn mang theo.
+Khi một mô hình cho ra một kết quả làm bạn ngạc nhiên, bạn sẽ nghi ngờ mô hình trước, hay nghi ngờ trực giác của mình trước? Và bạn dựa vào đâu để chọn?
+Khi một câu chuyện nghe rất thuyết phục, bạn có thử viết nó ra thành từng bước, xem có chỗ nào mình đã lướt qua hay không?
+Và khi một công thức trông rất gọn, bạn có thử kể lại nó cho một người không học kinh tế, xem nó còn đứng vững hay không?
+Hãy nhớ lại Marshall, bên lò sưởi. Có lẽ, điều đáng học ở ông không phải là việc ông đốt phần toán. Cũng không phải là việc ông viết nó ra. Mà là, giữa hai việc ấy, có một bước mà ta hay bỏ qua. Ông dịch.
+Ông đi từ ký hiệu sang lời, rồi từ lời sang đời sống. Và ở mỗi lần qua cầu, ông xem có điều gì rơi mất không.
+Hai chữ khoa học và xã hội vẫn đứng cạnh nhau, trong tên của ngành này. Có người thấy đó là một cuộc cãi vã không bao giờ dứt. Có người thấy đó là một cuộc hôn nhân lâu năm, hai bên hay giận nhau, mà chẳng ai dọn đi.
+Còn bạn, bạn thấy thế nào?
+Bạn không cần phải trả lời ngay. Phiên tòa này đã kéo dài hơn một trăm năm. Nó có thể chờ bạn ngủ một giấc.
+Và đêm nay, nếu có điều gì đang làm bạn phân vân, mà lý trí nói một đằng, trực giác nói một nẻo, thì cũng không sao. Hai giọng nói ấy đều là của bạn. Có khi, chúng chỉ cần được ngồi chung một bàn, thêm một lúc nữa.
+Cảm ơn bạn đã lắng nghe. Chúc bạn ngủ ngon.

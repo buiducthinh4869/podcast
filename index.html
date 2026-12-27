@@ -180,6 +180,8 @@ h1{font-size:clamp(42px,4.3vw,60px)}h2{font-size:23px}
 @media(min-width:900px) and (max-width:1279px){#thanh .phai label{display:none}}
 @media(min-width:1320px){:root{--phai:316px}
 #canhphai{display:block;position:fixed;inset:0 0 var(--thanh) auto;width:var(--phai);background:var(--phong);padding:20px 18px;overflow-y:auto}#canhphai>b{font-size:14px;color:var(--khoi);font-weight:600}#canhphai .bia{margin:12px 0}#canhphai h2{font-size:19px;margin-bottom:14px}#canhphai .phan button{font-size:14px}#canhphai .phan .day{background:var(--ghe)}}
+#bai{max-width:680px;margin:0 auto}#bai h2{margin:44px 0 12px;font-size:25px;line-height:1.3}#bai .mocgio{display:inline-flex;align-items:center;gap:6px;min-height:44px;margin:0 0 4px;font-size:15px;font-weight:600;color:var(--khoi)}#bai .mocgio svg{width:18px;height:18px}#bai .mocgio.day{color:var(--vang,#ffd02e)}
+#bai p{font-size:19px;line-height:1.75;margin:0 0 16px;overflow-wrap:break-word}#bai .bep{font-style:italic;color:var(--khoi)}#bai .khoi{font-size:16px;line-height:1.6}#bai .cuoi{display:flex;gap:12px;flex-wrap:wrap;margin:40px 0 8px}
 </style></head><body>
 <nav id="ben" aria-label="Thư viện"></nav>
 <main id="xem" tabindex="-1"></main>
@@ -267,8 +269,12 @@ ${[...LOAT].reverse().map(l => `<section class="muc"><header><h2>${l.ten}</h2><a
   tap: i => {
     const t = tim(i); if (!t) return TRANG['']();
     const l = loatCua(t);
-    return [t.ten, `<div data-id="${t.id}"><div class="dau mau m-${t.hinh}">${veLai('#/loat/' + l.ma, l.ten)}<span class="bia">${tranh(t.hinh)}</span><div><h1>${t.ten}</h1><p>${t.cauhoi}</p><p data-tt></p><div class="lam"><button class="vien chinh" data-nghe="${t.id}" data-chu="Nghe" data-tiep="Nghe tiếp"></button><button class="vien" data-tai="${t.id}"></button>${HOI}</div></div></div>
+    return [t.ten, `<div data-id="${t.id}"><div class="dau mau m-${t.hinh}">${veLai('#/loat/' + l.ma, l.ten)}<span class="bia">${tranh(t.hinh)}</span><div><h1>${t.ten}</h1><p>${t.cauhoi}</p><p data-tt></p><div class="lam"><button class="vien chinh" data-nghe="${t.id}" data-chu="Nghe" data-tiep="Nghe tiếp"></button><button class="vien" data-tai="${t.id}"></button><a class="vien" href="#/chu/${t.id}">Đọc bản chữ</a>${HOI}</div></div></div>
 <div class="than doi"><section><h2>Tập này nói gì</h2>${t.tomtat.map(p => `<p>${p}</p>`).join('')}<h2 style="margin-top:30px">Ý đáng nhớ</h2><ul>${t.ynho.map(p => `<li class="y">${p}</li>`).join('')}</ul></section><section><h2>${t.chuong.length} phần trong tập</h2><div class="phan" style="margin:8px -8px 0">${dsPhan(t)}</div></section></div></div>${GHI}`];
+  },
+  chu: i => {
+    const t = tim(i); if (!t) return TRANG['']();
+    return ['Bản chữ: ' + t.ten, `<article id="bai" data-id="${t.id}">${veLai('#/tap/' + t.id, 'Trang của tập')}<h1>${t.ten}</h1><p class="khoi">Bản chữ của tập này. Tên riêng viết theo tên gốc và năm viết bằng số, còn lại giữ như lời đọc. Bấm giờ ở đầu mỗi phần để nghe từ đó.</p><div class="lam"><button class="vien chinh" data-nghe="${t.id}" data-chu="Nghe" data-tiep="Nghe tiếp"></button></div><div id="loi-doc" aria-live="polite"><p class="khoi">Đang mở bản chữ.</p></div></article>${GHI}`];
   },
   tim: () => ['Tìm kiếm', `<h1>Tìm kiếm</h1><input id="o" type="search" placeholder="Tên tập, tên người, chủ đề" aria-label="Tìm trong các tập" autocomplete="off"><div id="kq" aria-live="polite"></div>`],
   tai: () => {
@@ -276,6 +282,14 @@ ${[...LOAT].reverse().map(l => `<section class="muc"><header><h2>${l.ten}</h2><a
     return ['Đã tải về', `<h1>Đã tải về</h1><p class="khoi">${ds.length ? `${ds.length} tập, ${mb(ds.reduce((s, t) => s + t.bytes, 0))} trên máy này` : 'Chưa có tập nào trên máy này. Bấm mũi tên cạnh tên tập để tải, hoặc tải hết một lần.'}</p><div class="lam" style="margin:14px 0 10px"><button class="vien" data-taihet="0"></button><button class="vien" data-lenh="cach">Cách tải về điện thoại</button></div>${ds.map(t => hang(t, true)).join('')}${GHI}`];
   }
 };
+async function moChu(t, h) {
+  let s; try { const r = await fetch(`chu/${t.id}.txt`); if (!r.ok) throw 0; s = await r.text() } catch {}
+  const e = $('loi-doc'); if (!e || duong !== h) return;
+  if (!s) { e.innerHTML = '<p>Chưa mở được bản chữ. Kiểm tra mạng rồi mở lại trang này.</p>'; return }
+  const sach = x => x.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+  e.innerHTML = s.trim().split('\n#\n').map((p, i) => { const [g, n] = t.chuong[i]; return `<section><h2>${n}</h2><button class="mocgio" data-s="${g}" data-cua="${t.id}" aria-label="Nghe từ phần ${n}">${PHAT}${gio(g)}</button>${p.split('\n').map(d => `<p${/^Bên .{3,20} lên tiếng\.$/.test(d) ? ' class="bep"' : ''}>${sach(d)}</p>`).join('')}</section>` }).join('') + `<div class="cuoi"><a class="vien" href="#/tap/${t.id}">Về trang của tập</a></div>`;
+  danhDauPhan(); if (cuon[h]) scrollTo(0, cuon[h]);
+}
 function ketQua() {
   const tu = boDau($('o').value.trim()); nho.ghi('tim', $('o').value);
   if (!tu) { $('kq').innerHTML = `<div class="luoi">${[...TAP].reverse().map(oBia).join('')}</div>`; return capNhat() }
@@ -293,12 +307,13 @@ function di() {
   const [ten, html] = (Object.hasOwn(TRANG, k) ? TRANG[k] : TRANG[''])(m);
   $('xem').innerHTML = `<div id="mang" ${navigator.onLine ? 'hidden' : ''}>Không có mạng. Các tập đã tải vẫn nghe được.</div>` + html;
   document.title = ten === 'Kinh tế học trước giờ ngủ' ? ten : ten + ', Kinh tế học trước giờ ngủ';
-  const l = k === 'loat' ? m : k === 'tap' && tim(m) ? String(loatCua(tim(m)).ma) : '';
+  const l = k === 'loat' ? m : (k === 'tap' || k === 'chu') && tim(m) ? String(loatCua(tim(m)).ma) : '';
   $$('#ben a,#day a').forEach(e => { const g = e.getAttribute('href'); g === h || (l && g === '#/loat/' + l) || (!Object.hasOwn(TRANG, k) && g === '#/') ? e.setAttribute('aria-current', 'page') : e.removeAttribute('aria-current') });
   if (k === 'tim') { $('o').value = bam ? '' : nho.doc('tim', ''); $('o').oninput = ketQua; ketQua(); if (bam && innerWidth >= 900) $('o').focus() }
   capNhat(); danhDauPhan(true);
   if (doi) { scrollTo(0, bam ? 0 : cuon[h] || 0); if (sau && k !== 'tim') $('xem').focus({ preventScroll: true }) }
   bam = false;
+  if (k === 'chu' && tim(m)) moChu(tim(m), h);
 }
 addEventListener('hashchange', () => { if ($('cach').open) $('cach').close(); di() });
 

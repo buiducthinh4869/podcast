@@ -1,0 +1,162 @@
+Chào bạn. Đây là tập mười một, trong loạt chuyện về những cuộc tranh luận quanh giải Nobel.
+Đêm nay, tôi mời bạn trở lại một ngày gần hai mươi tháng tám, năm 2015.
+Năm ấy, luật tuyển sinh đại học vừa đổi. Biết điểm rồi, mỗi em được nộp hồ sơ vào một trường. Trong hai mươi ngày, nếu thấy nguy, em được rút ra, đem nộp sang trường khác. Nghe thì rất tự do.
+Bạn hãy hình dung một người cha và một cô con gái, ngồi dưới gốc cây, trong sân một trường đại học. Hai người này do tôi tưởng tượng ra. Nhưng cái sân trường ấy thì có thật. Hôm đó, nó đông đến mức không còn chỗ đứng.
+Người cha cầm một tờ giấy ghi đầy số. Cứ một lúc, lại có người chạy ra, đọc danh sách mới. Hôm qua, con ông đứng thứ hai trăm, còn trong vùng an toàn. Sáng nay, thứ hai trăm tám mươi. Có những em điểm cao, từ trường khác, vừa rút hồ sơ chạy sang.
+Rút, hay ở lại? Nếu rút bây giờ, đi xe máy sang trường bên kia, có kịp trước giờ đóng cửa không?
+Báo chí hồi ấy viết rằng, nộp hồ sơ mà cứ như chơi chứng khoán.
+Cô bé không làm gì sai. Người cha không làm gì sai. Các trường cũng chỉ muốn tuyển được học trò. Vậy mà tất cả cùng khổ.
+Câu hỏi trong sân trường hôm ấy, thật ra đã có hai người Mỹ nghĩ đến từ nửa thế kỷ trước. Ai nên được ghép với ai, khi không thể để giá tiền quyết định?
+Từ câu hỏi ấy, có một giải Nobel. Rồi có những người được ghép thận mà sống tiếp. Và cũng từ đó, có một cuộc cãi nhau rất sâu, về những thứ mà ta không muốn bán.
+Bạn cứ nằm xuống. Để tôi kể.
+#
+Người thứ nhất là Lloyd Shapley.
+Cha ông là một nhà thiên văn nổi tiếng, người từng giúp loài người biết rằng, dải Ngân hà lớn đến chừng nào. Nhà có năm anh chị em. Cậu bé Lloyd có hai anh lớn, hơn cậu bốn tuổi và sáu tuổi. Cậu làm toán đố với các anh, và cố thắng cho bằng được.
+Chiến tranh đến. Cậu sinh viên toán bị gọi vào lính, và được đưa sang Trung Quốc, làm nhân viên quan sát thời tiết. Ở đó, quân Mỹ bắt được những bản tin thời tiết của Liên Xô, nhưng chúng được viết bằng mật mã. Shapley ngồi xuống, và giải ra. Ông được một tấm huân chương, được lên cấp, và được tăng lương thêm bốn đô la một tháng.
+Sau này, ông làm toán suốt đời. Khi đã gần chín mươi tuổi, được báo tin nhận giải Nobel kinh tế, ông bảo rằng, tôi là nhà toán học. Cả đời, tôi chưa từng học một môn kinh tế nào. Rồi ông đùa thêm, rằng thế là bây giờ tôi hơn cha tôi rồi. Ông cụ có đủ loại giải, trừ giải này.
+Trong loạt chuyện bên cạnh, ở tập nói về toán học, ta đã gặp ông một lần. Năm 1962, ông cùng người bạn là David Gale, viết một bài báo ngắn về tuyển sinh đại học, và hôn nhân. Lần ấy, ta chỉ đi ngang qua. Đêm nay, ta ngồi lại, và làm thử.
+Hãy lấy ba bạn trẻ. Tôi gọi là Lan, Minh, và Tú. Và ba ngôi trường, mỗi trường chỉ còn đúng một chỗ. Trường Sông, trường Núi, trường Biển.
+Cả Lan và Minh đều thích trường Sông nhất. Tú thì thích trường Núi.
+Theo cách cũ, ai nhanh chân thì được. Trường Sông nhận Lan, đóng cửa. Lát sau Minh mới đến, Minh giỏi hơn. Trường tiếc. Minh cũng tiếc. Hai bên muốn nhau, mà không đến được với nhau.
+Gale và Shapley đổi một điều rất nhỏ. Trường không được nói đồng ý. Trường chỉ được nói, tôi tạm giữ em.
+Lan đến trường Sông. Trường tạm giữ. Minh đến. Trường Sông thấy Minh hợp hơn, nên giữ Minh, và xin lỗi Lan. Lan không mất gì cả. Em đi tiếp đến nơi em thích thứ hai, là trường Núi. Ở đó, trường Núi đang tạm giữ Tú. Trường so hai em, thấy Lan hợp hơn, nên giữ Lan. Tú lại đi tiếp, đến trường Biển.
+Không còn ai phải đi nữa. Lúc ấy, và chỉ lúc ấy, mọi lời tạm giữ mới thành lời đồng ý.
+Bạn hãy thử tìm một chỗ để tiếc. Tú thích trường Núi hơn, nhưng trường Núi thích Lan hơn. Lan thích trường Sông hơn, nhưng trường Sông thích Minh hơn. Không có một em nào và một trường nào, cùng muốn bỏ chỗ của mình, để chạy đến với nhau.
+Người ta gọi như thế là bền vững. Không phải ai cũng được điều mình thích nhất. Nhưng không còn ai có lý do để chạy trong sân trường nữa.
+Hai ông chứng minh rằng, dù có bao nhiêu người, dù sở thích lộn xộn đến đâu, cách làm ấy lúc nào cũng đi đến một kết quả bền vững.
+Cái hay nằm ở chữ tạm. Người ta khổ, vì phải quyết quá sớm. Cứ cho phép mọi người chưa quyết, thêm một lúc nữa thôi, thì bớt được rất nhiều những hối tiếc không đáng có.
+#
+Người thứ hai là Alvin Roth. Ông sinh ở New York, cha mẹ đều là giáo viên trung học. Mười sáu tuổi, chưa học xong trung học, ông đã vào đại học. Nghe như một đường thẳng. Nhưng khi làm tiến sĩ, ông trượt một kỳ thi bắt buộc. Có một thầy giáo tên là Bob Wilson vẫn nhận ông làm học trò, và tuần nào cũng gặp ông. Theo Roth kể, thầy thường đưa cho ông một bài báo, vừa đúng chỗ ông đang mắc.
+Về sau, hai thầy trò đều có giải Nobel. Ta để dành chuyện của thầy cho một đêm khác.
+Roth mê một câu chuyện có thật, về những bác sĩ trẻ.
+Ở Mỹ, học xong trường y, người ta phải vào bệnh viện làm nội trú. Bệnh viện nào cũng muốn có người giỏi. Thế là có nơi nghĩ, mình cứ mời sớm hơn một chút. Nơi khác thấy vậy, mời sớm hơn nữa. Đến những năm bốn mươi, có sinh viên nhận được lời mời làm việc, từ mấy năm trước ngày ra trường.
+Sinh viên thì chưa biết mình thích ngành nào. Bệnh viện thì chưa biết người ta giỏi hay dở. Hai bên cùng nhắm mắt mà nắm tay nhau.
+Các trường bèn họp lại, cấm mời sớm. Vậy là chuyện khổ đổi sang kiểu khác. Đến ngày được phép mời, các bệnh viện gọi điện, và bảo, em phải trả lời ngay bây giờ. Một ngày. Rồi vài giờ. Vì nếu em từ chối muộn, thì người tiếp theo trong danh sách đã bị nơi khác lấy mất.
+Bạn thấy không, vẫn là sân trường năm ấy.
+Đầu những năm năm mươi, vì quá mệt, giới y khoa lập ra một trung tâm. Sinh viên ghi danh sách mình muốn. Bệnh viện cũng ghi danh sách của mình. Gửi về một chỗ. Có một quy trình ghép tất cả, trong một lần.
+Nó chạy được. Năm này qua năm khác. Không ai hiểu rõ vì sao.
+Ba mươi năm sau, Roth tìm đọc tài liệu cũ về quy trình ấy. Ông viết thư nhờ một người thủ thư của trường y. Và ông nhận ra, những người bác sĩ ấy, bằng cách thử rồi sửa, đã mò ra gần đúng điều mà Gale và Shapley chứng minh trên giấy. Mà họ còn làm trước hai ông đến cả chục năm.
+Ông không dừng ở đó. Ông sang nhìn nước Anh, nơi mỗi vùng ghép bác sĩ theo một kiểu. Những vùng dùng cách ghép bền vững, thì sống được. Nhiều vùng dùng cách khác, thì đổ, vì người ta lén đi hẹn nhau ở bên ngoài.
+Vậy ra, chữ bền vững không chỉ là một chữ đẹp trong định lý. Có vẻ như, nó là một trong những thứ giữ cho cái chợ khỏi vỡ.
+#
+Rồi một hôm, điện thoại reo. Người phụ trách trung tâm ghép bác sĩ gọi cho Roth. Hệ thống đang bị kêu ca. Họ muốn ông thiết kế lại.
+Roth kể rằng, phản ứng đầu tiên của ông là, sao lại là tôi? Viết về một cây cầu là một chuyện. Bị giao xây cây cầu ấy, là chuyện khác.
+Có hai điều rắc rối.
+Điều thứ nhất là tình yêu. Ngày trước, trường y hầu như chỉ có đàn ông. Bây giờ có rất nhiều cặp bác sĩ cưới nhau. Họ cần hai chỗ, trong cùng một thành phố. Mà chỉ cần thêm các cặp đôi vào, thì định lý đẹp đẽ kia không còn được bảo đảm nữa. Có khi, không tồn tại một cách ghép bền vững nào.
+Điều thứ hai thì kín đáo hơn. Trong bài toán của Gale và Shapley, có một chi tiết nhỏ, mà về nguyên tắc thì rất đáng hỏi. Bên nào được ngỏ lời trước, thì bên ấy được phần hơn. Trong tất cả những cách ghép bền vững, người ngỏ lời luôn nhận được cách tốt nhất cho mình.
+Quy trình cũ thì nghiêng về phía bệnh viện ngỏ lời.
+Bạn nghe có thấy lạ không? Một dòng trong quy trình, không ai để ý, có thể đang chọn xem ai được phần hơn. Không có thứ gì gọi là cái máy trung lập. Luôn có một người đã quyết định, ai được nói trước.
+Roth và một người bạn viết lại quy trình. Lần này, bác sĩ trẻ ngỏ lời. Các cặp vợ chồng được tính đến. Từ năm 1998, mỗi năm, hơn hai mươi nghìn người tìm được chỗ làm bằng cách ấy.
+Có điều này, tôi phải nói cho đủ. Khi hai ông chạy thử trên số liệu thật, thì cứ một nghìn bác sĩ trẻ, chỉ có khoảng một người nhận kết quả khác đi. Câu hỏi về công bằng thì lớn. Còn sự khác biệt, ở nơi này, hóa ra lại rất nhỏ.
+Rồi đến lượt trường học.
+Ở New York, mỗi năm có khoảng chín mươi nghìn em vào trung học. Theo cách cũ, mỗi em được ghi năm trường. Đến cuối, có chừng ba mươi nghìn em bị xếp vào một ngôi trường mà em không hề ghi tên. Cứ ba em thì có một.
+Tệ hơn nữa, có trường ưu tiên những em ghi trường mình ở dòng đầu. Vậy là cha mẹ phải tính. Nếu ghi trường mình thích nhất lên đầu, mà trượt, thì trường thứ hai có khi cũng mất. Người thật thà thì thua. Người khôn thì viết ra một điều không đúng với lòng mình.
+Sau khi đổi sang cách ghép mới, số em bị xếp vào nơi mình không ghi, còn khoảng ba nghìn.
+Và theo Roth, phần quý nhất là ở chỗ này. Khi học sinh là bên ngỏ lời, và được ghi đủ những nơi mình muốn, thì cách tốt nhất, lại chính là nói thật. Em thích nơi nào nhất, cứ viết nơi ấy lên đầu. Không cần đoán xem người khác viết gì. Không cần có người quen mách nước.
+Tôi nghĩ mãi về điều đó. Ta hay dạy con trẻ phải thật thà. Nhưng hiếm khi ta chịu khó xây một nơi, mà ở đó, thật thà không bị thiệt.
+#
+Bây giờ, ta sang một nơi khó hơn.
+Người bị suy thận nặng thì phải lọc máu, hoặc phải ghép. Mà chúng ta, phần lớn, sinh ra có hai quả thận, và sống được bằng một quả. Nên có rất nhiều người muốn cho người thân của mình.
+Nhưng cơ thể không nghe theo tình yêu. Có người chồng sẵn sàng cho vợ, mà máu của hai người không hợp. Thế là họ đi về nhà. Một quả thận khỏe mạnh, đầy lòng thương, mà không dùng được.
+Ta từng nhắc đến lời giải trong tập về toán học. Ở đâu đó, có một cặp vợ chồng khác, cũng không hợp nhau. Nhưng anh này lại hợp với chị kia. Vậy thì đổi chéo.
+Từ khoảng năm 1990, trong bài giảng của mình, Roth đã lấy quả thận làm ví dụ, như một món đồ có thể đem đổi. Hồi ấy, nó chỉ là ví dụ. Đến năm hai nghìn, ở Mỹ có ca đổi thận thật đầu tiên. Ông cùng đồng nghiệp viết một đề xuất, rồi gửi cho rất nhiều bác sĩ phẫu thuật.
+Lúc đầu, chỉ có một người trả lời. Tên ông ấy là Frank Delmonico.
+Bạn hãy nhớ cái tên này. Lát nữa, ta sẽ gặp lại ông, ở một phía mà bạn có thể không ngờ.
+Chuyện đổi thận, khi làm thật, có một nỗi khó mà trên bảng đen không ai thấy. Bốn người, hai người cho và hai người nhận, phải lên bàn mổ cùng một lúc. Bốn phòng mổ, bốn kíp bác sĩ, cùng một giờ.
+Vì sao phải cùng lúc? Vì nếu sáng nay chồng tôi cho vợ anh, rồi chiều nay anh đổi ý, thì sao? Không ai được phép bắt anh giữ lời. Không có hợp đồng nào viết được trên một quả thận.
+Rồi có người nghĩ ra một cách. Có những người lạ, tự nguyện cho đi một quả thận, mà không cần ai cho lại. Hãy để người ấy bắt đầu. Người ấy cho một bệnh nhân. Chồng của bệnh nhân ấy, bây giờ, cho người tiếp theo. Rồi mẹ của người tiếp theo, cho người sau nữa.
+Nếu có ai bỏ cuộc giữa chừng, thì buồn. Nhưng không ai bị mất trắng, vì người thân của họ đã được nhận trước rồi. Vậy nên, không cần phải mổ cùng một giờ nữa.
+Năm 2007, một bác sĩ tên là Michael Rees khởi đầu một chuỗi như thế. Mười người đã được ghép. Về sau, có chuỗi nối đến sáu mươi con người, ba mươi người cho, ba mươi người nhận.
+Hãy nghĩ một chút về người thứ mười trong chuỗi. Vợ anh đã khỏe rồi. Không có giấy tờ nào ràng buộc anh. Sáng nay, anh thức dậy, tự lái xe đến bệnh viện, để cho một người mà anh chưa bao giờ gặp.
+Kinh tế học hay bị chê là chỉ biết đến lòng ích kỷ. Nhưng ở đây, nó đang làm một việc khác. Nó dọn đường, cho lòng tốt đi được xa hơn.
+#
+Đến đây thì có một người giơ tay. Ông là Gary Becker, cũng là một người được giải Nobel. Một trong những nhà kinh tế táo bạo nhất của thế kỷ hai mươi.
+Ông không chê những cuộc đổi chéo. Ông chỉ bảo, các vị hãy nhìn vào hàng người đang đợi.
+Khoảng năm Roth nhận giải, ở Mỹ có hơn chín mươi nghìn người chờ một quả thận. Mỗi năm, chừng mười một nghìn người được ghép từ người đã mất. Số ca đổi chéo thì chỉ là một dòng suối nhỏ, chảy bên một dòng sông. Riêng năm hai nghìn, theo Becker, gần ba nghìn người Mỹ qua đời trong lúc chờ.
+Trong mắt ông, đây là câu chuyện quen thuộc nhất của kinh tế học. Có một thứ mà nhiều người cần. Luật bắt giá của nó phải bằng không. Thì đương nhiên là thiếu.
+Vậy hãy trả tiền cho người cho thận. Ông cùng một đồng nghiệp ước tính, chừng mười lăm nghìn đô la một quả là đủ. Lúc ấy, sẽ có thêm nhiều người chịu cho, và hàng chờ sẽ tan.
+Ông biết người ta sẽ nói gì. Rằng bán một phần thân thể mình là trái đạo lý. Và ông đáp, đại ý, xin hãy đặt điều ấy lên một bên cân. Rồi đặt lên bên kia hàng nghìn người chết mỗi năm. Rồi hãy nhìn xem, bên nào trái đạo lý hơn.
+Ông hỏi tiếp. Bác sĩ được trả tiền. Bệnh viện được trả tiền. Trong căn phòng ấy, vì sao chỉ có đúng một người phải làm không công? Mà đó lại là người đưa ra thứ quý nhất.
+Bạn có thể không thích lý lẽ này. Nhưng tôi xin bạn, đừng gạt nó đi quá nhanh. Nó được nói ra để bênh vực những người đang nằm bên chiếc máy lọc máu.
+Còn những người nghèo thì sao? Becker cho rằng, không có gì chắc chắn là phần lớn thận sẽ đến từ người nghèo. Nhiều quả vẫn sẽ đến từ người thân. Và nếu có người nghèo muốn bán, thì cấm họ, có phải là đang giúp họ không?
+#
+Câu hỏi ấy không chỉ nằm trong sách. Có những nơi, chuyện này đã xảy ra. Ta hãy đi đến hai nơi.
+Nơi thứ nhất là Chennai, một thành phố ở miền nam Ấn Độ. Năm 2001, các bác sĩ tìm gặp ba trăm lẻ năm người đã từng bán thận. Trung bình là sáu năm về trước.
+Vì sao họ bán? Hầu như tất cả đều trả lời giống nhau. Để trả nợ.
+Họ nhận được bao nhiêu? Trung bình, hơn một nghìn đô la một chút.
+Rồi họ có thoát nợ không? Sáu năm sau, ba phần tư số người vẫn còn nợ. Thu nhập của gia đình giảm đi khoảng một phần ba. Cứ mười người thì hơn tám người nói rằng, sức khỏe của mình kém đi.
+Khi được hỏi, có nên khuyên người khác làm như mình không, phần lớn nói là không.
+Đây là một cuộc khảo sát, chứ không phải một phép so sánh chặt chẽ. Ta không biết, nếu không bán thận, thì những gia đình ấy sẽ ra sao. Có thể họ cũng vẫn nghèo đi. Người đứng về phía Becker sẽ nói, đó là một cái chợ lén lút, người bán bị ép giá, mổ xong không ai chăm sóc. Đừng lấy cái chợ đen, để buộc tội một cái chợ có luật.
+Vậy ta đi đến nơi thứ hai. Ở Iran, việc trả tiền cho người cho thận là hợp pháp, và có quản lý. Có một tổ chức đứng giữa, có giá trần, có tiền thưởng của nhà nước, có bảo hiểm một năm.
+Và ở đó, theo các nhà nghiên cứu, hầu như không có hàng chờ.
+Đó là một câu trả lời nặng ký. Ở một đất nước không giàu, có những người bệnh không phải đợi năm này qua năm khác.
+Nhưng ai là người bán? Một nhóm nghiên cứu gặp hai trăm mười lăm người ở Tehran. Nhiều người thất nghiệp. Nhiều người đang phải nuôi cả nhà. Cứ một trăm người, chỉ có năm sáu người có nhà riêng.
+Rồi nhóm ấy đo thử, xem những người này có phải là những kẻ liều lĩnh, bốc đồng, không biết nghĩ xa không. Kết quả thì ngược lại. So với người bình thường, họ kiên nhẫn hơn, và ngại rủi ro hơn. Họ lựa chọn cũng nhất quán chẳng kém ai.
+Tôi đọc đến đó, và không biết nên thấy nhẹ lòng, hay thấy nặng hơn.
+Người ủng hộ sẽ nói, thấy chưa, họ biết mình đang làm gì. Hãy tôn trọng họ. Người phản đối sẽ nói, thấy chưa. Một người cẩn thận, biết lo xa, ngại rủi ro, mà vẫn phải bán đi một quả thận. Vậy thì điều cần sửa, đâu phải là cái giá.
+#
+Roth đứng ở đâu trong chuyện này?
+Ông đặt cho nó một cái tên. Giao dịch bị ghê sợ. Tức là, có người muốn mua, có người muốn bán, nhưng những người đứng ngoài lại thấy là không được. Ông không nói rằng ghê sợ như thế là đúng, hay là sai. Ông chỉ nói, nó là có thật. Tôi hình dung nó giống như trọng lực. Người kỹ sư xây cầu không cần yêu, hay ghét trọng lực. Chỉ là không được quên nó.
+Và cái ranh giới ấy biết đi. Ngày xưa, ở nhiều nơi, cho vay lấy lãi là một điều đáng ghê sợ. Bây giờ thì là chuyện của ngân hàng góc phố. Mua bán con người, thì đi theo chiều ngược lại. Có thời hợp pháp ở rất nhiều nơi, mà nay ta rùng mình.
+Bạn có thể thấy như thế là né tránh. Một nhà khoa học nhận giải Nobel, đứng trước hàng nghìn người đang chết, thì phải nói cho rõ là nên, hay không nên chứ?
+Nhưng cũng có thể hiểu ông theo cách khác. Ông hay nói rằng, nhà kinh tế bây giờ làm việc như một kỹ sư. Cứ cãi nhau cho xong rồi mới làm, thì biết đến bao giờ. Trong lúc chờ mọi người đồng ý với nhau, hãy cứu những người có thể cứu, bằng cách mà ít ai phản đối. Đó là đổi, chứ không mua.
+Bây giờ, ta gặp lại bác sĩ Delmonico. Người đầu tiên đã trả lời lá thư. Người cùng Roth lập nên chương trình đổi thận.
+Ông là một trong những người phản đối việc trả tiền mạnh mẽ nhất. Ông từng nói, đại ý, rằng nếu Becker đến thủ đô để vận động cho chợ nội tạng, thì ông sẽ ra đón, và chống lại đến từng bước.
+Vậy là, hai người cùng xây một cây cầu. Một người để ngỏ câu hỏi về giá. Một người thì nhất định không.
+Tôi thấy chuyện này đẹp theo một cách rất lạ. Người ta không cần phải đồng ý với nhau về tất cả, thì mới cùng nhau cứu được một người.
+#
+Đến lúc này, có thể bạn thấy những người thiết kế thật đáng mến. Họ xếp chỗ cho bác sĩ, cho học sinh, cho người bệnh, mà không cần đến tiền.
+Nhưng có người hỏi, không cần đến tiền, thì ai được lợi?
+Năm 2002, có ba bác sĩ trẻ ra tòa. Họ kiện chính cái hệ thống ghép bác sĩ.
+Hãy nghĩ như họ. Bạn học y gần mười năm. Rồi một ngày tháng ba, máy tính cho bạn biết, bạn sẽ làm ở bệnh viện nào. Bạn không được mặc cả. Bạn không thể nói rằng, nơi kia trả cao hơn, các ông tính sao. Hồi ấy, phần lớn bác sĩ nội trú năm đầu nhận chưa đến bốn mươi nghìn đô la một năm, cho những tuần làm việc tám mươi, chín mươi giờ.
+Họ nói, đây không phải là một phép màu toán học. Đây là các bệnh viện nắm tay nhau, để khỏi phải cạnh tranh.
+Hai nhà kinh tế ở Stanford, là Jeremy Bulow và Jonathan Levin, dựng một mô hình, và thấy rằng, về lý thuyết, điều ấy có thể xảy ra. Bệnh viện phải định lương trước, cho mọi người như nhau, rồi mới ghép. Vậy thì chẳng ai cần trả cao, để giành một người cụ thể. Lương bị ép xuống.
+Roth và một đồng nghiệp đáp lại bằng số liệu. Họ nhìn sang các ngành bác sĩ chuyên sâu, nơi có ngành dùng cách ghép, có ngành thì không. Lương ở hai bên không khác nhau. Vậy nếu lương thấp, thì có lẽ là vì chuyện khác. Cũng phải nói cho rõ, Roth là người đã thiết kế lại hệ thống ấy, và từng được trả tiền để tư vấn cho nó.
+Bên kia lại đáp. Hai chợ ấy đâu có giống nhau. Chỉ cần có một cái máy ghép lớn đứng đó, thì mọi nơi đều trả thấp được.
+Cuộc cãi nhau này không được phân xử ở tòa. Năm 2004, Quốc hội Mỹ thêm một điều khoản vào một đạo luật về lương hưu, nói rằng, việc ghép bác sĩ như vậy là được phép. Vụ kiện khép lại.
+Tôi không biết bên nào đúng. Nhưng tôi thấy câu hỏi của ba bác sĩ trẻ ấy rất đáng giữ. Mỗi khi có ai bảo rằng, ở đây chúng tôi không dùng đến tiền, thì hãy nhìn quanh một chút. Có khi tiền không biến mất, mà chỉ đổi chỗ. Cũng có khi, nó vốn không nằm ở đó. Muốn biết, thì phải đi đo.
+#
+Còn một lời phê bình nữa. Lời này nhẹ nhàng hơn, nhưng đi xa hơn.
+Ta hãy trở lại New York. Cách ghép mới có tốt hơn không? Ba nhà kinh tế đã đo lại, và câu trả lời là có. Những em được lợi nhiều nhất, chính là những em mà trước kia hay bị bỏ sót, rồi bị xếp đại vào một chỗ nào đó. Sau này, các em ấy học cũng khá hơn.
+Đó là một thành tựu thật. Ta nên ghi nhận nó, trước khi nói tiếp.
+Nhưng rồi những nhà nghiên cứu khác nhìn vào danh sách mà các em viết ra. Họ thấy rằng, những em yếu nhất, thường vẫn vào những trường yếu hơn. Một phần, vì em nào cũng muốn học gần nhà. Mà các em yếu, thì lại hay sống ở những khu không có trường tốt. Còn những gia đình thiệt thòi, thì ít có người đọc cuốn danh mục dày cộp, ít có thời gian đi các buổi giới thiệu trường, và không phải ai cũng thạo tiếng Anh.
+Cái máy bảo, em hãy nói thật điều em muốn. Nhưng nó không hỏi, em có biết là mình được muốn những gì không?
+Còn một nghiên cứu nữa ở chính thành phố ấy. Người ta thấy rằng, cha mẹ thường chuộng những trường có nhiều học sinh giỏi. Còn trường nào làm cho học sinh giỏi lên, thì cha mẹ khó mà nhìn ra. Hai điều ấy nghe giống nhau, mà không phải là một.
+Trước lời phê bình ấy, người làm ra cái máy có quyền đáp lại. Xin đừng trách cái cân, vì gạo ít. Việc của tôi là chia sao cho không ai phải nói dối, không ai bị bỏ quên. Còn xây thêm trường tốt, là việc của người khác.
+Đúng vậy. Nhưng khi có một cái máy chạy êm quá, người ta dễ quên mất rằng gạo đang ít. Ngày trước, có ba mươi nghìn đứa trẻ bị xếp nhầm chỗ. Chúng ồn ào. Chúng lên báo. Còn bây giờ, phần lớn các em nhận được một tờ giấy rất lịch sự, báo rằng, em đã được xếp vào nơi tốt nhất có thể.
+Tốt nhất có thể. Chữ có thể ấy, ai là người viết?
+#
+Bây giờ, ta về lại Việt Nam, với người cha và cô con gái.
+Trước, và ngay sau mùa hè ấy, đã có những người Việt lên tiếng. Giáo sư toán học Hà Huy Khoái viết về bài toán cầu hôn. Một nhóm trí thức gửi báo cáo, đề nghị dùng cách của Gale và Shapley. Một trường đại học ở Hà Nội còn tự viết cả phần mềm. Họ cùng nói một điều. Đừng bắt các em chạy nữa. Hãy để cái máy chạy.
+Hai năm sau, luật đổi. Thí sinh được ghi bao nhiêu nguyện vọng cũng được, vào bao nhiêu trường cũng được, chỉ cần xếp thứ tự. Rồi một hệ thống chung của cả nước lọc một lượt. Mỗi em đỗ vào đúng một nơi, là nơi cao nhất trong danh sách, mà em đủ sức vào.
+Tôi không có tài liệu trong tay, để nói chắc rằng phần mềm ấy được viết theo đúng quy trình nào. Nhưng tinh thần thì rất gần. Không ai phải giữ chỗ. Không ai phải canh giờ. Và lời khuyên dành cho các em, rốt cuộc lại rất đơn giản. Thích nơi nào nhất, thì ghi nơi ấy lên đầu.
+Sân trường tháng tám, từ đó, yên ắng hơn nhiều.
+Nhưng cái máy ấy tin vào một thứ. Nó tin vào con điểm. Em này hơn em kia một phần tư điểm, thì em này đứng trước. Nó không hỏi, một phần tư điểm ấy có nghĩa gì. Ở loạt chuyện bên cạnh, tập mười một, tôi có kể về một cậu học sinh, và về những gì mà một thứ hạng nói được, và không nói được. Hai câu chuyện ấy, thật ra là một. Một bên hỏi, xếp người ta vào chỗ như thế nào cho phải. Một bên hỏi, cái thước ta dùng để xếp, có đáng tin không.
+Còn chuyện quả thận, thì ở Việt Nam cũng đang rất thật. Đầu năm 2024, có gần năm nghìn người trong danh sách chờ ghép tạng. Có chuyên gia cho rằng, số người thật sự cần còn lớn hơn nhiều lần. Còn cả năm 2025, chỉ có sáu mươi sáu người hiến tạng sau khi chết não. Luật cấm mua bán. Tháng mười một năm 2026, Quốc hội thông qua một luật mới, chặt chẽ hơn. Vậy mà đây đó, vẫn có những người trẻ, vì nợ, mà đi tìm người mua.
+Tất cả những câu hỏi mà Becker, Roth, và bác sĩ Delmonico cãi nhau, đều đang ngồi trong một hành lang bệnh viện nào đó, ngay đêm nay.
+#
+Ta hãy tưởng tượng một chiếc bàn. Cuộc gặp này không có thật. Becker mất năm 2014. Shapley mất hai năm sau đó. Nhưng cứ cho là hai ông vẫn còn, và mọi người đều đến.
+Becker nói trước. Các anh làm việc rất khéo. Nhưng các anh đang múc nước bằng thìa, trong khi có một cái vòi. Cái vòi ấy là giá.
+Bác sĩ Delmonico đặt tách trà xuống. Tôi đã nhìn thấy người đứng ở dưới vòi. Họ luôn là cùng một loại người.
+Roth nói, tôi không chắc là hai ông sẽ thuyết phục được nhau trong năm nay. Mà năm nay, có một bệnh nhân đang chờ. Ta làm phần nào ta đồng ý được trước đã.
+Một trong ba bác sĩ trẻ năm xưa hỏi, thế còn phần mà các ông không đồng ý, thì ai trả giá trong lúc chờ?
+Rồi một người mẹ ở New York, nãy giờ ngồi gần cửa, cũng lên tiếng. Con tôi được xếp vào đúng nơi nó ghi. Tôi cảm ơn các ông. Nhưng gần nhà tôi, chỗ nào cũng yếu, thì nó biết ghi gì?
+Không ai trả lời ngay.
+Rồi họ nhìn sang ông già ngồi ở cuối bàn. Shapley nãy giờ im lặng. Ông đang vẽ những chấm tròn và những mũi tên, lên một tờ giấy ăn. Ông bảo, tôi chỉ nghĩ về một câu đố thôi.
+Có lẽ họ đồng ý với nhau được vài điều. Rằng cảnh hỗn loạn không phải là tự do. Rằng luật chơi là do người viết ra, nên ta có quyền hỏi, vì sao lại viết như thế. Và rằng, nếu để người ta phải nói dối mới sống được, thì lỗi trước hết là ở luật.
+Còn chỗ họ khác nhau, thì tôi nghĩ là ở một câu này. Khi một thứ quá quý, có người nói, chính vì quý nên phải trả giá cho xứng. Có người nói, chính vì quý nên không được có giá.
+Cả hai câu ấy, đều được nói ra từ lòng tôn trọng.
+#
+Trước khi ngủ, ta nhìn lại cô bé ấy một lần nữa.
+Hãy hình dung, năm đó em kịp giờ. Hoặc là không kịp. Dù sao thì, cũng đã hơn mười năm rồi. Bây giờ em đi làm, có thể đã có con. Có những đêm, em nghĩ, nếu chiều hôm ấy, bố con mình rẽ sang bên kia, thì đời mình sẽ khác thế nào nhỉ?
+Phần lớn những điều quan trọng nhất trong đời ta, không có giá. Ai là bạn thân của ta. Ta yêu ai, và ai yêu lại. Đứa trẻ nào đến làm con của ta. Không có cái chợ nào bán những thứ ấy. Cũng chẳng có cái máy nào ghép cho ta cả.
+Ta chỉ đi quanh, ngỏ lời, bị từ chối, được tạm giữ một lúc, rồi đi tiếp. Cho đến một ngày, thấy mình không muốn chạy nữa.
+Tôi xin để lại cho bạn ba câu hỏi.
+Có điều gì, mà bạn tin rằng không bao giờ được đem bán, dù cả người mua và người bán đều muốn?
+Có nơi nào, bạn đã phải viết ra một điều không đúng với lòng mình, chỉ vì luật chơi bắt thế?
+Và trong một danh sách mà bạn từng viết hồi trẻ, dòng đầu tiên là gì? Bây giờ, nó có còn ở dòng đầu không?
+Tôi không trả lời hộ bạn được. Người muốn có giá, và người không muốn có giá, bạn vừa nghe cả hai.
+Còn bây giờ, đêm đã khuya. Sân trường không còn ai. Chỉ có gốc cây ấy vẫn đứng, và lá rơi xuống, mỗi chiếc nằm vào một chỗ, chẳng ai xếp cho nó.
+Bạn cũng vậy. Đêm nay, bạn đã ở đúng chỗ của mình rồi. Chiếc gối này. Hơi thở này.
+Không cần phải chạy đi đâu nữa.
+Cảm ơn bạn đã lắng nghe. Chúc bạn ngủ ngon.

@@ -1,0 +1,133 @@
+Chào bạn. Đây là tập thứ hai, trong loạt chuyện về những cuộc tranh luận quanh giải Nobel.
+Đêm nay, ta đi vào câu hỏi lớn nhất của cả ngành kinh tế. Vì sao có nước giàu, có nước nghèo?
+Ta đã chạm vào nó một lần, trong tập hai của loạt chuyện trước. Nhưng lần ấy, ta đi như một người khách, ghé mỗi nhà một chút. Lần này, ta chỉ vào một nhà. Ta ngồi xuống, và nghe chủ nhà cãi nhau với hàng xóm, cho đến tận khuya.
+Chủ nhà là ba người. Daron Acemoglu, Simon Johnson, và James Robinson. Họ cùng nhận giải Nobel năm 2024. Hai trong số họ viết một cuốn sách, có lẽ bạn đã thấy ngoài hiệu sách. Vì sao các quốc gia thất bại.
+Còn hàng xóm thì đông lắm. Có một nhà kinh tế trẻ, đi lật lại từng con số. Có một giáo sư nổi tiếng, bảo rằng họ quên mất con muỗi. Có một tỷ phú. Có một nhà nghiên cứu về Trung Quốc.
+Và ba người chủ nhà này thì không phải là những người chịu ngồi yên. Họ đáp trả từng người một. Có những bài đáp trả dài hơn cả bài phê bình.
+Bạn cứ nằm xuống. Đêm nay, họ sẽ nói thay cho ta.
+#
+Trên cao nguyên Andes, nay thuộc Bolivia, có một ngọn núi tên là Potosí. Trong lòng nó có bạc. Có thời, nó là mỏ bạc lớn nhất thế giới.
+Năm 1573, chính quyền Tây Ban Nha đặt ra một chế độ, gọi là mi ta. Hơn hai trăm ngôi làng quanh vùng phải cử đi một phần bảy số đàn ông trưởng thành, đến làm trong mỏ. Người ta đi bộ hàng tuần để đến nơi. Có người trở về. Có người thì không.
+Chế độ ấy kéo dài hơn hai trăm năm, và bị bãi bỏ vào năm 1812.
+Rồi gần hai thế kỷ nữa trôi qua. Một nghiên cứu sinh trẻ tên là Melissa Dell, học trò của Acemoglu, trải tấm bản đồ cũ ra. Cô tìm những ngôi làng nằm sát hai bên đường ranh giới của chế độ ấy. Cùng độ cao, cùng loại đất, cùng một dân tộc. Chỉ khác nhau một điều. Ông tổ của làng này thì phải đi mỏ. Ông tổ của làng kia thì không.
+Cô đo xem ngày nay hai bên sống ra sao.
+Bên từng phải đi mỏ, mức tiêu dùng của mỗi gia đình thấp hơn khoảng một phần tư. Trẻ con thấp còi nhiều hơn. Đường sá ít hơn.
+Bạc đã hết từ lâu. Người Tây Ban Nha đã về từ lâu. Vậy mà đường ranh giới ấy vẫn còn đó. Không phải trên mặt đất, mà trong chiều cao của những đứa trẻ.
+Đó là điều mà ba người chủ nhà của ta muốn nói. Luật chơi của một xã hội, một khi đã đặt xuống, thì có thể sống lâu hơn cả những người đặt ra nó.
+#
+Lý thuyết của họ, nếu nói thật ngắn, thì có hai chiếc hộp.
+Hộp thứ nhất, họ gọi là thể chế dung nạp. Ở đó, phần đông mọi người được giữ thành quả của mình. Có thể mở quán, có thể đi kiện, có thể đem một phát minh ra bán, mà không cần phải quen ai. Quyền lực thì được chia ra, và có người canh chừng.
+Hộp thứ hai là thể chế chiếm đoạt. Ở đó, luật chơi được viết ra để một nhóm nhỏ lấy từ số đông. Giống như ngọn núi bạc.
+Vậy sao những người cầm quyền không chọn hộp thứ nhất, cho cả nước cùng giàu, và chính họ cũng giàu thêm?
+Đây là chỗ mà tôi thấy hay nhất trong cuốn sách. Câu trả lời của họ là, vì sợ. Cái mới không chỉ tạo ra của cải. Nó còn làm đổ những chiếc ghế cũ. Người thợ dệt mất việc vì máy dệt. Ông chủ thuyền mất khách vì đường sắt. Và người cầm quyền thì biết rằng, một tầng lớp giàu lên nhờ cái mới, rồi sẽ đòi một chỗ ngồi ở bàn. Cho nên nhiều khi, họ thà giữ cả nước ở lại chỗ cũ.
+Nước nghèo, theo cách nhìn này, không phải vì người lãnh đạo không biết phải làm gì. Có khi, họ biết rất rõ.
+Lý thuyết này không cần đến đất, không cần đến khí hậu, cũng không cần nói dân tộc này siêng, dân tộc kia lười. Chỉ vì thế thôi, nhiều người đã thấy nó giống như một luồng gió mát.
+Nhưng một lý thuyết đẹp, thì càng phải hỏi. Bằng chứng đâu?
+#
+Khó khăn nằm ở chỗ này. Nước giàu thì thường có luật pháp tốt. Nhưng cái nào có trước? Biết đâu, người ta giàu rồi mới có tiền xây tòa án?
+Để gỡ nút thắt ấy, năm 2001, ba ông công bố một bài báo mà về sau trở thành một trong những bài được trích dẫn nhiều nhất trong kinh tế học. Ta đã nhắc đến nó một lần. Bây giờ ta nhìn kỹ hơn.
+Ý tưởng là thế này. Khi người châu Âu đi chiếm thuộc địa, có những nơi họ đến ở được, có những nơi thì không. Ở miền nhiệt đới, sốt rét và sốt vàng da giết họ như ngả rạ. Nơi nào ở được, họ đem theo gia đình, rồi đòi tòa án, đòi hội đồng, đòi quyền như ở quê nhà. Nơi nào không ở được, họ chỉ đặt vài trạm lính, lấy vàng, lấy đường, lấy người, rồi về.
+Vậy, tỷ lệ chết của những người đi trước, từ hàng trăm năm trước, giống như một lá thăm mà lịch sử đã bốc. Nó quyết định nơi nào nhận chiếc hộp nào. Mà bản thân những nấm mồ ấy, thì không trực tiếp làm cho người dân hôm nay giàu hay nghèo. Ít nhất, đó là giả định.
+Họ đem số liệu ra. Và quả thật, nơi nào ngày xưa người châu Âu chết nhiều, thì ngày nay luật pháp yếu hơn, và thu nhập thấp hơn.
+Chỉ một bài báo, mà như mở được một cánh cửa đóng kín từ lâu. Cả một thế hệ nhà nghiên cứu bước qua cánh cửa ấy. Rất nhiều bài báo sau này dùng lại đúng bảng số liệu đó.
+Bảng số liệu về những người chết.
+Cho đến khi có một nghiên cứu sinh mở nó ra, và đọc từng dòng.
+#
+Tên anh là David Albouy. Anh đặt một câu hỏi rất đơn giản. Những con số này ở đâu ra?
+Anh lần theo từng cái một. Và đây là vài điều anh tìm thấy.
+Trong sáu mươi tư nước, chỉ có hai mươi tám nước có số liệu của chính mình. Ba mươi sáu nước còn lại, thì được gán con số của một nước khác, mà các tác giả cho là có bệnh tật tương tự.
+Với nước Mali, con số được dùng là gần ba nghìn người chết, trên mỗi một nghìn người, trong một năm. Bạn nghe không nhầm đâu. Nhiều hơn cả số người đang có. Vì nó đến từ một trận dịch sốt vàng da, năm 1878. Trong hai tháng, gần một nửa toán quân chết. Đem hai tháng ấy nhân lên cho cả năm, thì ra con số kia.
+Rồi đến châu Mỹ La tinh. Ở đó không có số liệu về lính. Người ta dùng số liệu về các vị giám mục. Có một vùng mà cả con số tỷ lệ chết dựa trên bốn người. Bốn vị giám mục, qua đời trong mười năm. Vùng khác là năm vị. Vùng nóng nhất là mười vị. Mà giám mục thì sống khác lính, nên các tác giả nhân con số ấy lên hơn bốn lần, cho tương đương. Rồi dùng cho mười sáu nước.
+Còn một điều nữa, Albouy cho là nặng nhất. Lính đóng trong trại thì chết ít. Lính đang hành quân thì chết nhiều hơn hẳn, vì nước bẩn, vì đói, vì ngủ ngoài trời. Theo anh, trong bảng số liệu, những nước nghèo thì hay được gán con số của lính hành quân. Những nước khá hơn thì hay được gán con số của lính trong trại. Nếu đúng như vậy, thì một phần của kết quả đẹp đẽ kia, đã nằm sẵn trong cách chọn số.
+Anh sửa lại, theo cách mà anh cho là hợp lý. Bỏ những nước không có số liệu riêng. Tách lính hành quân ra khỏi lính trong trại. Và mối liên hệ yếu đi rất nhiều. Trong nhiều phép tính, nó gần như không còn đứng vững.
+Tôi muốn dừng lại ở đây một chút, vì có một điều dễ bị hiểu lầm. Albouy không bảo rằng ba người kia gian dối. Số liệu của thế kỷ mười chín thì vốn thế. Rách, thiếu, và lẫn lộn. Ai muốn dùng nó, cũng phải chọn. Chọn nước nào mượn của nước nào. Chọn năm nào. Chọn trận dịch hay ngày thường. Mỗi lựa chọn, đứng riêng một mình, thì đều nghe được. Điều anh hỏi là, khi có hàng chục lựa chọn như thế, mà phần nhiều cùng nghiêng về một phía, thì ta nên tin đến đâu?
+Bạn thử tưởng tượng cảm giác ấy. Cả một tòa nhà lớn, có hàng nghìn người đang ở. Và có người xuống dưới tầng hầm, soi đèn vào móng, rồi gọi vọng lên. Này, có mấy viên gạch là giám mục đấy.
+#
+Ba người chủ nhà đọc bài ấy. Và họ không im lặng.
+Bài đáp trả của họ, bản đầu tiên, có một cái tên lấy từ sách cổ. Ngươi được đến đây, và không được đi xa hơn. Nói thẳng ra, giọng văn không hề nhẹ nhàng. Họ viết rằng, những lo ngại kia đã bị thổi phồng, và cách làm của Albouy là tùy tiện, không nhất quán.
+Nhưng nếu gạt cái giọng ấy sang một bên, thì lý lẽ của họ là gì? Ta hãy nghe cho công bằng, vì nó cũng sắc không kém.
+Điểm thứ nhất, họ nhận. Đúng, có vài con số cao quá mức, như con số Mali. Vậy thì hãy chặn chúng lại. Không cho nước nào vượt quá hai trăm năm mươi người chết trên một nghìn. Đó là mức mà các thầy thuốc quân đội thời ấy cho là cao nhất, nếu đo trong nhiều năm. Kết quả ra sao? Mối liên hệ không yếu đi. Nó mạnh lên.
+Điểm thứ hai. Albouy bỏ gần sáu mươi phần trăm số nước, trong đó có toàn bộ châu Mỹ La tinh. Họ hỏi, vì sao phải vứt đi? Không có số liệu về lính, thì còn số liệu của hải quân Anh đóng ở các cảng, còn bảng giá của các hãng bảo hiểm nhân thọ. Mà các hãng bảo hiểm thì không làm thơ. Họ định giá cái chết để kiếm tiền, nên họ phải biết nơi nào nguy hiểm. Dùng những nguồn ấy thay cho các vị giám mục, bức tranh vẫn gần như cũ.
+Điểm thứ ba. Còn chuyện lính hành quân và lính trong trại, họ bảo, xin hãy đọc kỹ lại sử. Chẳng hạn New Zealand được xếp là lính trong trại, trong khi ở đó đang có giao tranh rất nặng. Chỉ cần sửa lại vài chỗ như vậy, thì kết quả quay trở về.
+Và điểm cuối. Trong nhóm hai mươi tám nước ít ỏi còn lại của Albouy, có nước Gambia. Một nước có tỷ lệ chết rất cao, mà điểm về luật pháp cũng lại rất cao. Nhưng ở đó, trong hơn mười năm, đã có một cuộc đảo chính hụt, và một cuộc đảo chính thành công. Bỏ riêng nước ấy ra, thì mọi thứ lại hiện lên như cũ.
+Vậy ai thắng?
+Tạp chí in hai bài cạnh nhau, trong cùng một số, năm 2012. Rồi để cho người đọc tự quyết.
+Người đứng về phía Albouy sẽ nói, khi một kết quả phụ thuộc vào việc bỏ hay giữ một nước nhỏ ở Tây Phi, thì nó mong manh lắm. Người đứng về phía bên kia sẽ nói, một kết quả đã qua ngần ấy cách thử mà vẫn quay lại, thì hẳn phải có điều gì thật ở dưới đó.
+Còn tôi thì thấy một điều khác. Cả hai bên đều dùng chung một bộ dữ liệu, mà ai cũng có thể tải về. Chính nhờ các tác giả đã công khai tất cả, mà người khác mới bắt lỗi được. Trong khoa học, để cho người ta cãi được mình, cũng là một dạng can đảm.
+#
+Người hàng xóm tiếp theo gõ cửa, là Jeffrey Sachs. Ông từng đi khắp thế giới để cố vấn cho các nước nghèo, và ông nói rất to.
+Ông bảo, các vị cứ nhìn vào những nấm mồ của người châu Âu, rồi nói về luật pháp. Nhưng con muỗi giết người châu Âu ngày ấy, bây giờ vẫn còn đó. Nó đang đốt những đứa trẻ. Một đứa bé sốt rét thì nghỉ học. Một người mẹ sốt rét thì bỏ ruộng. Sao các vị không nghĩ rằng, chính căn bệnh làm cho người ta nghèo, chứ chẳng cần đi vòng qua tòa án nào cả?
+Rồi ông mở tấm bản đồ. Có những nước không có biển, bốn bề là láng giềng nghèo. Một bao cà phê muốn ra đến cảng phải qua hai biên giới, và mấy chục trạm gác. Có những nước nằm trên than đá, đúng lúc cả thế giới cần than đá. Có những nước thì không. Các vị gọi than là thứ tầm thường, ở đâu cũng có. Nhưng nó có ở đâu cũng có đâu?
+Ông không nói rằng thể chế không quan trọng. Ông đồng ý rằng, hai miền Triều Tiên khác nhau là vì chính trị. Điều ông không chịu, là lấy một câu trả lời đúng ở đó, rồi đem nó trả lời cho mọi nơi.
+Theo ông, làm kinh tế phát triển cũng giống như làm thầy thuốc. Người ta đến với cùng một cơn sốt. Nhưng người này là do sốt rét, người kia là do viêm phổi. Thầy thuốc giỏi thì phải khám. Còn các vị, ông bảo, thì bệnh nào cũng chỉ có một chẩn đoán.
+Acemoglu và Robinson đáp lại. Đại ý là, chúng tôi có phải thầy thuốc đâu.
+Câu ấy nghe như một cú đấm. Nhưng đằng sau nó có một ý nghiêm túc. Họ nói rằng, một lý thuyết mà bảo có mười bảy nguyên nhân, và nguyên nhân nào cũng cực kỳ quan trọng, thì không phải là lý thuyết. Nó là một danh sách. Lý thuyết là phải dám chọn. Dám nói rằng, trong tất cả những thứ này, có một thứ nằm sâu hơn cả.
+Và về con muỗi, họ cũng đã có sẵn một câu trả lời, bằng số liệu. Giữa thế kỷ hai mươi, nhờ thuốc kháng sinh và thuốc diệt muỗi, nhiều nước nghèo bỗng khỏe lên rất nhanh. Tuổi thọ tăng vọt. Nếu bệnh tật là gốc rễ của nghèo đói, thì thu nhập đầu người phải bật lên theo. Acemoglu và Johnson đi tìm cú bật ấy. Và họ không thấy.
+Xác thì đáp rằng, xin nhìn vào những nghiên cứu khác. Ở Mỹ, ở Brazil, ở Mexico, những đứa trẻ lớn lên sau khi hết sốt rét, thì về sau kiếm được nhiều tiền hơn hẳn.
+Cả hai đều có số liệu. Cả hai đều có lý. Một bên hỏi, cả đất nước có giàu lên không? Một bên hỏi, từng đứa trẻ có khá lên không? Có khi, hai câu hỏi ấy có hai câu trả lời khác nhau.
+#
+Đầu năm 2013, có một người nữa gia nhập. Bill Gates.
+Ông có thói quen đọc sách rồi viết nhận xét trên trang của mình. Thường thì ông khen. Lần này thì không. Ông viết rằng, cuốn sách là một nỗi thất vọng lớn. Rằng nó mơ hồ, và đơn giản quá mức. Các vị không định nghĩa rõ mấy chữ quan trọng nhất. Các vị nói về Venice, về người Maya, mà bỏ qua chuyện buôn bán, chuyện thời tiết. Và các vị coi nhẹ viện trợ, trong khi viện trợ đã cứu sống bao nhiêu trẻ em.
+Hai tuần sau, bài đáp trả xuất hiện. Dòng giới thiệu của nó hỏi thẳng, không biết ông chủ Microsoft đã đọc sách của chúng tôi chưa.
+Họ đi từng điểm một. Venice đã đi xuống trước khi đường buôn gia vị đổi chiều. Giai đoạn phồn thịnh của Trung Quốc mà ông bảo chúng tôi bỏ quên, thì nằm ở chương tám, và họ ghi luôn cả số trang.
+Còn về viện trợ, họ nói rằng họ không chống. Viện trợ có ích. Nhưng nó không phải là lời giải. Ta có thể hình dung như đổ nước vào một chiếc thùng thủng. Nước thì quý thật. Nhưng rồi vẫn phải hỏi về cái lỗ.
+Tuy vậy, có một điểm họ nhường. Gates bảo rằng, sách của họ thiếu bóng dáng của những con người lãnh đạo. Họ thừa nhận, đúng, có những người lãnh đạo tốt đã làm nên khác biệt, và họ nhắc đến Lý Quang Diệu. Nhưng họ thêm ngay. Người tốt rồi sẽ mất. Nếu điều tốt chỉ nằm trong một con người, mà không nằm trong luật chơi, thì nó ra đi cùng với người ấy.
+Tôi thích đoạn này. Hai bên bắt đầu bằng sự khó chịu, mà cuối cùng lại đặt được một câu hỏi rất thật. Khi một điều tốt đẹp xảy ra, ta nên cảm ơn một người, hay cảm ơn một cách sắp xếp?
+Có lẽ trong đời, bạn cũng từng gặp câu hỏi này. Một người thầy giỏi về trường, cả trường khá lên. Thầy đi, mọi thứ lại như cũ. Lại có những ngôi trường, thầy cô đến rồi đi, mà nếp thì vẫn còn. Ta nhớ tên người thầy. Nhưng ta thường quên, ai đã đặt ra cái nếp ấy.
+#
+Có một lời phê bình khác, không ồn ào, nhưng nhiều người trong nghề cho là khó đỡ nhất. Nó đến từ Edward Glaeser, Andrei Shleifer, và hai người bạn.
+Họ hỏi thế này. Khi người châu Âu đến định cư ở Úc, ở Canada, họ mang theo cái gì?
+Các vị bảo, họ mang theo luật pháp. Nhưng họ cũng mang theo chính mình. Họ mang theo việc biết đọc, biết viết, biết tính sổ. Họ mở trường học trước cả khi mở tòa án. Vậy làm sao biết được, thứ làm cho nơi ấy giàu lên là hiến pháp, hay là những cuốn vở?
+Họ còn nhìn vào những cây thước mà ngành này hay dùng để đo thể chế. Có cây thước chấm điểm nguy cơ bị nhà nước tịch thu tài sản. Trong khoảng mười lăm năm, Iran, Libya, và Syria nhảy từ mức gần thấp nhất, lên mức gần cao nhất. Có phải ở đó, luật pháp vừa được viết lại không? Không. Chỉ là mấy năm ấy, người ta không tịch thu nữa. Vậy cây thước này không đo luật chơi. Nó đo tâm trạng của người cầm còi.
+Rồi họ kể câu chuyện Triều Tiên theo một cách khác. Ta hay dùng hai miền để nói rằng, thể chế tốt thì giàu. Nhưng từ năm 1950 đến năm 1980, cả hai miền đều do những nhà độc tài cai trị. Vậy mà đến cuối giai đoạn ấy, miền Nam đã giàu gấp đôi miền Bắc. Dân chủ đến sau, chứ không đến trước.
+Kết luận của họ là, nhiều nước nghèo đã đi lên nhờ những chính sách tốt, có khi do những nhà độc tài làm. Rồi khi dân đã được học, đã khá giả, thì luật chơi mới tốt dần lên.
+Nhà khoa học Jared Diamond cũng góp thêm một mảnh. Ông kể lại một nghiên cứu, trong đó người ta không theo dõi các vùng đất, mà theo dõi con cháu của những người đã di cư. Khi nhìn như vậy, thì sự đảo ngược từ giàu thành nghèo biến mất. Những nhóm người vốn khá giả từ năm trăm năm trước, thì con cháu họ, dù ở đâu, ngày nay phần nhiều vẫn khá giả.
+Phía bên kia đáp lại ra sao? Họ nói rằng, giáo dục thì cũng từ luật chơi mà ra. Ở đâu mà quyền lực thuộc về vài người, thì vài người ấy chẳng có lý do gì để mở trường cho con của tá điền. Vậy nên trường học không cạnh tranh với thể chế. Nó là một trong những con đường, để thể chế đi vào đời một đứa trẻ.
+Bạn thấy đấy. Con gà, và quả trứng. Và mỗi bên thì đều có một rổ trứng rất đẹp.
+#
+Bây giờ, đến người khách khó nhất. Trung Quốc.
+Trong hơn bốn mươi năm, hàng trăm triệu người ở đó thoát khỏi cảnh nghèo. Mà theo cách xếp loại của cuốn sách, thì thể chế chính trị ở đó không nằm trong chiếc hộp dung nạp. Vậy phải giải thích thế nào?
+Acemoglu và Robinson trả lời theo hai bước. Bước thứ nhất. Trung Quốc lớn lên nhanh nhất, chính là khi họ nới tay ra. Người nông dân được giữ phần thóc của mình. Người ta được mở xưởng, được buôn bán. Tức là, một phần của luật chơi đã chuyển sang hộp thứ nhất. Bước thứ hai. Tăng trưởng kiểu ấy là đuổi theo. Chép lại những gì người khác đã phát minh. Đuổi thì nhanh. Nhưng đến khi phải tự mình phát minh, thì sẽ cần một không khí khác. Họ đoán rằng, đà ấy rồi sẽ chậm lại.
+Yuen Yuen Ang, một nhà khoa học chính trị sinh ra ở Singapore, không hài lòng với câu trả lời đó. Ngày giải Nobel được công bố, bà chúc mừng họ. Rồi bà phê bình ngay.
+Bà viết rằng, họ không chỉ sai về Trung Quốc. Họ còn sai về phương Tây.
+Về Trung Quốc, bà bảo rằng, chữ chiếm đoạt không giúp ta thấy gì cả. Thời Đặng Tiểu Bình, vẫn là một đảng cầm quyền, nhưng có lãnh đạo tập thể, có thi đua giữa các địa phương, có chỗ để thử, sai, rồi sửa. Đó không phải là dân chủ. Nhưng cũng không phải là ngọn núi bạc. Và bà cũng nói thẳng, tăng trưởng ấy đi kèm với tham nhũng, và bất bình đẳng.
+Về phương Tây, bà mời ta nhìn lại nước Mỹ thế kỷ mười chín. Thời ấy, nước Mỹ lớn lên rất nhanh. Nhưng dung nạp với ai? Người nô lệ thì không. Người bản địa bị đuổi khỏi đất thì không. Những người thợ Trung Hoa đặt đường ray xuyên lục địa cũng không, rồi sau đó họ còn bị cấm nhập cư. Cùng một đất nước, mà người này ở trong hộp dung nạp, người kia ở trong hộp chiếm đoạt. Và có khi, của cải đi từ hộp này, sang hộp kia.
+Nhiều người khác cũng nói như bà. Khi kể câu chuyện thuộc địa mà chỉ hỏi, nơi nào về sau giàu lên, thì có một câu hỏi bị bỏ quên. Giàu lên cho ai? Và ai đã trả giá?
+Người bênh vực thì nhắc rằng, ba tác giả ấy không hề khen chế độ thuộc địa. Cả công trình của họ là để chỉ ra rằng, sự cướp bóc năm xưa vẫn còn làm người ta nghèo, đến tận hôm nay. Và có lẽ đó cũng là sự thật.
+Một lý thuyết về sự công bằng, mà bị hỏi rằng, chính nó đã công bằng chưa. Tôi nghĩ, đó là một câu hỏi mà lý thuyết nào cũng nên được hỏi.
+#
+Trước khi mời mọi người ngồi lại, ta quay về với ngôi làng dưới chân núi một chút. Vì trong nghiên cứu của Melissa Dell, còn một chi tiết mà người ta ít kể.
+Ở bên này ranh giới, là những làng phải đi mỏ. Còn ở bên kia, bên khá hơn, thì có gì?
+Có lẽ bạn đoán rằng, ở đó có những người nông dân tự do, mỗi nhà một mảnh ruộng nhỏ, bầu ra hội đồng làng. Một bức tranh dung nạp thật đẹp.
+Không phải. Ở đó có những điền chủ lớn. Đất đai rất bất bình đẳng.
+Nhưng những điền chủ ấy có quyền đất chắc chắn, và có thế lực. Họ đòi nhà nước làm đường, để chở hàng của họ ra chợ. Và con đường thì chẳng hỏi ai là chủ. Người nghèo cũng đi trên đó. Còn ở bên những làng đi mỏ, chính quyền cố tình không cho điền chủ vào, để khỏi tranh mất nhân công. Kết quả là, không có ai đủ mạnh để đòi được một con đường.
+Vậy ở đây, sự lựa chọn không phải là giữa tốt và xấu. Mà là giữa xấu, và xấu hơn.
+Tôi kể chi tiết này, vì nó làm cho cả hai bên phải nghĩ. Với người tin vào thể chế, thì nó nói rằng, đúng, luật chơi để lại dấu vết hàng trăm năm. Nhưng với người nghi ngờ hai chiếc hộp, thì nó cũng nói rằng, đời thật nằm ở khoảng giữa hai chiếc hộp ấy, nơi những người có quyền thế đôi khi, vì lợi ích của riêng mình, mà để lại một con đường cho người khác đi.
+Lịch sử hiếm khi viết bằng mực đen, trên giấy trắng. Nó viết bằng bút chì, và hay tẩy xóa.
+#
+Khuya rồi. Bây giờ ta kê bàn, và mời họ ngồi xuống.
+Acemoglu, Johnson, Robinson. Albouy với tập giấy ghi chép của mình. Xác, vẫn còn mang bụi đường. Glaeser. Bà Ang.
+Ta hỏi câu thứ nhất. Có ai ở đây cho rằng luật chơi không quan trọng không?
+Không ai giơ tay cả.
+Đây là điều dễ bị quên giữa những lời lẽ nặng nề. Xác đồng ý rằng, chính trị giải thích được hai miền Triều Tiên. Albouy chưa bao giờ nói thể chế vô nghĩa. Anh chỉ nói, bảng số liệu này không đủ sức chứng minh. Bà Ang viết cả sự nghiệp về các thể chế. Còn ba người chủ nhà, ở phía bên kia, cũng thừa nhận rằng có những con số quá cao, rằng nước Hàn đã lớn lên trước khi có dân chủ, và rằng người lãnh đạo có vai trò.
+Ta hỏi câu thứ hai. Vậy các vị khác nhau ở đâu?
+Có lẽ là ở ba chỗ.
+Chỗ thứ nhất là về dữ liệu. Những con số từ thế kỷ mười chín có đủ tốt để trả lời một câu hỏi lớn như thế không? Chỗ này, công việc của các nhà sử học có thể giúp họ xích lại gần nhau, từng chút một.
+Chỗ thứ hai là về khẩu vị. Một bên thích một chiếc chìa khóa, mở được nhiều cánh cửa, dù có cánh hơi kẹt. Một bên thích một chùm chìa khóa, dù mang theo thì nặng. Điều này không ai đúng ai sai. Nhà vật lý thì hay thích chiếc chìa khóa. Thầy thuốc thì cần cả chùm.
+Chỗ thứ ba thì khó hơn hết. Đó là, ta hỏi câu hỏi này để làm gì? Nếu nghèo đói là do luật chơi, thì người ngoài gần như không làm được gì nhiều. Chỉ người trong nhà mới tự viết lại được luật của nhà mình. Còn nếu nghèo đói là do con muỗi, do thiếu một con đường, thì ngày mai ta có thể gửi màn, gửi tiền. Một câu trả lời làm cho ta khiêm tốn. Một câu trả lời làm cho ta xắn tay áo lên. Và mỗi người, có lẽ, đã nghiêng về một phía từ trước cả khi mở bảng số liệu ra.
+Nhận ra điều ấy ở người khác thì dễ. Nhận ra ở chính mình thì mới khó.
+#
+Có một chi tiết nhỏ, tôi muốn để dành đến cuối.
+Tháng mười hai năm 2024, ba người đến Stockholm để nhận giải. Vài ngày trước đó, ở Seoul, thủ đô Hàn Quốc, tổng thống bất ngờ ban bố thiết quân luật trong đêm. Người dân chạy ra đường. Các nghị sĩ trèo qua hàng rào vào nhà quốc hội, để kịp bỏ phiếu. Trời chưa sáng, lệnh ấy đã bị hủy.
+Trong bài diễn từ của mình, Simon Johnson chiếu lên một tấm ảnh chụp đêm hôm sau. Những người đứng trước tòa nhà quốc hội ở Seoul.
+Hàn Quốc, đất nước mà hai phía đêm nay cãi nhau nhiều nhất. Bên này bảo, đấy, luật chơi làm nên tất cả. Bên kia bảo, họ giàu trước, rồi mới có luật chơi ấy.
+Nhưng nhìn vào tấm ảnh, ta thấy một điều mà cả hai bên đều quên nói. Luật chơi không phải là một tờ giấy, mà người đi trước để lại, rồi cứ thế tự chạy. Nó là một điều mà vào một đêm rất lạnh, có người phải bước ra khỏi nhà, để giữ lấy.
+Trước khi về, tôi xin để lại cho bạn ba câu hỏi.
+Trong gia đình bạn, trong nơi bạn làm việc, có luật chơi nào được đặt ra từ rất lâu rồi, mà mọi người vẫn theo, dù không ai còn nhớ vì sao?
+Khi bạn tin vào một lời giải thích, thì vì nó đúng, hay vì nó gọn?
+Và nếu một ngày, có người trẻ xuống tầng hầm của bạn, soi đèn vào từng viên gạch, thì bạn sẽ khóa cửa lại, hay đưa thêm cho họ một chiếc đèn?
+Tôi không trả lời hộ bạn được. Ba người chủ nhà đã cho ta một chiếc chìa khóa đẹp. Những người hàng xóm thì cho ta lý do để không quá tin vào bất cứ chiếc chìa khóa nào. Có lẽ, một căn nhà tốt cần cả hai.
+Bây giờ, hãy hình dung cao nguyên Andes, trong đêm. Ngọn núi bạc đứng im. Trong lòng nó, những đường hầm đã vắng tiếng người. Dưới chân núi, có một ngôi làng. Trong một ngôi nhà nhỏ, có một đứa trẻ đang ngủ. Nó không biết gì về mi ta, về giám mục, hay về giải Nobel. Nó chỉ biết rằng sáng mai, nó sẽ đi bộ đến trường.
+Mong con đường của nó ngắn hơn con đường của ông bà nó.
+Và mong bạn cũng có một giấc ngủ êm. Cuộc tranh luận này vẫn sẽ còn đó, khi trời sáng.
+Cảm ơn bạn đã lắng nghe. Chúc bạn ngủ ngon.

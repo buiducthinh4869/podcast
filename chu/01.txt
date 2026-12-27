@@ -1,0 +1,140 @@
+Chào bạn. Tối nay, chúng ta sẽ đi cùng một câu hỏi.
+Nếu cuối cùng tất cả đều trở thành cát bụi, thì vì sao con người vẫn trồng những cái cây mà mình sẽ không kịp ngồi dưới bóng?
+Đọc Tam Quốc, ta gặp cảm giác ấy ở những trang cuối. Bao nhiêu mưu lược, bao nhiêu trận đánh, bao nhiêu lời thề. Rồi người anh hùng nào cũng nằm xuống. Ba nước tranh nhau gần một thế kỷ, và cuối cùng không nước nào trong ba nước ấy còn lại.
+Dòng sông thì vẫn chảy về đông.
+Nghe thì có vẻ là chuyện của văn chương và triết học. Nhưng kinh tế học cũng đã ngồi rất lâu trước câu hỏi này. Chỉ có điều, nó hỏi bằng một giọng khô khan hơn.
+Nó hỏi thế này. Một xã hội nên tiết kiệm bao nhiêu? Hạnh phúc của một người sẽ sinh ra sau đây hai trăm năm, đáng giá bao nhiêu trong mắt ta hôm nay?
+Đằng sau hai câu hỏi ấy, là một câu hỏi rất cũ. Ta nợ gì những người ta sẽ không bao giờ gặp?
+#
+Năm 1923, John Maynard Keynes viết một cuốn sách về cải cách tiền tệ. Trong đó có một câu mà gần như ai học kinh tế cũng từng nghe. Về dài hạn, tất cả chúng ta đều chết.
+Người ta hay đọc câu này như một cái nhún vai. Cứ sống cho hôm nay đi, ngày mai tính sau. Có người còn dùng nó để trách Keynes là thiển cận.
+Nhưng nếu đặt câu nói về đúng chỗ của nó, ý nghĩa lại khác.
+Lúc ấy, Keynes đang tranh luận với những nhà kinh tế tin rằng, sau mỗi cú sốc tiền tệ, giá cả rồi sẽ tự điều chỉnh, và mọi thứ sẽ trở về cân bằng.
+Keynes không hẳn phủ nhận điều đó. Ông chỉ nói rằng, như vậy là nhận cho mình một việc quá dễ. Giữa mùa giông bão, mà nhà kinh tế chỉ biết bảo rằng khi bão tan thì biển sẽ lặng, thì lời ấy giúp được gì cho người đang ở trên thuyền?
+Vậy nên, câu nói ấy không bảo ta quên tương lai. Nó bảo ta đừng lấy tương lai làm cái cớ, để làm ngơ nỗi khổ trước mắt.
+Bảy năm sau, chính con người ấy viết một bài luận về tương lai rất xa. Tên bài là Những khả năng kinh tế cho con cháu chúng ta.
+Đó là năm 1930. Thế giới vừa rơi vào Đại khủng hoảng. Nhà máy đóng cửa, người thất nghiệp xếp hàng dài. Giữa lúc đó, Keynes mời người đọc nhìn xa một trăm năm.
+Ông đoán rằng, sau một trăm năm, mức sống ở những nước tiến bộ sẽ cao gấp bốn đến tám lần. Ông cũng đoán rằng, con người khi ấy chỉ cần làm việc khoảng mười lăm giờ mỗi tuần.
+Về mức sống, ông đoán khá đúng. Về giờ làm việc, ông đoán sai nhiều. Chúng ta giàu lên, nhưng ta không dừng lại.
+Trong bài luận ấy, có một đoạn rất lạ. Keynes nói về kiểu người luôn sống cho mục đích. Người ấy không yêu con mèo của mình. Người ấy yêu những đứa con của con mèo. Mà thật ra cũng không phải những đứa con, mà là con của những đứa con. Cứ thế, lùi mãi về phía cuối của loài mèo.
+Với người ấy, mứt không bao giờ là mứt của hôm nay. Mứt luôn là mứt của ngày mai.
+Keynes thấy trong đó một nỗi sợ được che giấu. Khi đẩy ý nghĩa của việc mình làm về một tương lai thật xa, người ta đang cố giành lấy một chút bất tử.
+Bạn thấy không, ở đây có hai cái bẫy nằm ở hai phía. Một phía, là quên ngày mai. Phía kia, là không bao giờ sống được trong hôm nay.
+Kinh tế học về tiết kiệm, xét cho cùng, là đi tìm con đường ở giữa hai cái bẫy ấy.
+#
+Ở Cambridge, Keynes có một người bạn trẻ. Tên anh là Frank Ramsey.
+Ramsey là nhà toán học, là nhà triết học, và có đôi lúc là nhà kinh tế. Anh viết về nền tảng của toán học, về xác suất, về chân lý. Trong kinh tế học, anh chỉ để lại vài bài báo. Nhưng những bài báo ấy đến nay vẫn còn được đọc.
+Năm 1928, Ramsey công bố một bài mang tên Một lý thuyết toán học về tiết kiệm. Lúc đó, anh hai mươi lăm tuổi.
+Câu hỏi của anh rất gọn. Một quốc gia nên tiết kiệm bao nhiêu phần thu nhập của mình?
+Hãy nghĩ như thế này. Mỗi bát cơm hôm nay ta không ăn, có thể trở thành hạt giống. Hạt giống trở thành mùa màng. Người ăn mùa màng ấy có thể là ta khi về già, cũng có thể là một người chưa sinh ra.
+Ăn hết hôm nay thì ngày mai đói. Để dành tất cả thì hôm nay khổ, mà ngày mai lại dư thừa. Ở đâu đó giữa hai đầu, có một điểm vừa phải.
+Ramsey tìm ra cách mô tả điểm ấy. Ý tưởng cốt lõi có thể nói bằng lời. Ta nên để dành thêm một đồng, chừng nào niềm vui mà đồng ấy đem lại trong tương lai, còn lớn hơn niềm vui mà ta mất đi hôm nay.
+Nhưng để so sánh hai niềm vui ở hai thời điểm, ta phải trả lời một câu hỏi khó hơn. Niềm vui của ngày mai có nhẹ hơn niềm vui của hôm nay không, chỉ vì nó đến sau?
+Với một người, câu trả lời thường là có. Ta thích ăn kẹo bây giờ hơn là ăn kẹo tháng sau. Đó là bản tính.
+Nhưng với cả một xã hội, qua nhiều thế hệ, thì sao? Ở đây, người chờ đợi và người hưởng không còn là một người nữa.
+Ramsey trả lời rất dứt khoát. Ông cho rằng, xem nhẹ niềm vui của người đời sau chỉ vì họ đến sau, là điều không thể bênh vực về mặt đạo đức. Theo ông, nó chỉ đến từ sự yếu ớt của trí tưởng tượng.
+Ta hãy dừng lại ở mấy chữ ấy một chút. Sự yếu ớt của trí tưởng tượng.
+Nghĩa là, ta không coi nhẹ người đời sau vì ta độc ác. Ta coi nhẹ họ vì ta không hình dung ra họ. Họ không có gương mặt. Họ không có tên. Họ không gõ cửa nhà ta.
+Khi không giảm giá tương lai, phép tính của Ramsey đưa đến một kết quả đáng ngạc nhiên. Xã hội nên tiết kiệm rất nhiều, nhiều hơn hẳn mức mà người ta vẫn làm. Chính ông cũng thấy con số ấy cao hơn điều bất kỳ ai có thể đề nghị.
+Đây là một nghịch lý mà các nhà kinh tế còn mang theo mãi về sau. Nếu ta coi mọi thế hệ ngang nhau, và phía trước còn vô số thế hệ, thì thế hệ hiện tại có thể bị đòi hỏi hy sinh gần như không có giới hạn.
+Còn nếu ta giảm giá tương lai, dù chỉ một chút, thì những người ở đủ xa sẽ gần như biến mất khỏi phép tính.
+Một bên là gánh nặng quá lớn. Một bên là sự lãng quên. Cả hai đều khó chịu.
+Có một chi tiết thú vị. Ba năm trước bài báo ấy, trong một buổi nói chuyện với bạn bè, Ramsey từng nhìn chuyện này bằng giọng khác hẳn.
+Anh nói rằng, rồi thế giới sẽ nguội đi, và mọi thứ sẽ chết. Nhưng đó là chuyện còn rất lâu. Và nếu tính theo lãi kép, thì giá trị hiện tại của nó gần như bằng không.
+Trong cùng buổi nói chuyện ấy, anh cũng bảo rằng, anh không thấy mình nhỏ bé trước bầu trời rộng lớn. Các vì sao có thể to lớn, nhưng chúng không biết nghĩ, và không biết yêu.
+Tháng một năm 1930, Ramsey qua đời. Anh chưa kịp tròn hai mươi bảy tuổi.
+Người viết về bài toán của những thế hệ vô tận, lại có một cuộc đời rất ngắn. Keynes đã viết lời tưởng nhớ anh. Và gần một trăm năm sau, sinh viên kinh tế ở khắp nơi, trong đó có Việt Nam, vẫn học phương trình mang tên anh.
+Có lẽ, đó cũng là một cách trồng cây.
+#
+Bây giờ, ta hãy nói về một con số. Các nhà kinh tế gọi nó là tỷ lệ chiết khấu.
+Nghe thì khô khan, nhưng ý nghĩa của nó rất đời. Nó cho biết, mỗi năm trôi xa thêm, thì giá trị của một điều tốt đẹp trong tương lai nhẹ đi bao nhiêu trong mắt ta hôm nay.
+Hãy thử một ví dụ. Giả sử một trăm năm nữa, sẽ có một thiệt hại trị giá một triệu đồng. Hôm nay, ta sẵn lòng bỏ ra bao nhiêu để ngăn nó lại?
+Nếu tỷ lệ chiết khấu là bốn phần trăm mỗi năm, thì câu trả lời là khoảng hai mươi nghìn đồng.
+Nếu tỷ lệ là một phẩy bốn phần trăm, thì câu trả lời là khoảng hai trăm năm mươi nghìn đồng.
+Cùng một thiệt hại. Cùng một khoảng thời gian. Chỉ khác một con số nhỏ xíu, mà cái giá ta sẵn lòng trả chênh nhau hơn mười lần.
+Đó là sức mạnh của lãi kép. Nó làm cho tiền tiết kiệm lớn lên. Và cũng chính nó, làm cho con cháu ta nhỏ lại.
+Vậy con số ấy đến từ đâu? Từ bài toán của Ramsey, người ta rút ra một công thức gọn gàng. Tỷ lệ chiết khấu gồm hai phần.
+Phần thứ nhất là sự thiếu kiên nhẫn thuần túy. Ta coi nhẹ tương lai, chỉ vì nó là tương lai. Đây chính là phần mà Ramsey cho là không thể bênh vực.
+Phần thứ hai thì khác. Nó đến từ sự tăng trưởng. Nếu con cháu ta giàu hơn ta, thì một đồng thêm vào tay họ sẽ có ít ý nghĩa hơn một đồng trong tay ta bây giờ.
+Hãy nghĩ đến ông bà của bạn, thời còn thiếu thốn. Nếu có người bảo ông bà nhịn thêm một bữa cơm, để hôm nay bạn có thêm một chiếc điện thoại tốt hơn một chút, bạn có thấy đó là công bằng không?
+Chắc là không. Vậy nên, giảm giá tương lai không phải lúc nào cũng là ích kỷ. Đôi khi, đó là lòng thương dành cho người nghèo hơn. Và trong câu chuyện tăng trưởng, người nghèo hơn chính là người đi trước.
+Nhưng lập luận ấy dựa trên một giả định. Đó là con cháu ta sẽ giàu hơn ta. Nếu tương lai nghèo đi, thì dấu của phép tính đảo ngược. Khi đó, một đồng để lại cho họ còn quý hơn một đồng trong tay ta.
+Bạn thấy không, con số nhỏ xíu ấy chứa trong nó cả một thế giới quan. Ta kiên nhẫn đến đâu. Ta ghét bất bình đẳng đến đâu. Và ta lạc quan về ngày mai đến đâu.
+#
+Suốt nhiều thập kỷ, tỷ lệ chiết khấu là chuyện của sách giáo khoa. Rồi biến đổi khí hậu đưa nó ra giữa đời thật.
+Khí thải của hôm nay còn làm ấm trái đất trong nhiều thế kỷ. Người trả chi phí để cắt giảm là chúng ta. Người hưởng phần lớn lợi ích là những người chưa sinh ra. Đây chính là bài toán của Ramsey, ở kích thước của cả hành tinh.
+Năm 2006, nhà kinh tế người Anh Nicholas Stern công bố một bản báo cáo lớn về khí hậu. Kết luận của ông là phải hành động mạnh, và hành động ngay.
+Ở bên kia đại dương, William Nordhaus, người đã xây dựng mô hình kinh tế khí hậu từ nhiều năm trước, đi đến một lời khuyên khác. Hãy bắt đầu từ mức vừa phải, rồi siết dần theo thời gian.
+Hai người đều nghiêm túc. Cả hai đều tin vào khoa học khí hậu. Vậy họ khác nhau ở đâu?
+Một phần lớn của sự khác biệt, nằm ở tỷ lệ chiết khấu.
+Stern đi theo tinh thần của Ramsey. Ông gần như không giảm giá tương lai chỉ vì nó là tương lai. Ông chỉ giữ lại một phần rất nhỏ, một phần nghìn mỗi năm, cho khả năng loài người không còn tồn tại vì một thảm họa nào đó.
+Tính ra, tỷ lệ chiết khấu của ông vào khoảng một phẩy bốn phần trăm.
+Nordhaus thì nhìn vào thị trường. Ông nói rằng, ta nên quan sát cách con người thật sự đánh đổi giữa hôm nay và ngày mai, qua lãi suất và lợi nhuận đầu tư. Những con số ấy cao hơn hẳn mức của Stern.
+Lập luận của ông cũng có sức thuyết phục. Tiền dùng cho khí hậu là tiền không dùng cho việc khác. Nếu xây trường học hay bệnh viện đem lại nhiều hơn cho tương lai, thì đổ hết vào một dự án sinh lời thấp, chính là để lại cho con cháu ít hơn mức có thể.
+Vậy là có hai cách nghĩ. Một bên hỏi, ta nên quan tâm đến tương lai bao nhiêu. Bên kia hỏi, con người đang thật sự quan tâm bao nhiêu.
+Một bên là đạo đức. Một bên là quan sát. Và có lẽ không bên nào đứng vững một mình.
+Thị trường chỉ ghi lại lựa chọn của người đang sống. Người chưa sinh ra không có tài khoản ngân hàng. Họ không mua, không bán, không đi bầu. Lãi suất hôm nay không hề hỏi ý kiến họ.
+Nhưng nếu chỉ dựa vào đạo đức, thì ta lại phải hỏi, đạo đức của ai? Và một người đang nghèo hôm nay có phải hy sinh cho một người có lẽ sẽ giàu hơn mình vào ngày mai hay không?
+Nhà kinh tế Thomas Schelling từng nêu một điểm rất đáng suy nghĩ. Nếu ta thật lòng muốn giúp những người sẽ sống ở các nước nghèo sau một trăm năm nữa, thì vì sao ta lại làm ít đến thế, cho những người nghèo đang sống ngay bây giờ?
+Câu hỏi ấy không bảo ta bỏ mặc tương lai. Nó bảo ta hãy nhất quán. Khoảng cách về thời gian và khoảng cách về không gian giống nhau hơn ta tưởng. Cả hai đều làm cho con người trở nên mờ đi.
+Gần đây hơn, có một khảo sát hỏi hơn hai trăm chuyên gia về con số nên dùng. Họ không đồng ý với nhau về một đáp án duy nhất. Nhưng hơn ba phần tư trong số họ thấy rằng, mức hai phần trăm là chấp nhận được.
+Tôi thấy điều đó có phần an ủi. Người ta có thể khác nhau về triết lý, mà vẫn gặp nhau ở một khoảng đủ gần để cùng hành động.
+#
+Từ nãy đến giờ, ta nói như thể tương lai là thứ đoán được. Nhưng thật ra, ta không biết trăm năm tới sẽ ra sao.
+Nhà kinh tế Martin Weitzman đã nhìn vào chỗ không biết ấy, và thấy một điều đẹp đẽ.
+Giả sử ta không chắc tỷ lệ chiết khấu đúng là một phần trăm hay bảy phần trăm. Khả năng của mỗi bên là một nửa. Theo thói quen, ta sẽ lấy trung bình, là bốn phần trăm.
+Nhưng Weitzman chỉ ra rằng, với tương lai rất xa, làm như vậy là sai.
+Lý do là thế này. Nếu tỷ lệ thật là bảy phần trăm, thì sau hai trăm năm, mọi thứ gần như bằng không. Thế giới ấy không còn đóng góp gì vào phép tính nữa. Chỉ còn lại thế giới một phần trăm là vẫn lên tiếng.
+Vậy nên, càng nhìn xa, con số nên dùng càng tiến gần về mức thấp nhất trong những mức có thể xảy ra.
+Nói cách khác, chính sự không chắc chắn lại là lý do để ta quan tâm đến tương lai xa nhiều hơn, chứ không phải ít đi.
+Weitzman còn đi thêm một bước nữa. Ông bảo rằng, với khí hậu, điều đáng lo có thể không phải là kịch bản trung bình. Điều đáng lo là phần đuôi. Đó là những kịch bản hiếm, nhưng nếu xảy ra thì không thể quay lại.
+Ta mua bảo hiểm hỏa hoạn không phải vì ta nghĩ nhà mình sẽ cháy. Ta mua vì nếu nó cháy, ta không còn chỗ nào khác để về.
+Khi nghĩ như vậy, hy sinh cho đời sau không còn giống một khoản đầu tư để sinh lời. Nó giống một ngọn đèn ta để lại ngoài hiên hơn. Ta không biết ai sẽ đi qua. Ta không biết đêm sẽ tối đến đâu. Ta chỉ biết rằng, nếu có người cần đến, thì ngọn đèn nên ở đó.
+#
+Cho đến lúc này, câu chuyện chỉ đi theo một chiều. Ta cho, họ nhận. Ta hy sinh, họ hưởng.
+Nhưng triết gia Samuel Scheffler đặt ra một câu hỏi khiến chiều ấy đảo ngược.
+Ông bảo ta tưởng tượng như sau. Bạn sẽ sống trọn cuộc đời của mình, khỏe mạnh và bình yên. Nhưng bạn biết rằng, ba mươi ngày sau khi bạn mất, trái đất sẽ bị hủy diệt hoàn toàn.
+Điều đó không làm bạn mất đi một ngày sống nào. Nếu con người chỉ quan tâm đến bản thân mình, thì tin ấy chẳng thay đổi gì cả.
+Thế nhưng, hãy thử lắng nghe phản ứng của chính bạn. Bạn có còn muốn viết cuốn sách đang viết dở không? Người bác sĩ có còn miệt mài tìm thuốc chữa ung thư không? Người thợ có còn đẽo gọt cây cột đình cho thật khéo không?
+Scheffler cho rằng, với nhiều người, rất nhiều việc sẽ mất đi ý nghĩa. Không phải vì ta sẽ chết. Điều đó ta vốn đã biết. Mà vì sẽ không còn ai đi tiếp sau ta.
+Từ đó, ông rút ra một nhận xét khiến ta phải lặng đi. Theo một nghĩa nào đó, sự tiếp nối của những người xa lạ chưa ra đời, quan trọng với ta hơn cả việc chính ta được sống mãi.
+Ta hãy để ý nghĩ ấy lắng xuống một chút.
+Bấy lâu nay, ta tưởng rằng mình đang ban phát cho người đời sau. Nhưng hóa ra, họ cũng đang cho ta một thứ. Họ cho việc ta làm hôm nay một lý do.
+Một bài nghiên cứu cần có người đọc. Một bài hát cần có người hát lại. Một ngôi nhà cần có người về. Người đời sau chính là những người giữ cho công việc của ta không rơi vào khoảng trống.
+Nếu vậy, thì hy sinh có lẽ không phải là từ chính xác. Đó là một cuộc trao đổi. Một cuộc trao đổi lạ lùng, vì hai bên không bao giờ gặp mặt.
+Trong mô hình của Ramsey, ta cân đo giữa niềm vui của ta và niềm vui của họ, như thể đó là hai thứ tách rời. Nhưng có lẽ, một phần niềm vui của ta vốn đã nằm sẵn ở phía họ rồi.
+#
+Có một cuộc trao đổi như thế đang diễn ra ngay trong đời sống hằng ngày, mà ta ít khi để ý.
+Năm 1958, nhà kinh tế Paul Samuelson nghĩ về một thế giới rất đơn giản. Trong thế giới ấy, thức ăn không để dành được. Hôm nay không ăn, thì ngày mai hỏng.
+Mỗi người sống qua hai quãng đời. Khi còn trẻ, họ làm ra nhiều hơn mức mình cần. Khi về già, họ không làm được gì nữa.
+Vậy người già sống bằng gì?
+Người già muốn mượn thức ăn của người trẻ. Nhưng họ không thể hứa sẽ trả lại, vì đến lúc phải trả, họ không còn ở đó. Còn người trẻ muốn gửi thức ăn cho tuổi già của mình, nhưng không có chỗ nào để gửi.
+Nếu chỉ có những cuộc mua bán sòng phẳng giữa hai người, thì thế giới ấy bế tắc. Ai cũng no lúc trẻ, và đói lúc già.
+Nhưng có một lối ra. Người trẻ hôm nay nuôi người già hôm nay. Đổi lại, khi họ già đi, sẽ có một lớp người trẻ khác nuôi họ.
+Hãy để ý điều kỳ lạ ở đây. Người bạn giúp không phải là người sẽ trả ơn bạn. Người trả ơn bạn, có khi còn chưa sinh ra.
+Cả vòng tròn ấy chỉ đứng vững nhờ một điều. Đó là niềm tin rằng sẽ còn người đến sau.
+Nếu ai cũng biết chắc rằng có một thế hệ cuối cùng, thì thế hệ ấy sẽ không được ai nuôi. Biết vậy, họ sẽ không nuôi lớp người trước mình. Và cứ thế, sợi dây tuột ngược về tận hôm nay.
+Samuelson còn cho thấy rằng, tiền cũng có thể đóng vai trò của lời hứa ấy. Tờ giấy trong ví bạn tự nó không ăn được. Bạn nhận nó, vì tin rằng ngày mai sẽ có một người khác cũng nhận nó.
+Vài năm sau, Peter Diamond đưa thêm máy móc và nhà xưởng vào câu chuyện này. Từ đó hiện ra một điều bất ngờ. Một xã hội cũng có thể để dành quá nhiều.
+Khi máy móc đã quá dư thừa, công sức bỏ ra để giữ gìn chúng còn lớn hơn những gì chúng đem lại. Lúc ấy, nếu tiết kiệm ít đi một chút, thì cả người hôm nay lẫn người ngày mai đều có thể sống tốt hơn.
+Vậy nên, hy sinh nhiều hơn không phải lúc nào cũng là yêu thương nhiều hơn. Người cha người mẹ quên hết niềm vui của mình để dành dụm cho con, đôi khi lại để lại cho con một ngôi nhà rộng, mà thiếu một ký ức ấm.
+Hệ thống lương hưu, trường học công, hay bữa cơm có ông bà và cháu nhỏ, đều là những hình dạng khác nhau của cùng một lời hứa. Không ai ký tên vào lời hứa ấy. Nhưng ngày nào cũng có người giữ nó.
+#
+Bây giờ, ta hãy quay lại nơi bắt đầu. Dòng sông lớn, chảy về đông. Những người anh hùng đã nằm xuống.
+Nếu đo một cuộc đời bằng thứ còn lại mãi mãi, thì không có cuộc đời nào vượt qua được bài kiểm tra ấy. Nước Thục không còn. Nước Ngụy không còn. Nước Ngô cũng không còn.
+Nhưng mãi mãi có lẽ là một thước đo sai.
+Gia Cát Lượng không thống nhất được thiên hạ. Tính theo kết quả, ông thất bại. Vậy mà gần hai nghìn năm sau, người ta vẫn đọc bài biểu ông viết trước lúc ra quân, và vẫn xúc động. Thứ đi được qua thời gian không phải là lãnh thổ. Đó là cách một người đã sống với điều mình tin.
+Keynes cho ta một nửa của câu trả lời. Đừng lấy dài hạn làm cớ để quên người đang ở trên thuyền hôm nay. Và cũng đừng sống như người chỉ yêu con của những đứa con của con mèo.
+Ramsey cho ta nửa còn lại. Đừng để trí tưởng tượng yếu ớt biến người đời sau thành những con số không.
+Weitzman nhắc rằng, khi không biết chắc, ta nên cẩn thận hơn, chứ không phải thờ ơ hơn.
+Còn Scheffler thì thì thầm rằng, những người chưa ra đời ấy không phải là gánh nặng của ta. Họ là một phần lý do khiến ngày hôm nay có ý nghĩa.
+Vậy thì, nếu tất cả rồi sẽ trở thành cát bụi, ta sống vì điều gì?
+Kinh tế học không trả lời thay ta được. Nó chỉ giúp ta nhìn rõ cái giá của mỗi câu trả lời.
+Nhưng nếu được phép gợi ý một điều, thì có lẽ là thế này. Cát bụi không phải là điều ngược lại với ý nghĩa. Chính cát bụi của những mùa lá cũ, là đất cho cái cây hôm nay.
+Con đường bạn đi hôm nay, do người khác đắp. Chữ bạn đọc, do người khác nghĩ ra. Hạt gạo trong bát cơm chiều nay, đến từ một giống lúa mà bao nhiêu đời nông dân đã chọn lựa. Phần lớn họ không để lại tên.
+Họ cũng không biết bạn là ai. Nhưng bạn đã ở đó, trong một góc nào đó của trí tưởng tượng của họ.
+Và bây giờ, đến lượt bạn là người ở giữa. Phía sau là những người đã trồng. Phía trước là những người sẽ ngồi dưới bóng mát.
+Bạn không cần phải trồng cả một khu rừng. Bạn cũng không cần phải trồng ngay trong đêm nay.
+Đêm nay, bạn chỉ cần nghỉ ngơi. Nghỉ ngơi cũng là một cách chăm sóc cho người sẽ thức dậy vào sáng mai. Người ấy cũng đang ở trong tương lai. Và người ấy, cũng đáng được yêu thương, mà không cần giảm giá.
+Dòng sông vẫn chảy. Cái cây vẫn lớn lên, chậm rãi, trong bóng tối.
+Cảm ơn bạn đã lắng nghe. Chúc bạn ngủ ngon.

@@ -1,0 +1,135 @@
+Chào bạn. Đây là tập thứ năm, trong loạt chuyện về những cuộc tranh luận quanh giải Nobel.
+Đêm nay, tôi mời bạn dậy sớm một chút, trong trí tưởng tượng thôi. Bốn giờ sáng, ở một khu chợ đầu mối. Đèn vàng, sương còn ướt trên những sọt rau.
+Bạn thử nhìn từng người một. Bà này trả giá hớ, vì thích cái giọng của người bán. Ông kia giữ khư khư giỏ cam, vì hôm qua lỡ mua đắt, hôm nay không chịu bán lỗ. Cô nọ mua thêm hai mớ rau, chỉ vì tấm bảng ghi chữ giảm giá. Chẳng ai tính toán kỹ cả. Có người còn chưa tỉnh ngủ.
+Rồi bạn lùi lại, và nhìn cả khu chợ. Đến sáu giờ, rau đã hết. Người cần thì mua được, người có thì bán được. Giá cải ở đầu chợ và cuối chợ gần như bằng nhau. Mà không ai ra lệnh cho họ cả.
+Vậy, thứ nào mới là sự thật? Từng người hay nhầm, hay phiên chợ khôn ngoan?
+Năm 2002, giải Nobel kinh tế được trao cho hai người. Một người cả đời nhìn vào từng người mua, và thấy họ nhầm, nhầm một cách có quy luật. Một người cả đời nhìn vào cả phiên chợ, và thấy nó thường đi đúng chỗ, dù chẳng ai trong đó hiểu vì sao.
+Hai người ấy cùng làm thí nghiệm. Nhưng họ dạy ta hai bài học, mà mới nghe thì như ngược nhau.
+Bạn cứ nằm xuống. Chợ thì còn lâu mới họp.
+#
+Ngày mồng chín tháng mười năm 2002, Viện Hàn lâm Khoa học Hoàng gia Thụy Điển công bố hai cái tên.
+Người thứ nhất là Daniel Kahneman, ở đại học Princeton. Ông không phải là nhà kinh tế. Ông là nhà tâm lý học, và về sau vẫn nói thẳng rằng, tôi không hề coi mình là một nhà kinh tế.
+Người thứ hai là Vernon Smith, ở đại học George Mason. Ông thì đúng là nhà kinh tế, nhưng cũng đi vòng mà đến. Ông học kỹ thuật điện. Đến năm cuối, ông mới gặp môn kinh tế, và nghĩ rằng, môn này trông y như vật lý. Sau này ông cười, bảo rằng lúc ấy mình ngây thơ quá.
+Trước họ, kinh tế học thường bị coi là một ngành không thể làm thí nghiệm. Giống như thiên văn, ta chỉ biết đứng nhìn, rồi đoán.
+Hai người này thì đem con người thật vào phòng, giao cho họ những lựa chọn thật, và ghi lại.
+Theo ủy ban, giữa hai cách làm có một sự khác nhau rất sâu. Người ta ai cũng có lúc nhầm. Câu hỏi là nhầm kiểu gì. Nếu mỗi người nhầm một phách, thì khi gộp lại, những cái nhầm ấy có thể triệt tiêu nhau. Khi ấy, lý thuyết cũ vẫn dùng được cho cả thị trường. Đó là điều mà thí nghiệm của Smith đem ra thử.
+Nhưng nếu mọi người cùng nhầm về một phía, thì gộp lại bao nhiêu, vẫn cứ lệch. Khi ấy phải sửa lý thuyết. Đó là điều mà thí nghiệm của Kahneman đem ra thử.
+Và còn một người thứ ba, đáng lẽ cũng đứng ở đó. Tên ông là Amos Tversky. Gần như mọi công trình được nhắc đến của Kahneman, là làm chung với ông. Ông mất sáu năm trước ngày trao giải. Giải Nobel thì không trao cho người đã khuất.
+Câu đầu tiên trong bài diễn từ của Kahneman, là để nhắc đến người bạn ấy.
+#
+Ta mời Kahneman kể trước.
+Khoảng cuối năm 1941, hay đầu năm bốn mươi hai, ở Paris đang bị quân Đức chiếm đóng. Cậu bé Kahneman chừng bảy tuổi. Gia đình cậu là người Do Thái. Họ phải đeo ngôi sao vàng trên áo, và sáu giờ chiều là không được ra đường.
+Hôm ấy, cậu mải chơi ở nhà một người bạn. Quá giờ, cậu lộn trái chiếc áo len để giấu ngôi sao, rồi đi bộ về. Trên con phố vắng, một người lính đi tới, mặc bộ đồng phục đen mà cậu được dặn là phải sợ nhất.
+Người lính vẫy cậu lại, nhấc cậu lên, và ôm cậu. Cậu bé sợ cứng người, chỉ lo ông ta nhìn thấy ngôi sao ở bên trong áo. Người lính nói gì đó bằng tiếng Đức, rất xúc động. Ông ta mở ví, cho cậu xem ảnh một bé trai, rồi cho cậu tiền.
+Cậu bé đi về nhà. Và cậu càng tin rằng mẹ mình nói đúng. Con người phức tạp, và thú vị, đến vô cùng.
+Lớn lên, ông vào quân đội Israel, làm công việc của một nhà tâm lý. Người ta giao cho ông đánh giá các tân binh, xem ai có thể làm sĩ quan. Có một bài thử, trong đó cả nhóm phải đưa một khúc gỗ dài qua bức tường, mà không được chạm tường, không được chạm đất. Nhìn họ xoay xở, ông và đồng nghiệp thấy rõ mồn một, ai là người lãnh đạo, ai là kẻ bỏ cuộc.
+Rồi trường sĩ quan gửi kết quả về. Những lời dự đoán của họ, gần như không có giá trị gì.
+Điều lạ là ở chỗ này. Họ biết điều đó. Vậy mà hôm sau, nhìn một nhóm mới bên bức tường, họ lại thấy mọi thứ rõ mồn một như cũ. Ông gọi đó là ảo giác về sự đúng đắn. Cái cảm giác chắc chắn, và cái đúng thật, là hai thứ khác nhau.
+Có lần, ông giảng cho các thầy dạy lái máy bay, rằng khen thì tốt hơn mắng. Một thầy giáo dày dạn đứng lên cãi. Tôi khen một học viên bay đẹp, thì lần sau nó bay kém đi. Tôi mắng một đứa bay dở, thì lần sau nó khá lên.
+Kahneman nhận ra ngay. Một lần bay đẹp lạ thường, thì phần nào là do may. Lần sau, dù khen hay không, cũng dễ kém đi. Một lần bay dở lạ thường, thì phần nào là do rủi. Lần sau, dù mắng hay không, cũng dễ khá lên. Người thầy ấy quan sát đúng, mà kết luận sai.
+Cuộc đời thưởng cho ta khi ta mắng người khác, và phạt ta khi ta khen. Bao nhiêu bậc cha mẹ, bao nhiêu ông sếp, đã học nhầm bài học ấy?
+#
+Cuối những năm sáu mươi, ông gặp Amos Tversky. Hai người bắt đầu cãi nhau, rồi ăn trưa, rồi viết chung. Bài báo đầu tiên, họ tung đồng xu để xem tên ai đứng trước.
+Lý lẽ mạnh nhất của họ là gì? Ta thử vài câu, mà họ và các đồng nghiệp đã hỏi. Bạn cứ trả lời nhẩm trong đầu.
+Một cây gậy và một quả bóng, giá cả thảy là một đô la mười xu. Cây gậy đắt hơn quả bóng đúng một đô la. Hỏi quả bóng giá bao nhiêu?
+Có một con số nhảy ra ngay, phải không? Mười xu. Nhưng nếu bóng mười xu, thì gậy là một đô la mười, cộng lại là một đô la hai mươi. Quả bóng chỉ có năm xu thôi. Ở những trường đại học hàng đầu nước Mỹ, khoảng một nửa số sinh viên được hỏi cũng trả lời mười xu.
+Họ không dốt. Theo Kahneman, trong đầu ta có hai cách nghĩ. Một cách rất nhanh, tự chạy, không tốn sức. Một cách chậm, mỏi, và khá lười. Cách chậm có nhiệm vụ trông chừng cách nhanh. Nhưng nó hay ngủ gật.
+Câu thứ hai. Có một trận dịch, sắp làm chết sáu trăm người. Có hai chương trình. Chương trình thứ nhất chắc chắn cứu được hai trăm người. Chương trình thứ hai thì may rủi. Có một phần ba khả năng cứu được cả sáu trăm, và hai phần ba khả năng không cứu được ai. Phần đông chọn cái chắc chắn.
+Rồi người ta hỏi một nhóm khác, cùng trận dịch ấy, nhưng đổi cách nói. Chương trình thứ nhất, bốn trăm người sẽ chết. Chương trình thứ hai, một phần ba khả năng không ai chết, hai phần ba khả năng chết cả sáu trăm. Lần này, phần đông lại chọn may rủi.
+Hai trăm người được cứu, và bốn trăm người chết, là cùng một chuyện. Chỉ khác chữ. Mà chữ thì đổi được cả lựa chọn về mạng người.
+Từ những câu hỏi như thế, họ dựng nên một lý thuyết, vào năm 1979. Tiếng Việt hay gọi là lý thuyết triển vọng.
+Ý chính của nó là, ta không cảm thấy của cải của mình. Ta chỉ cảm thấy nó thay đổi. Một người đang có bốn triệu, hôm nay còn ba triệu. Một người đang có một triệu, hôm nay được thêm một trăm nghìn. Người thứ nhất vẫn giàu hơn nhiều. Nhưng tối nay, ai ngủ ngon hơn?
+Và cái mất thì đau hơn cái được. Đau chừng gấp đôi, theo nhiều phép đo của họ. Có một thí nghiệm rất đơn giản, làm cùng Richard Thaler và Jack Knetsch. Họ phát cho một nửa số sinh viên mỗi người một cái cốc, rồi cho mua bán tự do. Nếu cốc chỉ là cốc, thì khoảng một nửa số cốc phải đổi chủ. Thực tế thì ít hơn hẳn. Vì vừa cầm vào tay, nó đã thành cốc của tôi. Bán nó đi, là mất nó.
+Trong tủ quần áo của bạn, có bao nhiêu thứ, bạn sẽ không bao giờ mua lại, mà cũng không nỡ bỏ đi?
+Vậy đây là lời của phía Kahneman. Những cái nhầm của chúng ta không phải là bụi, thổi một cái là bay. Chúng có hình dạng. Và một ngành khoa học về con người, thì phải bắt đầu từ con người có thật.
+#
+Bây giờ, đến lượt Vernon Smith.
+Ông sinh ở bang Kansas, giữa miền đồng bằng nước Mỹ. Năm ông năm tuổi, cha ông, một người thợ máy, mất việc giữa cuộc Đại suy thoái. Cả nhà dọn về một nông trại, không điện, không nước máy. Cậu bé học vắt sữa bò, sửa hàng rào, mồi nước cho máy bơm. Ông bảo, chính ở đó, ông bắt đầu mê câu hỏi, mọi thứ vận hành ra sao. Trường học chỉ có một phòng, một thầy, dạy cả sáu lớp.
+Rồi họ không trả nổi tiền vay, và ngân hàng lấy lại nông trại. Mẹ ông vốn tin vào chủ nghĩa xã hội, và chuyện ấy làm bà càng tin hơn. Bạn hãy nhớ chi tiết này. Người về sau bênh vực thị trường rất nhiệt thành, đã lớn lên trong một gia đình bị cuộc khủng hoảng của thị trường quật ngã.
+Khi học tiến sĩ ở Harvard, ông dự một trò chơi trong lớp. Giáo sư Edward Chamberlin phát cho mỗi sinh viên một tấm thẻ. Người này là người mua, và thẻ ghi mức cao nhất được trả. Người kia là người bán, và thẻ ghi mức thấp nhất được nhận. Họ đi lòng vòng trong phòng, gặp ai thì mặc cả với người ấy.
+Giá ra lung tung. Vị giáo sư kết luận, đại ý, các em thấy chưa, thị trường ngoài đời không chạy như trong sách.
+Mấy năm sau, Smith đi dạy ở đại học Purdue. Cuối năm 1955, có một đêm ông mất ngủ. Khoảng ba giờ sáng, nằm nhìn trần nhà, ông nghĩ lại trò chơi ấy, mà ông vẫn cho là ngớ ngẩn. Và ông nghĩ, ý tưởng làm thí nghiệm thì đúng. Chỉ có luật chơi là sai.
+Ngoài đời, ở sàn chứng khoán, người ta đâu có đi lòng vòng thì thầm từng đôi. Họ hô giá lên cho cả sàn cùng nghe. Và chợ thì ngày nào cũng họp. Hôm nay hớ, thì mai khôn hơn.
+Tháng giêng năm sau, ông đem luật chơi mới vào lớp. Hai mươi hai sinh viên, nửa mua, nửa bán. Mỗi người chỉ biết tấm thẻ của mình, không biết thẻ của người khác.
+Chỉ có Smith biết, vì ông đã viết những tấm thẻ. Theo lý thuyết, nếu mọi thứ hoàn hảo, giá sẽ dừng ở một con số nhất định.
+Ông mở phiên chợ. Người ta hô. Người ta mặc cả. Và giá tìm đến gần con số ấy, nhanh đến mức ông không tin.
+#
+Phản ứng đầu tiên của ông là, chắc có gì sai.
+Ông nghĩ, có khi chỉ là do may, vì những tấm thẻ của người mua và người bán khá cân xứng. Ông bèn làm lại, với những tấm thẻ rất lệch. Giá vẫn tìm về chỗ cũ. Lạ hơn, chỉ cần sáu, tám người, là đã đủ thành một phiên chợ như thế.
+Ông gửi bài đi. Tạp chí từ chối. Rồi sau bốn lời nhận xét chê bai, và hai lần sửa, bài báo mới được đăng, vào năm 1962.
+Vì sao điều này lại gây ngạc nhiên? Vì trong sách giáo khoa thời ấy, người ta hay viết rằng, thị trường chỉ chạy đúng, khi có rất đông người, và ai cũng biết hết mọi thứ. Mà trong căn phòng ấy, chỉ có hai mươi mấy người, và không ai biết gì ngoài tấm thẻ của mình.
+Ông còn thích làm một trò trước lớp. Trước khi mở phiên chợ, ông viết sẵn con số dự đoán, bỏ vào phong bì. Xong phiên, ông hỏi sinh viên, có mô hình nào đoán trước được chuyện vừa rồi không? Họ bảo, không, làm gì có, hỗn loạn thế cơ mà. Rồi ông mở phong bì.
+Đó là chỗ làm ông say mê suốt đời. Những người trong cuộc không hề biết mình đang làm ra điều gì. Họ chỉ lo phần của mình. Vậy mà cả nhóm tìm ra một con số, mà không ai trong nhóm tìm ra được.
+Đó là mẩu thiếc của Hayek. Smith nhắc đến Hayek rất nhiều trong bài diễn từ. Ông nói rằng có hai loại khôn ngoan. Loại thứ nhất là khi ta ngồi xuống, dùng lý trí mà thiết kế. Loại thứ hai thì không nằm trong đầu ai cả. Nó nằm trong luật chơi, trong thói quen, trong những nếp mà bao nhiêu đời đã mài đi mài lại.
+Hai nhà nghiên cứu khác còn đẩy ý này đến tận cùng. Họ thay con người bằng những cái máy ngu nhất có thể. Chúng hô giá hoàn toàn ngẫu nhiên, chỉ bị cấm một điều, là không được mua bán lỗ. Kết quả là, phiên chợ của những cái máy ấy cũng đạt hiệu quả gần bằng phiên chợ của người. Cái khôn, một phần lớn, nằm ở luật chợ.
+Rồi Smith biến phòng thí nghiệm thành một thứ giống như ống thổi gió của kỹ sư hàng không. Trước khi cho máy bay cất cánh, người ta thổi gió vào mô hình đã. Trước khi một nước bán đấu giá điện, bán đấu giá đường băng, hãy cho người thật chơi thử với luật ấy trong phòng, xem nó gãy ở đâu.
+Vậy đây là lời của phía Smith. Đừng vội cười những người đi chợ. Họ không cần giỏi toán, cũng không cần giỏi suy luận. Nếu luật chợ tốt, và ngày mai chợ lại họp, thì cả phiên chợ có thể khôn hơn từng người trong đó, kể cả người đang đứng ghi chép.
+#
+Bạn có thể nghĩ rằng, vậy thì hai người này ở hai phe. Một người chỉ ra ta dại, một người chỉ ra chợ khôn.
+Nhưng có một thí nghiệm làm câu chuyện rối lên. Và người làm nó, lại chính là Smith.
+Ở tập trước, ta đã nói về bong bóng, và về việc ngoài đời không ai biết chắc giá đúng là bao nhiêu. Vậy thì, vào phòng thí nghiệm. Ở đó, ta quyết định được giá đúng.
+Năm 1988, Smith cùng hai người bạn cho người ta mua bán một thứ giống như cổ phiếu. Nó sống đúng mười lăm phiên. Mỗi phiên, nó trả một khoản tiền nhỏ, tính trung bình thì ai cũng biết là bao nhiêu. Hết phiên cuối, nó không còn giá trị gì. Vậy ở mỗi phiên, giá đúng của nó là một phép nhân đơn giản. Càng về cuối, nó càng phải rẻ đi. Không có tin đồn, không có công nghệ mới, không có gì bí mật.
+Theo sách vở, giá phải đi xuống từng bậc, êm như cầu thang.
+Trong hai mươi hai lần thử, có mười bốn lần giá phồng lên cao hơn hẳn giá đúng, rồi sụp xuống. Trong một căn phòng sáng đèn, với một phép nhân mà ai cũng làm được.
+Người ta hỏi những người vừa chơi. Họ cũng ngơ ngác. Họ không hiểu vì sao giá lại lên, cũng không hiểu vì sao nó rơi, dù chính họ vừa làm ra cả hai.
+Khi những người ấy quay lại chơi lần nữa, bong bóng nhỏ đi. Khi cả nhóm đã cùng nhau trải qua vài lần, nó gần như biến mất. Kinh nghiệm có dạy được. Nhưng phải trả học phí, và phải học cùng nhau.
+Smith không giấu kết quả này. Ông kể nó khắp nơi. Và ông rút ra một sự phân biệt, mà tôi thấy rất đáng giá. Với những thứ ta mua để dùng ngay, như mớ rau, cái áo, thị trường trong phòng thí nghiệm chạy tốt đến lạ. Với những thứ ta mua để bán lại, như cổ phiếu, thì không. Vì khi ấy, ta không còn hỏi, nó đáng bao nhiêu với tôi. Ta hỏi, ngày mai người khác sẽ trả bao nhiêu.
+Vậy là người đi tìm phiên chợ khôn, đã tìm ra cả phiên chợ dại. Còn người đi tìm chỗ dại của từng người, thì sao? Ông ấy cũng có một ngạc nhiên dành cho ta. Nhưng để lát nữa, khi họ ngồi vào bàn.
+#
+Bây giờ, mỗi người ngồi vào chiếc ghế nóng.
+Câu thứ nhất dành cho Kahneman đến từ một nhà tâm lý học người Đức, Gerd Gigerenzer. Ông bảo, các vị gọi đó là sai lầm. Nhưng sai so với cái gì? So với một thứ luật xác suất chặt chẽ, mà bộ óc của ta không được sinh ra để dùng.
+Hãy đổi cách hỏi, ông nói. Đừng nói có một phần trăm khả năng. Hãy nói, trong một trăm người như thế, có một người. Nhiều cái nhầm sẽ bớt hẳn. Vậy có thể không phải người ta dại. Có thể là câu hỏi được đặt bằng một thứ tiếng lạ. Và những quy tắc nhanh trong đầu ta, ở đúng môi trường của nó, nhiều khi lại rất khôn.
+Kahneman và Tversky đáp, đại ý, ông hiểu sai chúng tôi. Đổi cách hỏi thì có đỡ, nhưng những cái nhầm lớn vẫn còn đó. Bài trả lời ấy được in năm 1996, đúng năm Tversky qua đời.
+Câu thứ hai đến từ một khu hội chợ. Nhà kinh tế John List, vốn có thời đi buôn thẻ bóng chày, đem thí nghiệm cái cốc ra ngoài đời. Ông tặng người đến hội chợ một món đồ sưu tầm, rồi hỏi họ có muốn đổi lấy một món khác, đáng giá ngang ngang không. Nếu không ai tiếc của, thì khoảng một nửa sẽ đổi.
+Trong số những người ít kinh nghiệm, chỉ có chừng bảy phần trăm chịu đổi. Đúng như Kahneman nói. Nhưng ở những người buôn bán nhiều, con số ấy là gần một nửa. Đúng như sách giáo khoa cũ nói. Vậy cái tật tiếc của ấy, là bản tính con người, hay chỉ là chuyện chưa quen chợ?
+Câu thứ ba thì đến từ chính nhóm của Smith. Có một câu hỏi nổi tiếng của Kahneman, Knetsch và Thaler. Sau trận bão tuyết, cửa hàng tăng giá xẻng xúc tuyết từ mười lăm lên hai mươi đô la. Có công bằng không? Tám mươi hai phần trăm bảo là không.
+Nhóm kia hỏi lại, nhưng thay chữ công bằng bằng chữ chấp nhận được, và thêm một câu giải thích lý do. Lần này, chỉ còn ba mươi hai phần trăm phản đối. Vậy thì, ta đang đo lòng người, hay đang đo câu chữ? Chính Kahneman là người dạy ta rằng, câu chữ đổi được lựa chọn.
+Và câu thứ tư, do thời gian đặt ra. Năm 2011, trong cuốn sách rất nổi tiếng về hai cách nghĩ nhanh và chậm, có một chương, ông kể những thí nghiệm kỳ lạ. Đại loại, chỉ vài chữ thoáng qua cũng đổi được hành vi của ta. Ông viết rằng, bạn không có lựa chọn nào khác, ngoài việc tin.
+Rồi người ta làm lại nhiều thí nghiệm kiểu ấy, và không thấy lại kết quả cũ. Năm 2017, dưới một bài viết trên mạng phê bình đúng chương sách ấy, Kahneman tự vào trả lời. Ông viết, đại ý, bài viết nói đúng. Tôi đã đặt quá nhiều niềm tin vào những nghiên cứu cỡ mẫu quá nhỏ. Chuyện mẫu nhỏ, chính là đề tài bài báo đầu tiên ông viết cùng Tversky.
+Người chê sẽ nói, chuyên gia về sự tự tin thái quá, cũng tự tin thái quá. Người khen ông sẽ nói, có mấy ai đoạt giải Nobel, mà chịu tự vào một trang mạng để nhận lỗi?
+#
+Chiếc ghế ấy, bây giờ dành cho Smith.
+Câu thứ nhất, và lớn nhất. Phòng thí nghiệm có giống cuộc đời không?
+Sinh viên chơi với tấm thẻ, trong vài giờ, với số tiền nhỏ, và biết rằng có người đang nhìn. Ngoài kia, người ta bán căn nhà của cha mẹ, với một người lạ, trong một ngày mưa. Hai nhà kinh tế Steven Levitt và John List từng viết một bài dài về chuyện này. Đại ý, cái gì đúng trong phòng, thì chưa chắc đúng ngoài phố. Ủy ban Nobel cũng ghi rõ, việc này vẫn còn đang tranh luận. Câu hỏi ấy đúng cho cả Kahneman nữa.
+Câu thứ hai. Cái chợ khôn của ông, khôn nhờ hai thứ. Mọi người cùng nghe giá, và ngày mai chợ lại họp. Nhưng trong đời, có những phiên chợ chỉ họp một lần. Chọn nghề. Mua nhà. Vay tiền chữa bệnh cho mẹ. Ký một tờ giấy bảo hiểm, mà hai mươi năm sau mới biết mình ký gì. Ở đó, không có ngày thứ hai để khôn ra.
+Phía Kahneman có thể nói rằng, chính những quyết định lớn nhất đời, lại giống câu đố một lần của chúng tôi, hơn là giống phiên chợ của ông.
+Câu thứ ba. Nếu cái khôn nằm ở luật chợ, thì ai viết luật? Trò chơi của giáo sư Chamberlin và của Smith đều phát những tấm thẻ như thế, cho những sinh viên như thế. Khác nhất là luật. Một bên thì loạn, một bên thì khôn. Vậy lời khen dành cho thị trường, thật ra là lời khen dành cho một loại thị trường, được dựng lên khá khéo.
+Smith nhận điều này, và ông coi đó là điểm mạnh. Cả nửa sau đời ông là để thử luật. Nhưng ông cũng kể một chuyện buồn. Đầu những năm hai nghìn, bang California mở cửa thị trường điện, rồi điện mất, giá nhảy lên trời. Ông gọi đó là một thảm họa. Theo ông, một phần là do giá bán lẻ bị giữ cứng, nên người dùng chẳng có lý do gì để tắt bớt đèn. Một phần là do những bài học trong phòng thí nghiệm, đã không đến được tai người quyết định.
+Người phê bình sẽ bảo, đó chính là điều chúng tôi lo. Một phiên chợ khôn thì đẹp thật. Nhưng một phiên chợ được dựng hỏng, thì cả triệu người phải trả tiền.
+Câu cuối cùng, cho công bằng. Hiệu quả thì khác với công bằng. Trong phiên chợ của Smith, rau đến tay người trả được giá cao nhất. Đó chưa chắc là người đói nhất. Thí nghiệm không giấu điều này. Chỉ là nó không trả lời câu ấy.
+Smith có lẽ sẽ mỉm cười. Ông từng thấy ngân hàng lấy nông trại của cha mẹ mình. Ông không cần ai nhắc rằng, thị trường có thể làm người ta đau. Điều ông hỏi lại là, thế thứ gì khác, từng nuôi được nhiều người xa lạ đến thế, mà không cần họ phải yêu nhau?
+#
+Hơn hai mươi năm đã qua. Lần này, thời gian có một cách chấm rất hiện đại. Người ta làm lại thí nghiệm, trên khắp thế giới.
+Năm 2020, có một nhóm lấy đúng những câu hỏi trong bài báo năm 1979, của Kahneman và Tversky. Họ hỏi hơn bốn nghìn người, ở mười chín nước, bằng mười ba thứ tiếng. Bốn mươi năm sau, ở những nơi rất khác nhau, kết quả lặp lại ở chín mươi tư phần trăm số câu. Có những chỗ yếu hơn bản gốc một chút. Nhưng hình dạng của những cái nhầm, thì vẫn còn đó.
+Cũng đúng năm ấy, một nhóm khác gom lại hai nghìn thí nghiệm trong lớp học, trong đó có phiên chợ kiểu Smith, ở nhiều vùng trên thế giới. Kết quả lặp lại rất đều. Giá đi rất nhanh, đến chỗ mà cung và cầu gặp nhau.
+Cùng một năm, trên cùng một tạp chí khoa học, cả hai người cùng được điểm cao.
+Từng người thì nhầm, theo những kiểu đoán trước được. Phiên chợ thì khôn, cũng theo một kiểu đoán trước được. Hai điều ấy cùng đúng.
+Ngoài đời thì sao? Ý của Kahneman đi rất xa. Năm 2017, người bạn trẻ của ông, Richard Thaler, cũng nhận giải Nobel. Nhiều chính phủ lập ra những nhóm chuyên nghĩ cách đổi một dòng chữ, đổi một ô chọn sẵn, để giúp người dân để dành tiền, hay đi khám đúng hẹn. Có người khen đó là một cú huých nhẹ, và rẻ. Có người lo rằng, ai cho phép các vị huých tôi? Và người huých tôi, thì có hay nhầm như tôi không?
+Ý của Smith cũng đi rất xa, dù ít người biết tên. Phòng thí nghiệm kinh tế nay có ở nhiều trường đại học trên thế giới. Và mỗi khi người ta định bán đấu giá một thứ gì lớn, thì chuyện cho người thật chơi thử trước, không còn là chuyện lạ nữa.
+Còn các nhà kinh tế thì học được cách hỏi khác đi. Ngày xưa, họ hỏi, con người có duy lý không? Bây giờ, câu hỏi dài hơn. Ai, trong luật chơi nào, được thử lại bao nhiêu lần, thì sẽ khôn ra, và khi nào thì không?
+#
+Bây giờ, ta kê bàn ra. Đêm nay, ta không phải tưởng tượng nhiều. Vì họ đã thật sự ngồi cùng một bàn. Ngày mười hai tháng mười hai năm 2002, hai ngày sau lễ trao giải, có một cuộc phỏng vấn dài, chỉ có hai ông và hai người hỏi.
+Người hỏi đi thẳng vào chỗ khó. Một ông thì chỉ ra con người không duy lý. Một ông thì chỉ ra thị trường hiệu quả. Hai ông định dung hòa chuyện này ra sao?
+Smith trả lời trước. Ông bảo, cũng đơn giản thôi. Trong phòng thí nghiệm, có ba loại kết quả. Loại thứ nhất, người ta làm tốt đúng như lý thuyết, có khi còn tốt hơn. Loại thứ hai, là các chợ hàng tiêu dùng, lý thuyết đoán rất giỏi. Loại thứ ba, lý thuyết đoán trật. Và ông tự kể ra những chỗ trật. Thị trường tài sản thì phồng rồi vỡ. Còn khi chỉ có hai người với nhau, có đến một nửa lại hợp tác, dù lý thuyết bảo họ nên ích kỷ. Có lần, phải cho người ta chơi khoảng sáu tiếng, giá tài sản mới chịu về đúng chỗ. Ông nhận rằng, kết quả ấy chẳng phấn khởi gì mấy.
+Rồi đến lượt Kahneman. Và đây là điều ngạc nhiên mà tôi hứa với bạn.
+Ông không nhận lời khen ấy. Ông nói, đại ý, tôi chưa bao giờ nghĩ rằng mình chứng minh được con người phi lý. Theo định nghĩa của các nhà kinh tế, duy lý nghĩa là phải nhất quán về mọi thứ, trong mọi tình huống có thể có trên đời. Đó là một điều hoàn toàn không tưởng. Bác bỏ nó thì dễ quá, nên cũng chẳng thú vị gì. Con người mà tôi biết, ông bảo, là những người biết điều, và thận trọng. Chỉ là họ không giống một cái lý tưởng, vốn không có thật.
+Người nổi tiếng vì chỉ ra chỗ dại của ta, thì lên tiếng bênh ta. Còn người nổi tiếng vì bênh thị trường, thì tự kể ra những lúc thị trường dại.
+Vậy họ khác nhau ở đâu? Tôi nghĩ là ở chỗ họ đứng để nhìn.
+Kahneman đứng sát bên một người, vào đúng lúc người ấy phải chọn. Ở khoảng cách ấy, ta thấy bàn tay run.
+Smith đứng trên gác, nhìn xuống cả khu chợ, từ sáng đến chiều. Ở khoảng cách ấy, ta không thấy bàn tay nào cả. Ta thấy dòng người.
+Còn một chỗ khác nữa, thuộc về niềm tin. Thấy người ta nhầm, thì nên làm gì? Người theo Kahneman hay nghĩ, hãy sửa lời hỏi, sửa cái mặc định, để đỡ cho người ta. Người theo Smith hay nghĩ, hãy sửa luật chợ, rồi để người ta tự học. Một bên tin rằng một chút che chở là tử tế. Một bên tin rằng, được nhầm và được học, cũng là một dạng tôn trọng.
+Trong bữa tiệc trước đó hai đêm, Smith nâng cốc với một danh sách dài những điều ông muốn chúc mừng. Ngay sau hoàng gia, là Kahneman, vì sự khéo léo trong việc tìm hiểu cách con người quyết định. Rồi ông nhắc đến Amos Tversky, người không có mặt. Rồi mới đến thị trường, mà ông gọi là thứ lớn lao nhất loài người từng làm ra, mà không ai định làm.
+Trong danh sách ấy, con người đứng trước thị trường. Có thể chỉ là tình cờ. Nhưng tôi thích thứ tự ấy.
+#
+Bây giờ, ta quay lại khu chợ lúc đầu. Mặt trời đã lên. Người ta quét lá rau, xếp lại những chiếc sọt.
+Bà mua hớ thì đã về nhà. Ông giữ giỏ cam cuối cùng cũng chịu bán. Không ai trong số họ nghĩ rằng mình vừa làm nên một phiên chợ. Họ chỉ thấy mỏi chân.
+Daniel Kahneman mất tháng ba năm 2024, ở tuổi chín mươi. Còn Vernon Smith thì sắp tròn một trăm tuổi. Tôi kể câu chuyện này vào cuối năm 2026, và sinh nhật ông là ngày đầu tiên của năm mới. Cậu bé vắt sữa bò ở nông trại Kansas, đã sống gần trọn một thế kỷ để xem mọi thứ vận hành ra sao.
+Tôi hay nghĩ rằng, ta cần cả hai người. Khi ta tự tin quá, ta cần Kahneman, ngồi bên cạnh, hỏi khẽ, anh có chắc không? Khi ta coi thường người khác quá, ta cần Smith, kéo ta lên gác, chỉ xuống dưới, và bảo, cứ nhìn thêm một lúc nữa đi.
+Trước khi ngủ, tôi xin để lại ba câu hỏi.
+Có thứ gì bạn đang giữ, không phải vì nó tốt, mà chỉ vì bỏ nó đi thì đau?
+Khi bạn thấy một người chọn sai, là họ dại thật, hay là họ đang trả lời một câu hỏi khác với câu bạn nghĩ?
+Và trong cuộc đời bạn, có phiên chợ nào chỉ họp một lần, mà bạn vẫn trách mình, vì lần đầu đã không khôn?
+Tôi không trả lời hộ bạn được. Nhưng câu cuối cùng thì, nếu có ai hỏi tôi, tôi sẽ nói nhỏ rằng, lần đầu thì ai cũng thế.
+Bây giờ, chợ đã vắng. Nước rửa sân loang loáng dưới chân. Một con mèo đi qua, chẳng mua gì cả.
+Ngày mai, chợ lại họp. Ta sẽ có thêm một lần nữa, để mặc cả với cuộc đời. Còn đêm nay thì không cần trả giá gì hết.
+Cảm ơn bạn đã lắng nghe. Chúc bạn ngủ ngon.

@@ -1,0 +1,142 @@
+Chào bạn. Đây là tập mười ba, trong loạt chuyện về những cuộc tranh luận quanh giải Nobel.
+Hãy bắt đầu bằng một chuyện nhỏ, mà có lẽ bạn đã từng gặp.
+Bạn đi tìm một căn phòng để thuê. Căn thứ nhất thì tối. Căn thứ hai thì xa. Căn thứ ba, bạn vừa bước vào, đã thấy nắng rơi trên sàn nhà. Giá cũng vừa phải. Bạn đứng yên một lúc, rồi bảo, thôi, căn này.
+Ngoài kia còn mấy nghìn căn nữa. Có thể có căn đẹp hơn, rẻ hơn. Bạn biết thế. Mà bạn vẫn dừng lại.
+Bạn vừa làm một việc sai lầm, hay một việc khôn ngoan?
+Có một người đã dành gần như cả đời cho câu hỏi ấy. Ông tên là Herbert Simon. Năm 1978, ông được trao giải Nobel kinh tế. Mà ông thì chưa bao giờ chỉ là một nhà kinh tế. Ông học chính trị. Ông dạy ở một trường kinh doanh. Rồi ông làm việc với các nhà tâm lý, và là một trong những người đầu tiên dạy cho máy tính biết suy luận.
+Ở loạt chuyện bên kia, có cô bán phở, và người cháu học kinh tế, cãi nhau xem ai mới là người hiểu. Nếu bạn chưa nghe thì cũng không sao. Đêm nay, ta đi gặp một người từng sống ở cả hai phía.
+Và ta sẽ hỏi ông một câu. Khi trong lòng ta có một tiếng nói bảo rằng, chọn đi. Thì tiếng nói ấy là ai?
+#
+Simon sinh năm 1916, ở thành phố Milwaukee, nước Mỹ.
+Cha ông là kỹ sư điện, người Đức di cư sang. Mẹ ông chơi đàn piano rất giỏi. Bữa cơm tối ở nhà ông là chỗ để tranh luận. Thường là chuyện chính trị, đôi khi là chuyện khoa học.
+Trong nhà có những cuốn sách của một người cậu đã mất sớm. Cậu từng học kinh tế. Từ mấy cuốn sách ấy, cậu bé Simon khám phá ra một điều mà ở trường không ai nói. Đó là hành vi của con người cũng có thể được nghiên cứu, một cách cẩn thận, như người ta nghiên cứu dòng điện của cha.
+Hồi trung học, cậu tham gia đội hùng biện. Cậu hay nhận về mình những phía ít người thích. Để cãi cho được, cậu phải tự tìm sách kinh tế mà đọc.
+Tôi thích hình ảnh ấy. Một cậu bé học kinh tế, vì cần bênh vực cho phía đang thua.
+Lớn lên, ông vào Đại học Chicago. Ông muốn trở thành một nhà khoa học xã hội biết dùng toán. Xin bạn nhớ cho điều này. Người sau này sẽ chất vấn các nhà kinh tế dữ dội, không phải là người sợ toán. Ông yêu nó. Ông ở ngay trong nhà của họ.
+#
+Khoảng năm 1934, chàng sinh viên Simon về lại quê nhà để làm một bài nghiên cứu. Đề tài nghe chẳng có gì to tát. Thành phố quản lý các sân chơi cho trẻ em như thế nào.
+Có hai cơ quan cùng lo việc này. Một bên lo cây cối, hàng rào, mặt sân. Một bên lo người hướng dẫn cho trẻ con chơi. Ngân sách thì chỉ có một. Và năm nào, hai bên cũng cãi nhau.
+Nhà kinh tế trẻ trong ông có sẵn câu trả lời. Dễ thôi. Cứ chia tiền, sao cho đồng cuối cùng tiêu vào cây, và đồng cuối cùng tiêu vào người, đem lại ích lợi bằng nhau.
+Nhưng ông ngồi nghe các cuộc họp, và thấy chẳng ai làm thế. Mà không phải vì họ kém. Đơn giản là không ai biết, một cái cây mang lại bao nhiêu niềm vui, còn một người hướng dẫn thì bao nhiêu. Không có con số nào để đặt lên cân.
+Ông còn thấy một điều sâu hơn. Người lo cây, khi nhắm mắt nghĩ đến sân chơi, thì thấy một khoảng xanh giữa phố. Người lo trẻ con, khi nhắm mắt, thì thấy một nơi lũ trẻ học cách ở cùng nhau. Họ cùng nói hai chữ sân chơi. Mà họ nhìn thấy hai thứ khác nhau.
+Trong sách, người ta chọn giữa những thứ đã bày sẵn trên bàn. Ở ngoài đời, người ta còn chưa đồng ý với nhau, là trên bàn đang có gì.
+Nhiều năm sau, đứng trên bục nhận giải Nobel, ông vẫn kể lại mấy cái sân chơi ấy.
+#
+Vậy ông nghĩ ra điều gì?
+Ông không bảo con người dại. Đây là chỗ mà nhiều người hiểu nhầm. Ông bảo, con người muốn làm điều hợp lý. Nhưng cái đầu thì có hạn, thời gian thì có hạn, và cuộc đời thì quá rộng.
+Hãy lấy bàn cờ vua. Luật chơi rõ ràng. Quân nào cũng nhìn thấy. Vậy mà nếu mỗi nước đi có mười khả năng, mỗi khả năng lại sinh ra mười khả năng nữa, thì chỉ sau vài nước, không cái đầu nào tính hết. Đó mới chỉ là một bàn cờ.
+Nên người ta làm gì? Theo Simon, ta mang theo trong lòng một cái mức. Phòng phải có nắng, và không quá xa. Rồi ta đi tìm. Gặp căn đầu tiên qua được cái mức ấy, thì ta dừng.
+Ta không tìm cái tốt nhất. Ta tìm cái đủ tốt.
+Và cái mức ấy thì biết co giãn. Tìm mãi không thấy, thì ta hạ xuống một chút. Tìm thấy dễ quá, thì ta nâng lên.
+Ông đặt cho nó một chữ riêng trong tiếng Anh, ghép từ hai chữ, là thỏa lòng và vừa đủ.
+Có người nghe thì nhẹ cả người. Hóa ra, cái điều mình vẫn làm, mà cứ thấy có lỗi, thì cũng có tên gọi.
+Nhưng cũng có những người không chịu. Và họ không phải là người kém. Trong số đó, có một người đã học ở Chicago cùng quãng thời gian với ông.
+#
+Ông tên là Milton Friedman. Ông cũng được giải Nobel, trước Simon hai năm.
+Friedman đã nghe lời chê này từ lâu. Rằng các nhà kinh tế giả định người ta tính toán giỏi như thần, mà người thật thì đâu có thế. Năm 1953, ông trả lời, bằng một bài viết mà đến nay người ta vẫn còn đọc.
+Ông bảo, hãy nghĩ đến một tay chơi bi a rất giỏi. Muốn đoán anh ta sẽ đánh cú nào, ta cứ giả định là anh ta biết hết các phương trình về góc và lực. Anh ta không biết phương trình nào cả. Nhưng ta sẽ đoán khá đúng.
+Rồi ông đưa một ví dụ còn lạ hơn. Hãy nhìn những chiếc lá trên một cái cây. Chúng mọc dày hơn ở phía có nắng. Ta có thể đoán được chỗ của chúng, nếu ta giả định, mỗi chiếc lá đều cố tìm lấy nhiều nắng nhất. Lá thì đâu có nghĩ gì. Vậy mà lời đoán vẫn dùng được.
+Vì thế, theo ông, đừng chấm điểm một lý thuyết bằng cách hỏi, giả định có giống thật không. Hãy hỏi, nó có đoán trúng không.
+Thế còn việc đi hỏi người kinh doanh, xem họ quyết định ra sao? Friedman bảo, đó cũng giống như hỏi các cụ già, vì sao cụ sống lâu. Cụ sẽ trả lời. Có thể rất thú vị. Nó có thể gợi cho ta một ý hay. Nhưng nó không thay được việc đem ra thử.
+Rồi ông đưa ra lý lẽ nặng nhất. Nói theo chuyện quán phở thì nó như thế này. Cô bán phở có thể không tính gì. Nhưng trên con phố, có hàng trăm quán. Quán nào đặt giá lệch quá, dù vì lý do gì, thì cũng dần dần phải đóng cửa. Những quán còn lại, trông cứ như là đã tính rất đúng. Không phải vì họ biết. Mà vì cuộc đời đã tính hộ.
+Bạn thấy lý lẽ ấy mạnh không? Nó không cần ai phải thông minh. Nó chỉ cần có gió, và cái gì không đứng vững thì đổ.
+#
+Simon không để yên.
+Friedman có lấy ví dụ về hòn đá rơi. Công thức vật lý giả định rằng không có không khí. Sai sự thật rõ ràng. Mà ta vẫn dùng, vì nó đoán trúng.
+Simon bảo, đúng, nhưng vì sao nó trúng? Vì với một hòn đá nặng, rơi một quãng ngắn, thì không khí hầu như không đáng kể. Giả định ấy, ở chỗ ấy, là gần đúng. Bây giờ, bạn hãy thả hòn đá vào một thùng mật xem. Công thức kia sẽ sai bét.
+Công bằng mà nói, Friedman cũng biết điều ấy. Ông có viết rằng, công thức nào cũng có chỗ dùng được, và chỗ không. Theo ông, muốn biết ranh giới nằm ở đâu, thì cứ đem ra thử.
+Simon muốn hơn thế. Ông muốn biết vì sao. Vì trước khi dùng một giả định không thật, ta phải biết, mình đang thả đá trong không khí, hay đang thả đá trong mật.
+Và ông hỏi tiếp. Vì sao chỉ được phép kiểm tra lý thuyết ở trên cao, trên cả thị trường, mà không được phép cúi xuống nhìn một người đang quyết định? Người ấy ngồi ngay kia. Ta nhìn thấy được. Ở khoa học khác, có ai bỏ qua một thứ nhìn thấy được, chỉ vì nó không hợp với công thức đâu.
+Còn chuyện cuộc đời sẽ tự loại bỏ kẻ tính sai? Simon cũng có lời đáp. Nếu tất cả các quán đều chỉ ở mức đủ tốt, thì ai loại ai? Người ta không cần chạy nhanh nhất. Người ta chỉ cần không chậm hơn những người bên cạnh.
+Và có những cái sai, thì rất lâu sau mới bị phạt. Lâu đến mức, người ta kịp gọi nó là truyền thống.
+#
+Nhưng bây giờ, hãy để phía bên kia đáp lại Simon. Vì họ có những câu hỏi rất khó.
+Câu thứ nhất. Ông bảo, người ta dừng lại ở mức đủ tốt. Vậy đủ là bao nhiêu? Nếu tôi dừng ở căn phòng thứ ba, ông sẽ nói, mức của tôi là thế. Nếu tôi đi đến căn thứ ba mươi, ông cũng nói, mức của tôi là thế. Một lời giải thích mà chuyện gì xảy ra cũng vừa, thì có còn là lời giải thích không?
+Nhà kinh tế Machlup cũng ngờ vực như vậy. Theo ông, ý tưởng ấy nghe có lý, nhưng khó rút ra được những dự đoán rõ ràng.
+Câu thứ hai. Có thể người ta vẫn đang tìm cái tốt nhất đấy chứ. Chỉ là đi tìm thì cũng tốn. Tốn tiền xe, tốn buổi chiều, tốn cả sự mệt mỏi. Tính cả những thứ ấy vào, thì dừng ở căn thứ ba, có khi lại là tốt nhất rồi. Một nhà kinh tế tên là Stigler đã viết lại chuyện tìm kiếm theo đúng lối ấy. Không cần bỏ lý thuyết cũ. Chỉ cần thêm một dòng chi phí.
+Simon bảo, làm thế thì còn khó tin hơn. Để biết nên dừng tìm lúc nào cho tốt nhất, thì cái đầu ấy phải tính một bài toán còn khó hơn bài toán ban đầu.
+Câu thứ ba, và có lẽ là câu đau nhất. Lý thuyết cũ thì gọn. Từ vài giả định, người ta đi được rất xa. Đoán được khi thuế tăng thì sao, khi mùa mất thì sao. Còn lý thuyết của ông thì có nhiều quan sát hay, mà cái nào cũng riêng một chuyện. Nếu bỏ căn nhà cũ đi, thì ông đưa cho chúng tôi căn nhà nào?
+Simon không coi thường câu hỏi ấy. Ông thừa nhận mình ngưỡng mộ vẻ đẹp toán học của kinh tế học. Chính ông cũng góp tay vào. Ông chỉ nghĩ rằng, một lý thuyết đơn giản, mà phải giả định con người có một cái đầu phi thường, thì cũng chưa hẳn là đơn giản.
+Có lẽ bạn nhận ra, hai bên không chỉ cãi nhau về con người. Họ đang cãi nhau xem, hiểu một điều, nghĩa là gì. Là đoán được nó, hay là thấy được nó diễn ra như thế nào?
+#
+Bây giờ, ta rẽ sang một căn phòng khác. Vì từ giữa những năm năm mươi, Simon dành phần lớn sức lực cho một câu hỏi mới. Người giỏi thì giỏi ở chỗ nào?
+Ông và một đồng nghiệp trẻ nghiên cứu những người chơi cờ vua. Họ tiếp nối một nhà tâm lý Hà Lan đi trước.
+Họ cho xem một bàn cờ, lấy từ một ván đấu thật, chừng hai mươi lăm quân. Chỉ khoảng năm giây. Rồi che lại. Bạn xếp lại đi.
+Người mới chơi thì nhớ được vài quân, nhiều lắm là bảy tám quân. Còn bậc thầy thì xếp lại gần như cả bàn.
+Bạn sẽ nghĩ, à, họ có trí nhớ siêu phàm.
+Nhưng rồi người ta làm một việc rất khéo. Vẫn ngần ấy quân cờ, họ đặt lung tung lên bàn, không theo một ván nào cả. Cũng năm giây. Cũng che lại.
+Lần này, bậc thầy gần như chẳng hơn gì người mới chơi. Ai cũng chỉ nhớ được vài quân. Những thí nghiệm về sau thì thấy, người giỏi vẫn nhỉnh hơn một chút. Nhưng cái phép màu ban nãy thì không còn.
+Vậy bậc thầy không có con mắt thần. Họ chỉ có những người quen. Nhìn vào ván cờ thật, họ không thấy hai mươi lăm quân. Họ thấy vài khuôn mặt cũ. À, thế này là đang bị vây. À, cánh này đang hở. Simon ước chừng, một bậc thầy mang trong đầu khoảng năm mươi nghìn khuôn mặt như thế. Và để quen được ngần ấy, thì phải mất chừng mười năm.
+#
+Từ bàn cờ, Simon đi đến một câu trả lời, cho điều mà người ta hay coi là huyền bí nhất trong nghề kinh doanh. Trực giác.
+Theo ông, trực giác không phải phép màu, cũng không phải trò bịp. Nó là sự nhận ra.
+Một tình huống hiện ra. Trong đó có một dấu hiệu quen. Dấu hiệu ấy gọi dậy một điều ta đã học từ lâu. Và câu trả lời bật lên, trước khi ta kịp biết là nó đến từ đâu.
+Bạn hãy nhớ lại cô bán phở. Cô liếc ra cửa, và biết hôm nay sẽ vắng. Cô không tính. Nhưng ba mươi năm qua, cô đã nhìn thấy cái trời ấy, cái phố ấy, cái dáng đi vội ấy, hàng nghìn lần. Theo Simon, có lẽ cô không đoán bừa. Cô đang gặp lại người quen.
+Nghĩ như thế, thì lời chê của người học kinh tế, chị ấy chỉ làm theo cảm tính, bỗng trở nên không công bằng. Cảm tính ấy là hàng nghìn lần quan sát, được nén lại.
+Nhưng cũng từ đó, lời tự hào của người kinh doanh, tôi có trực giác bẩm sinh, cũng không còn đứng vững. Theo cách nhìn này, trực giác không tự nhiên mà có. Nó được trả bằng thời gian. Và nó chỉ tốt ở nơi nó đã được dạy.
+Bậc thầy cờ vua, trước một bàn cờ xếp bừa, thì cũng gần như người mới.
+Vậy câu hỏi phải là. Bàn cờ trước mặt ta, hôm nay, là một ván cờ thật, hay là một bàn cờ xếp bừa? Trên bàn cờ, bậc thầy liếc qua là biết. Ngoài đời thì khó hơn. Ở ngoài đời, một ván cờ bừa cũng có thể trông rất quen.
+#
+Nhiều năm sau, có hai nhà tâm lý ngồi lại với nhau để trả lời đúng câu ấy.
+Một người là Daniel Kahneman. Ở tập năm, ta đã gặp ông, người chỉ ra những cái nhầm có quy luật của chúng ta. Ông rất ngờ vực trực giác. Người kia là Gary Klein. Ông dành nhiều năm đi theo lính cứu hỏa, y tá, những người phải quyết định trong vài giây. Ông rất quý trực giác.
+Họ định viết một bài để cãi nhau. Rồi họ nhận ra, họ đồng ý với nhau nhiều hơn mình tưởng. Tên bài viết, năm 2009, có một ý rất vui. Rằng hai chúng tôi đã không bất đồng được.
+Họ bảo, có hai điều kiện, để linh cảm đáng tin.
+Một, nơi ta làm việc phải có quy luật. Những dấu hiệu hôm nay, ngày mai vẫn còn ý nghĩa như thế.
+Hai, ta phải được sửa sai, đủ nhiều và đủ sớm, để học ra những quy luật ấy.
+Lính cứu hỏa thường có cả hai. Bác sĩ gây mê cũng vậy. Còn người chọn cổ phiếu lẻ, theo hai ông, thì hầu như không có.
+Và một câu nữa, mà có lẽ ta nên giữ lại lâu nhất. Cái cảm giác chắc chắn, không cho ta biết là ta đúng. Ta thấy chắc, thường là vì câu chuyện trong đầu nghe trôi chảy. Mà một câu chuyện sai thì cũng trôi chảy được.
+Hai ông vẫn còn chỗ chưa đồng ý. Kahneman khuyên rằng, hãy hoãn linh cảm lại, gom đủ thông tin đã. Klein thì ngại rằng, nếu cứ bắt linh cảm im tiếng, thì ta cũng mất luôn cái điều quý, mà nó đang cố nói.
+Còn việc kinh doanh thì nằm ở đâu? Theo Klein, nó không có quy luật rõ như một ca mổ, nhưng vẫn khá hơn nhiều so với việc chọn cổ phiếu. Tức là ở đâu đó khoảng giữa. Mỗi sáng nên nấu bao nhiêu bánh phở, thì cuộc đời chấm bài ngay chiều hôm ấy. Có nên mở thêm quán thứ hai không, thì cả đời có khi chỉ được chấm một lần.
+#
+Nếu vậy, liệu có thể dạy người kinh doanh nghĩ giống nhà khoa học hơn không? Có người đã thử.
+Một nhóm nghiên cứu ở Ý mở lớp cho những người mới khởi nghiệp. Họ chia ngẫu nhiên làm hai. Cả hai bên đều được học cách gặp khách hàng, cách thử sản phẩm. Riêng một bên được dạy thêm một thói quen. Hãy viết ra điều mình tin. Viết ra, nếu mình sai, thì sẽ thấy điều gì. Rồi hãy đi tìm đúng cái điều ấy.
+Về sau, họ gom lại bốn thí nghiệm như thế, với hơn bảy trăm năm mươi nhóm khởi nghiệp.
+Kết quả nào rõ nhất? Những người được dạy nghi ngờ thì bỏ cuộc nhiều hơn, và sớm hơn.
+Nghe như một thất bại. Nhưng các nhà nghiên cứu nhìn nó theo cách khác. Có những ý tưởng nên được dừng lại sớm. Dừng ở tháng thứ ba, thì đỡ hơn là ở năm thứ ba, khi đã bán cả nhà. Và tính trung bình, nhóm này cũng có doanh thu cao hơn một chút.
+Phía những người tin vào khoa học sẽ bảo, đấy, thấy chưa.
+Nhưng phía bên kia cũng có lời. Phần doanh thu cao hơn ấy không lớn, và chỉ hiện ra rõ ở một trong bốn thí nghiệm. Phần lớn các nhóm thì chưa kiếm được đồng nào. Và có một nỗi lo mà con số khó trả lời. Trong những người đã sớm bỏ cuộc vì biết nghi ngờ, liệu có ai, mà nếu cứ lì lợm thêm một năm, thì đã làm ra một điều cả thế giới cần?
+Ta không biết. Những người ấy, cũng như những người thua vì liều, đều không có mặt để kể lại.
+#
+Hãy tưởng tượng, có một bà chủ cửa hàng nghe đến đây, và cau mày. Bà hỏi. Nếu đủ tốt là được, thì lấy gì phân biệt người khôn ngoan với người lười?
+Bà chủ ấy là do tôi đặt ra. Nhưng những con số sau đây thì có thật.
+Hai nhà kinh tế nhìn vào giá bán, ở các chuỗi cửa hàng lớn trên khắp nước Mỹ. Khách ở mỗi nơi một khác. Chỗ giàu, chỗ nghèo. Vậy mà phần lớn các chuỗi treo gần như cùng một giá ở mọi nơi. Theo mô hình của hai ông, một chuỗi cỡ giữa, mỗi năm bỏ lỡ khoảng mười sáu triệu đô la tiền lời. Tính ra là chừng một đồng rưỡi, trên mỗi trăm đồng bán được.
+Mười sáu triệu, chỉ vì một thói quen. Người theo lý thuyết cũ sẽ bảo, đủ tốt đôi khi rất đắt.
+Nhưng khi người ta hỏi những người trong nghề, thì họ có lý do. Họ sợ khách thấy cùng một món mà hai nơi hai giá, thì mất lòng. Và đặt giá riêng cho từng cửa hàng thì phải có người ngồi nghĩ. Mà những người ấy đang phải nghĩ việc khác. Hai nhà kinh tế có nghe. Nhưng họ ngờ rằng, phần lớn vẫn là do quen tay.
+Vậy đó là lười? Hay đó là một người biết rằng, sự chú ý của mình cũng có hạn, nên để dành nó cho chỗ khác?
+Rồi hai nhà kinh tế tìm thấy thêm một điều. Trong cách làm một giá ấy, người ở vùng nghèo phải trả cao hơn mức mà mô hình đề nghị cho họ, còn người ở vùng giàu thì trả thấp hơn. Cái thói quen vô tư kia cũng có người chịu thiệt.
+Đủ tốt. Nhưng đủ tốt cho ai?
+Có lẽ đây là câu mà chính ý tưởng của Simon để ngỏ lại cho ta.
+#
+Trước khi về, có một chuyện mà tôi nghĩ là ta nên kể. Vì công bằng.
+Năm 1957, Simon đứng trước một hội trường. Ông và các bạn vừa làm cho máy tính biết chứng minh định lý. Và ông tuyên bố, trong vòng mười năm nữa, nếu luật không cấm, máy tính sẽ là nhà vô địch cờ vua thế giới.
+Mười năm trôi qua. Rồi hai mươi. Rồi ba mươi. Mãi đến năm 1997, một chiếc máy mới đánh bại được nhà vô địch.
+Mười năm của ông hóa ra bốn mươi.
+Người đàn ông đã dạy cả thế giới rằng, cái đầu con người có hạn, thì cũng đã có lúc, tin quá vào một điều mình đoán.
+Bạn có thể cười. Cũng có thể thấy thương. Ông đoán đúng hướng, mà sai giờ. Và nếu đem hai điều kiện ban nãy ra soi, thì ta hiểu ngay. Đoán tương lai của một công nghệ chưa ai từng làm, thì không có quy luật cũ nào để nhận ra. Cũng không có ai chấm bài hằng ngày. Ở đó, người thông minh nhất cũng chỉ là một người đang nhìn vào bàn cờ xếp bừa.
+Người quý ông sẽ bảo, chuyện này lại càng chứng tỏ ý tưởng của ông là đúng. Người khó tính thì bảo, một ý tưởng, mà cả lúc tác giả sai cũng được tính là bằng chứng, thì phải coi chừng. Tôi để hai câu ấy nằm cạnh nhau.
+#
+Bây giờ, hãy cho tôi được tưởng tượng một chút. Những lời dưới đây là tôi đặt ra, dựa trên những điều hai ông đã viết.
+Một quán phở nhỏ, gần giờ đóng cửa. Simon và Friedman ngồi cùng một bàn. Cô chủ quán lau cái bàn bên cạnh.
+Friedman nhìn cô, và nói. Anh thấy không, cô ấy không cần biết lý thuyết của tôi. Mà quán vẫn đứng đây ba mươi năm. Lý thuyết của tôi bảo là phải thế.
+Simon đáp. Lý thuyết của anh bảo rằng cô ấy đứng được. Tôi thì muốn biết, cô ấy đứng bằng cách nào. Vì sẽ có ngày con phố này đổi khác. Và lúc ấy, biết cách nào, thì mới giúp được cô.
+Friedman bảo. Nhưng nếu anh đi theo từng người một, thì bao giờ anh nói được điều gì về cả thành phố?
+Simon bảo. Còn nếu anh chỉ nhìn cả thành phố, thì anh có biết, lúc nào mình đang thả đá vào mật không?
+Friedman cười. Thì cứ thả thử đi. Rồi sẽ biết.
+Hai ông im lặng một lúc. Rồi cùng quay sang hỏi cô chủ. Cô đặt giá như thế nào?
+Cô Hậu nghĩ rất lâu. Rồi cô nói. Tôi cũng không biết nữa. Tôi nhìn hàng xóm. Tôi nhìn chợ. Tôi thấy khách ăn xong, đứng dậy, mà vẻ mặt họ vui, thì tôi để thế.
+Friedman mỉm cười. Ông nghe thấy cả một thị trường ở trong câu ấy.
+Simon cũng mỉm cười. Ông nghe thấy một người vừa tìm ra cái đủ tốt.
+Cùng một câu nói. Và tôi không chắc là có ai trong hai ông nghe nhầm.
+#
+Vậy khi nào thì nên tin vào linh cảm của mình? Tôi không trả lời thay bạn được. Chỉ xin để lại mấy câu hỏi nhỏ, mà những người trong câu chuyện đêm nay đã để lại cho ta.
+Chỗ này, mình đã thật sự nhìn thấy nhiều lần chưa, hay chỉ là thấy quen quen?
+Nếu mình sai, thì có ai, hay điều gì, sẽ nói cho mình biết không? Và bao giờ thì nói?
+Mình dừng lại vì đã đủ tốt, hay vì đã mệt? Mà nếu là vì mệt, thì có sao không?
+Và khi có người bảo, đừng cảm tính nữa. Hay khi có người bảo, đừng lý thuyết nữa. Thì họ đang bảo vệ sự thật, hay đang bảo vệ chính họ?
+Bạn mang câu nào theo cũng được. Hoặc không câu nào.
+Vì đêm đã khuya rồi. Và có một chỗ, mà tôi nghĩ là ông Simon sẽ cho phép ta dừng lại, không cần tìm thêm.
+Hôm nay, có thể bạn đã chọn vài điều chưa phải là tốt nhất. Một câu nói vụng. Một việc làm dở. Một bữa cơm hơi mặn.
+Có thể vẫn còn cách nào tốt hơn. Lúc nào cũng còn. Nhưng một ngày thì không cần phải tốt nhất.
+Căn phòng này có hơi tối. Chăn đã ấm. Gối đã vừa.
+Thế là đủ rồi.
+Cảm ơn bạn đã lắng nghe. Chúc bạn ngủ ngon.

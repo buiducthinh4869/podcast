@@ -1,0 +1,146 @@
+Chào bạn. Đêm nay, ta bắt đầu một loạt chuyện mới. Những cuộc tranh luận quanh giải Nobel kinh tế.
+Người ngoài nhìn vào hay nghĩ rằng, giải Nobel là dấu chấm hết. Ai được giải thì người ấy đúng. Nhưng trong kinh tế học, nhiều khi giải Nobel lại giống một dấu hai chấm. Sau nó, cuộc tranh luận mới thật sự bắt đầu.
+Trong mỗi tập, ta sẽ mời hai phía đến. Mỗi bên được nói hết lý lẽ mạnh nhất của mình, và không ai bị cắt ngang. Rồi đến cuối, ta sẽ kê một chiếc bàn, để họ ngồi xuống với nhau. Ta sẽ hỏi, thật ra họ đồng ý ở đâu, và khác nhau ở chỗ nào.
+Câu hỏi đêm nay nghe hơi khó chịu một chút. Người nghèo có chọn sai không?
+Một bên là Abhijit Banerjee và Esther Duflo, nhận giải năm 2019, cùng với Michael Kremer. Bên kia là Angus Deaton, nhận giải trước đó bốn năm. Cả ba đều dành cả đời để nghiên cứu về cái nghèo. Và họ không đồng ý với nhau, về cách để hiểu nó.
+#
+Một ngôi làng hẻo lánh ở Maroc. Banerjee và Duflo đến gặp một người đàn ông, tên là Oucha Mbarbk.
+Họ hỏi, nếu có thêm một ít tiền, ông sẽ làm gì? Ông đáp, tôi sẽ mua thêm đồ ăn. Thế nếu có nhiều tiền hơn nữa? Ông đáp, tôi sẽ mua đồ ăn ngon hơn.
+Hai người khách bắt đầu thấy thương gia đình ông. Rồi họ nhìn quanh căn phòng. Trong góc, có một chiếc ti vi. Bên ngoài, có một chiếc chảo ăng ten. Bên cạnh là một đầu đĩa.
+Họ hỏi, sao nhà không đủ ăn, mà ông lại mua những thứ này?
+Người đàn ông cười. Đại ý ông bảo rằng, ồ, ti vi thì quan trọng hơn đồ ăn chứ.
+Bạn hãy dừng lại ở câu trả lời ấy một chút, và để ý xem trong lòng mình có điều gì vừa động đậy.
+Có người nghe xong thì lắc đầu. Đấy, thảo nào mà nghèo.
+Có người nghe xong thì gật đầu. Ở một nơi không có rạp phim, không có quán xá, không có việc làm quanh năm, thì những buổi tối dài biết chừng nào. Ai mà chẳng cần một chút gì đó, để thấy đời đáng sống.
+Cuốn sách mà câu chuyện này nằm trong đó, có tên tiếng Anh là Poor Economics. Kinh tế học về người nghèo. Và cả cuốn sách, có thể nói, là một nỗ lực để đi từ cái lắc đầu, đến một câu hỏi. Ông ấy biết điều gì về cuộc đời mình, mà ta chưa biết?
+#
+Ta hãy bước lùi lại, và nhìn rộng hơn một người.
+Trước cuốn sách ấy vài năm, Banerjee và Duflo gom các cuộc khảo sát ở mười ba nước, từ Ấn Độ, Indonesia, đến Peru, Nam Phi. Họ muốn biết, những người sống dưới khoảng một đô la mỗi ngày, thì tiêu đồng tiền ấy vào đâu.
+Ta vẫn tưởng rằng, nghèo đến thế thì có bao nhiêu cũng đổ hết vào miếng ăn. Nhưng không phải. Ở phần lớn những nơi ấy, đồ ăn chiếm khoảng từ một nửa đến ba phần tư.
+Phần còn lại đi đâu? Một ít cho thuốc lá và rượu. Và một phần đáng kể, cho lễ hội, đám cưới, đám tang.
+Hãy đến Udaipur, một vùng quê nghèo ở miền tây Ấn Độ. Gần như gia đình nghèo nào ở đó cũng có chi tiền cho một đám cưới, một đám tang, hay một lễ hội trong năm. Ở mức giữa, khoản ấy bằng một phần mười ngân sách của cả nhà.
+Trong khi đó, cũng ở Udaipur, hơn một phần ba số gia đình nghèo nhất có người lớn từng nhịn ăn trọn một ngày trong năm.
+Hai con số ấy nằm cạnh nhau, và chúng làm ta bối rối. Nhịn đói, mà vẫn làm đám cưới cho đàng hoàng.
+Nhưng nếu bạn lớn lên ở một làng quê, có lẽ bạn không bối rối lắm. Bạn biết một đám cưới không chỉ là một bữa tiệc. Nó là lời nói với cả làng rằng, nhà này vẫn còn đứng vững. Và đến mùa giáp hạt, chính những người đã ngồi ăn hôm ấy, sẽ là người cho nhà này vay gạo.
+Người nghèo ở đó còn làm nhiều nghề cùng một lúc. Sáng làm ruộng nhà, trưa đi làm thuê, chiều bán thêm vài bó củi. Vay tiền thì phải trả lãi gần bốn phần trăm một tháng, vì ngân hàng không ở gần, và cũng chẳng muốn gần.
+Banerjee và Duflo đọc những con số ấy, rồi rút ra một điều. Người nghèo không ngây thơ, cũng không phải thánh nhân. Họ tính toán rất kỹ. Có khi còn kỹ hơn ta. Vì với họ, một lần tính sai thì đắt hơn nhiều.
+Chỉ có điều, bàn cờ mà họ chơi thì khác hẳn bàn cờ của ta.
+#
+Vẫn ở Udaipur, có một câu chuyện khác.
+Vắc xin cho trẻ em ở đó là miễn phí. Vậy mà trong vùng nghiên cứu, chỉ có một nhúm nhỏ trẻ em được tiêm đủ mũi.
+Người lắc đầu sẽ bảo, vì họ lạc hậu, họ không tin thuốc tây. Nhưng Banerjee, Duflo và các đồng nghiệp thì đi hỏi một câu khác. Trạm y tế có mở cửa không?
+Câu trả lời là, hơn một nửa số lần ghé đến trong giờ làm việc, cánh cửa ấy đóng. Mà không ai biết trước ngày nào mở, ngày nào đóng. Hãy hình dung một người mẹ bế con đi bộ mấy cây số dưới nắng, bỏ một ngày công, để rồi đứng trước một ổ khóa.
+Họ chia một trăm ba mươi tư ngôi làng ra làm ba nhóm, bằng cách bốc thăm. Nhóm thứ nhất để nguyên như cũ. Nhóm thứ hai có một trại tiêm lưu động, tháng nào cũng đến đúng hẹn. Nhóm thứ ba cũng có trại ấy, và mỗi lần mẹ bế con đến tiêm, thì được biếu một túi đậu lăng, khoảng một cân. Khi tiêm đủ mũi, được thêm một bộ đĩa ăn.
+Hơn một năm sau, họ đếm lại. Ở nhóm để nguyên, sáu phần trăm trẻ em được tiêm đủ. Ở nhóm có trại đúng hẹn, mười tám phần trăm. Ở nhóm có thêm đậu lăng, ba mươi chín phần trăm.
+Ta cũng nên nhìn con số ấy cho trọn. Ngay ở nhóm cao nhất, vẫn còn quá nửa số trẻ chưa được tiêm đủ. Đậu lăng không phải là phép màu. Nhưng từ sáu lên ba mươi chín, thì đằng sau đó là những đứa trẻ có thật.
+Một túi đậu thì có đáng là bao. Nó không mua được niềm tin của ai cả. Nhưng nó thắng được một kẻ thù rất quen. Kẻ thù ấy tên là, để mai rồi tính.
+Bạn và tôi cũng có kẻ thù ấy. Chỉ khác là, có rất nhiều thứ quanh ta đã được xếp sẵn để đỡ cho ta. Nước máy đã được khử trùng, mà ta không phải nhớ. Lương hưu được trích tự động, mà ta không phải quyết tâm. Trường học gọi về nhắc lịch tiêm.
+Banerjee và Duflo có một ý, mà tôi nghĩ là một trong những ý đẹp nhất của họ. Người giàu không phải lúc nào cũng quyết định giỏi hơn. Họ chỉ phải quyết định ít hơn. Còn người nghèo, ngày nào cũng phải tự mình làm người canh gác cho cả cuộc đời mình.
+#
+Trong câu chuyện vừa rồi, có một chi tiết rất quan trọng. Bốc thăm.
+Ta đã gặp nó trong tập về nguyên nhân và kết quả. Nếu chỉ so làng có trại tiêm với làng không có, ta không biết mình đang thấy tác dụng của trại tiêm, hay chỉ thấy rằng những làng khá hơn thì được đặt trại trước. Bốc thăm thì xóa đi mối nghi ấy, ít nhất là về trung bình.
+Banerjee và Duflo không phát minh ra cách làm này. Y học đã dùng nó từ lâu. Điều họ và Kremer làm, là đem nó đến những ngôi làng, những lớp học, những quỹ cho vay, và biến nó thành cách làm việc của cả một ngành.
+Trước đó, câu hỏi lớn thường là, viện trợ có tác dụng không? Người thì bảo có, người thì bảo không, cãi nhau mấy chục năm chưa xong. Họ bảo rằng, vì câu hỏi ấy to quá. Hãy chẻ nó ra. Phát màn chống muỗi miễn phí thì khác gì bán giá rẻ? Lớp học thêm cho em đọc chậm có giúp được em không? Cứ từng câu hỏi nhỏ, trả lời cho chắc, rồi đi tiếp.
+Lấy chuyện cái màn làm ví dụ. Ở châu Phi, màn tẩm thuốc chống muỗi cứu được rất nhiều trẻ em khỏi sốt rét. Nhưng nên phát không, hay nên bán rẻ? Hai phe từng cãi nhau rất gay gắt. Một phe bảo, phải bán, vì của cho thì người ta không quý, mang về lại đem đi đánh cá. Phe kia bảo, phải phát, vì người nghèo nhất thì một xu cũng khó.
+Cả hai nghe đều có lý. Và cứ ngồi trong phòng họp mà cãi, thì có thể cãi đến già. Ở Kenya, có hai nhà nghiên cứu đem bốc thăm. Nơi thì phát không, nơi thì bán với giá rất rẻ. Hóa ra, chỉ cần thu một chút tiền, số người nhận màn đã giảm đi rất mạnh. Còn những người được cho không, thì vẫn treo màn lên ngủ, chẳng kém gì người bỏ tiền mua.
+Một cuộc cãi nhau về bản tính con người, được hạ xuống thành một điều có thể đếm được. Với những ai từng mệt mỏi vì tranh luận suông, thì đây là một cảm giác rất dễ chịu.
+Và họ không chỉ tìm ra những tin vui. Một trong những kết quả nổi tiếng nhất lại là một gáo nước lạnh.
+Hồi ấy, cả thế giới say mê tín dụng vi mô. Cho người phụ nữ nghèo vay một món tiền nhỏ, và chị sẽ tự mình thoát nghèo. Người khởi xướng nó đã được trao giải Nobel Hòa bình. Sáu nghiên cứu bốc thăm, ở sáu nước, trên bốn châu lục, cùng đi kiểm tra. Kết quả là, có ích đôi chút, nhưng không làm thay đổi cuộc đời của một người vay trung bình.
+Banerjee là một trong những người viết phần mở đầu cho tập nghiên cứu đó. Họ đã đem chính công cụ của mình ra, để thử một điều mà ai cũng muốn tin.
+Với phía này, đó là vẻ đẹp của cách làm ấy. Nó cho phép sự thật làm ta thất vọng.
+#
+Bây giờ, xin mời Angus Deaton.
+Ông sinh ở Scotland, dạy học nhiều năm ở Princeton. Ông được trao giải vì những nghiên cứu về tiêu dùng, nghèo đói, và phúc lợi. Có thể nói, chính ông là một trong những người đã dạy cả ngành cách ngồi xuống, và đếm cho cẩn thận xem một gia đình nghèo ăn gì, mua gì.
+Vậy nên khi ông phê bình, không ai có thể bảo rằng, ông ấy không hiểu người nghèo, hay không hiểu số liệu.
+Trước hết, phải nói ngay một điều, để không ai hiểu lầm. Deaton không bảo rằng thí nghiệm bốc thăm là vô dụng. Ông viết rằng, nó là một công cụ có ích. Bản thân ông cũng từng dùng. Điều ông chống lại, là cái bệ mà người ta đặt nó lên. Tiêu chuẩn vàng.
+Theo ông, xếp các loại bằng chứng thành thứ bậc, với bốc thăm ở trên cùng, là vừa nguy hiểm, vừa không khoa học. Vì khi ấy, một thí nghiệm nhỏ, làm ở một nơi rất lạ, có nhiều người bỏ dở giữa chừng, vẫn được tin. Còn một nghiên cứu lớn, cẩn thận, trên hàng triệu người, thì bị gạt đi, chỉ vì không có bốc thăm.
+Ông có câu này, tôi xin nói lại theo ý mình. Có nghiên cứu tốt, và có nghiên cứu dở. Thế thôi.
+Ông cũng nhắc rằng, rất nhiều điều lớn nhất mà loài người biết, đã không đến từ bốc thăm. Người ta biết thuốc lá gây ung thư phổi, mà chẳng ai từng bốc thăm bắt ai hút thuốc. Người ta gom từng mảnh, từ bệnh viện, từ phòng thí nghiệm, từ những cuộc theo dõi dài hàng chục năm, cho đến khi mọi con đường cùng dẫn về một chỗ.
+Rồi ông đi vào từng điểm một.
+#
+Điểm thứ nhất. Bốc thăm không làm cho hai nhóm giống hệt nhau. Nó chỉ làm cho chúng giống nhau về trung bình, nếu ta được bốc đi bốc lại mãi mãi. Nhưng trong đời thật, ta chỉ bốc một lần.
+Deaton kể một chuyện từ một thí nghiệm lớn về bảo hiểm y tế ở Mỹ. Trong đó có một người mẹ, với một ca sinh rất khó, và rất tốn kém. Chỉ một ca ấy thôi, mà kết quả của cả so sánh phụ thuộc phần lớn vào chuyện, lá thăm của chị rơi vào nhóm nào.
+Người nghèo cũng thế. Trong một nghìn người vay vốn, có thể chín trăm chín mươi người không khác gì trước. Còn vài người thì mở được cửa hàng lớn. Con số trung bình khi ấy, không kể câu chuyện của ai cả.
+Điểm thứ hai, có lẽ là điểm nặng nhất. Một thứ có tác dụng ở đây, không có nghĩa là có tác dụng ở kia.
+Để hiểu ý này, hãy nghĩ đến những con gà. Có một dự án tặng tài sản cho gia đình rất nghèo, ở sáu nước. Nhà thì nhận dê, nhà thì nhận bò, nhà thì nhận gà. Ở năm nước, về sau người ta sống khá hơn thấy rõ. Riêng Honduras thì không. Ở đó, nhiều nhà nhận gà, và gà thì mắc bệnh mà chết.
+Cùng một ý tưởng, cùng bốc thăm cẩn thận. Chỉ khác một trận dịch.
+Deaton nói rằng, không có gì tự nó có tác dụng cả. Mọi thứ chỉ có tác dụng trong một hoàn cảnh. Muốn biết nó có đi sang nơi khác được không, ta phải hiểu vì sao nó có tác dụng. Mà câu hỏi vì sao ấy, thì bốc thăm không trả lời hộ được. Phải có lý thuyết, có lịch sử, có người địa phương, có những buổi ngồi nghe chuyện.
+Ông và nhà triết học Nancy Cartwright viết hẳn một bài dài về chuyện này. Đừng chỉ đi tìm cái gì có tác dụng, họ viết. Hãy đi tìm, vì sao mọi thứ có tác dụng.
+Mác tin Ravallion, một nhà kinh tế nhiều năm làm ở Ngân hàng Thế giới, thêm một ví dụ. Ở Kenya, một tổ chức phi chính phủ thuê thêm giáo viên hợp đồng, và học sinh học khá lên. Rồi chính phủ làm đúng như thế. Và tác dụng biến mất. Vẫn những lớp học ấy, vẫn cách làm ấy. Chỉ có người làm là khác.
+#
+Rồi Deaton hạ giọng xuống. Ông để điều quan trọng nhất ở cuối.
+Đó là chuyện đạo đức.
+Ông nhắc đến một thống kê, rằng phần lớn những thí nghiệm xã hội trong lịch sử, là do người khá giả làm trên người nghèo. Hiếm khi có chiều ngược lại. Ông nói rằng, điều ấy làm ông thấy bất an.
+Bạn thử nghĩ mà xem. Người trong ngôi làng kia có biết mình đang ở trong một cuộc thí nghiệm không? Nếu không, thì ai đã hỏi ý họ? Nếu có một thứ ta tin là tốt, mà ta chia cho nửa này, và không chia cho nửa kia, chỉ để đo cho rõ, thì nửa kia nghĩ gì?
+Và ông hỏi tiếp một câu, còn sâu hơn. Ai là người quyết định điều gì tốt cho họ?
+Khi một dự án thất bại ở nước giàu, người dân có thể bỏ phiếu, có thể kiện, có thể lên báo. Còn người dân trong ngôi làng này, thì không bỏ phiếu cho nhà tài trợ. Họ không có cách nào để đuổi nhà nghiên cứu đi.
+Với Deaton, nghèo đói trước hết không phải là một lỗi kỹ thuật, để các chuyên gia đến sửa. Nó là chuyện của chính trị, của quyền lực, của việc một chính quyền có phải trả lời trước dân mình hay không. Nếu người ngoài cứ đến làm hộ mãi, thì sợi dây giữa người dân và nhà nước của họ sẽ yếu đi.
+Ông sợ rằng, đằng sau lòng tốt ấy có một sự kẻ cả. Rằng chúng tôi biết, còn các bạn thì chưa.
+Bạn có thể không đồng ý với ông. Nhưng tôi nghĩ, đây là loại câu hỏi mà một người làm nghiên cứu nên để trên bàn, và mỗi sáng nhìn nó một lần.
+#
+Có một người nữa đứng lên, về cùng phía với Deaton, nhưng vì một lý do khác. Ông tên là Lant Pritchett.
+Ông hỏi thế này. Trong mấy chục năm qua, nơi nào trên thế giới có nhiều người thoát nghèo nhất?
+Trung Quốc. Hàng trăm triệu người. Rồi Ấn Độ, Indonesia. Và cả Việt Nam. Đầu những năm chín mươi, hơn một nửa dân số nước ta còn sống trong cảnh nghèo. Một thế hệ sau, chỉ còn một phần rất nhỏ.
+Có thí nghiệm bốc thăm nào đứng sau chuyện ấy không? Không. Đứng sau nó là tăng trưởng. Là nhà máy, là con đường, là hạt gạo được đem ra bán, là hàng triệu người đổi việc.
+Vậy thì, Pritchett nói, trong khi ngôi nhà đang cần xây, các bạn lại ngồi cãi nhau xem nên sơn cái tay nắm cửa màu gì. Một túi đậu lăng thì tốt thật. Nhưng chưa có đất nước nào giàu lên nhờ đậu lăng cả.
+Lý lẽ này rất mạnh. Và nó làm nhiều người trẻ học kinh tế phải mất ngủ.
+Banerjee và Duflo có nghe nó không? Có. Và họ trả lời khá thẳng.
+Họ nói rằng, đồng ý, tăng trưởng quan trọng vô cùng. Nhưng xin hỏi, ông có công thức không? Có ai biết chắc phải làm gì, để một nước nghèo tăng trưởng nhanh, và nhanh mãi không? Các nhà kinh tế đã thử nhiều đơn thuốc rồi. Có những đơn thuốc để lại vết sẹo đến tận bây giờ. Nếu một ngày nào đó ta tìm ra công thức, thì quá tốt. Còn trong lúc chờ, có một em bé cần được tiêm trong tháng này.
+Họ còn thêm một ý. Một đất nước giàu lên, không tự nhiên làm cho mọi đứa trẻ biết đọc. Có nơi giàu hơn mà trẻ vẫn học kém. Có nơi rất nghèo mà đã cứu được nhiều em bé sơ sinh. Những việc nhỏ, làm cho đúng, thì không cần đợi việc lớn xong.
+#
+Bây giờ, ta trả lại lời cho Banerjee và Duflo. Những điều Deaton nói rất nặng. Họ đáp ra sao?
+Trong bài diễn từ ở Stockholm, Duflo bảo rằng, người ta hay vẽ ra một hình nộm. Nhà nghiên cứu làm một thí nghiệm nhỏ, viết một báo cáo bóng bẩy, đưa cho bộ trưởng, rồi cả nước làm theo. Nếu đúng là như thế, bà nói, thì mọi lời phê bình đều đúng.
+Nhưng công việc thật thì không như vậy. Bà kể chuyện dạy học ở Ấn Độ.
+Có một tổ chức tên là Pratham. Họ có một ý rất giản dị. Nhiều em học lớp bốn, mà chưa đọc nổi một đoạn văn lớp một. Vậy hãy xếp các em theo trình độ, chứ đừng xếp theo tuổi, rồi dạy từ chỗ các em đang đứng.
+Lần đầu thử, kết quả tốt. Đem giao cho trường công làm, thì gần như thất bại. Vì giáo viên bận chạy cho kịp chương trình, không ai có thì giờ. Thử lại trong trại hè, thì tốt. Thử thêm một cách khác, lại vướng. Rồi sửa, rồi thử, rồi sửa. Năm thí nghiệm, trong nhiều năm. Cuối cùng họ tìm ra cách để nó chạy được trong trường công. Theo bà, chương trình đã đến với hơn hai mươi triệu trẻ em ở Ấn Độ.
+Vậy là câu hỏi của Deaton, sang nơi khác có còn đúng không, thì họ cũng hỏi. Họ chỉ trả lời nó bằng cách, thử tiếp ở nơi khác.
+Còn Banerjee thì nói về lòng tin. Ông thừa nhận rằng, đem một kết quả từ nơi này sang nơi kia, thì lúc nào cũng có một phần là đặt niềm tin. Nhưng cách nào mà chẳng vậy? Người dùng mô hình, dùng số liệu lịch sử, cũng phải đặt niềm tin. Có khi còn nhiều hơn, chỉ là họ không nói ra. Với thí nghiệm, ít nhất khi sai thì ta biết là mình đã sai.
+Ông cũng thẳng thắn nhận hai điều. Rằng bản thân ông có thiên vị cho loại bằng chứng này. Và rằng, có những câu hỏi mà nó không bao giờ trả lời được. Chẳng hạn, con đường của Trung Quốc có tốt hơn con đường khác không? Vì ta đâu có một Trung Quốc thứ hai để mà so.
+Bạn nghe có thấy quen không? Đến đây, hai người đã nói những điều gần giống nhau.
+#
+Nghe đến đây, có hai người nữa xin được nói. Mỗi người ngồi về một phía.
+Người thứ nhất là Guido Imbens. Về sau, chính ông cũng được giải Nobel, năm 2021, nhờ công trình về cách tìm ra nguyên nhân và kết quả. Khi Deaton vừa tung ra bài phê bình đầu tiên, Imbens đã viết ngay một bài đáp lại. Nhan đề của nó là một câu chơi chữ, có thể hiểu là, có còn hơn không.
+Ông nói rằng, đúng, một thí nghiệm chỉ trả lời được một câu hỏi hẹp. Nhưng biết chắc một điều hẹp, vẫn hơn là biết lờ mờ một điều rộng. Không ai bắt bạn phải dừng ở đó. Hãy dùng thêm lý thuyết, dùng thêm dữ liệu khác. Còn nếu có thể bốc thăm mà lại không bốc, thì bạn đang tự bỏ đi một món quà. Trong trường hợp ấy, ông giữ nguyên ý kiến, rằng bốc thăm có một chỗ đứng đặc biệt.
+Người thứ hai là Ravallion, ta đã gặp lúc nãy. Ông mời ta tưởng tượng một trò ném phi tiêu.
+Người ném thứ nhất không hề lệch về phía nào. Nếu ném một nghìn lần, thì trung bình trúng ngay hồng tâm. Nhưng tay ông ấy run, mũi thì bay lên trên, mũi thì rơi xuống dưới. Người ném thứ hai thì hơi lệch sang trái một chút, nhưng tay rất chắc, mũi nào cũng rơi sát nhau.
+Nếu bạn chỉ được ném một mũi, và cần trúng gần tâm, bạn nhờ ai?
+Người thứ nhất chính là một thí nghiệm bốc thăm, làm trên quá ít người. Người thứ hai là một nghiên cứu không bốc thăm, nhưng có rất nhiều dữ liệu. Ravallion không bảo rằng người thứ hai luôn thắng. Ông chỉ bảo rằng, bạn không thể xếp hạng hai người, khi chưa biết tay ai run đến mức nào.
+Imbens nghe xong, có lẽ sẽ nói thêm một câu. Cái khó là, với người ném thứ hai, thường thì ta không biết ông ấy lệch bao nhiêu, và lệch về phía nào. Bảng điểm đã bị ai đó gỡ mất rồi.
+Tôi thấy đây là một trong những cuộc trò chuyện đẹp nhất của khoa học. Không ai cãi nhau xem người nghèo có đáng được giúp hay không. Họ cãi nhau xem, làm sao để biết rằng, mình thật sự đang giúp.
+#
+Trong lúc các giáo sư tranh luận, có một nghiên cứu lặng lẽ kéo dài mười một năm, ở Bangladesh. Tôi muốn kể nó, vì nó chạm đúng vào câu hỏi của đêm nay.
+Vì sao người nghèo cứ nghèo? Có hai cách trả lời đã rất cũ. Cách thứ nhất bảo, vì họ khác ta. Họ kém kỹ năng hơn, kém kiên trì hơn. Cách thứ hai bảo, không, họ giống hệt ta. Họ chỉ bị mắc kẹt. Muốn làm việc tốt hơn thì phải có vốn. Muốn có vốn thì phải làm việc tốt hơn. Cái vòng ấy, người ta gọi là bẫy nghèo.
+Năm 2007, một tổ chức ở Bangladesh tặng cho những người phụ nữ nghèo nhất trong làng một món tài sản, trị giá khoảng năm trăm đô la. Phần lớn là một con bò. Kèm theo là vài buổi tập huấn. Rồi các nhà nghiên cứu theo dõi sáu nghìn gia đình, năm này qua năm khác.
+Họ tìm thấy một cái ngưỡng. Có những người, nhờ con bò mà bước qua được ngưỡng ấy. Họ có thêm bò, bỏ được việc làm thuê theo ngày, và đi lên mãi. Còn có những người, vốn ban đầu thấp quá, nên dù có bò, vẫn đứng dưới ngưỡng. Rồi dần dần họ trượt trở lại.
+Theo các tác giả, hai nhóm ấy chẳng khác nhau là bao về khả năng. Họ chỉ khác nhau một bậc cửa.
+Ở miền đông Ấn Độ, chính Banerjee và Duflo theo dõi một chương trình tương tự suốt mười năm. Đến cuối, thu nhập của những người được nhận vẫn cao hơn khoảng ba mươi phần trăm. Và họ không lười đi. Họ còn làm nhiều hơn một chút.
+Nhưng ta hãy cẩn thận, như Deaton vẫn nhắc. Đó là một chương trình, ở một vùng, của những tổ chức làm việc rất tốt. Cũng có những nơi khác, nơi tác dụng phai dần theo năm tháng. Cái ngưỡng ở Bangladesh, chưa chắc có mặt ở mọi nơi.
+Dù vậy, nó cho ta một hình ảnh để giữ lại. Có khi, người đang ngồi bên vệ đường không thiếu ý chí. Người ấy chỉ thiếu đúng một bậc thang.
+#
+Bây giờ, ta kê chiếc bàn ra, như đã hứa.
+Nhưng trước khi mời họ ngồi, tôi phải kể cho bạn một điều. Chiếc bàn ấy đã có thật.
+Đầu những năm hai nghìn, ở Udaipur, vùng quê có những trạm y tế khóa cửa, có một nhóm nghiên cứu đi từng làng, hỏi người dân về sức khỏe, và gõ cửa từng trạm xá. Bài báo về cuộc khảo sát ấy in năm 2004. Dưới nhan đề là ba cái tên. Abhijit Banerjee. Angus Deaton. Và Esther Duflo.
+Phải, chính là họ. Con số trạm xá đóng cửa hơn một nửa thời gian, mà ta nghe lúc nãy, là do cả ba cùng tìm ra.
+Và người được mời đến để bình luận về bài ấy, có tên là Lant Pritchett.
+Vậy họ đồng ý với nhau những gì? Khá nhiều.
+Họ đồng ý rằng, người nghèo không ngốc. Deaton đã dành mấy chục năm để cho thấy, các gia đình nghèo chi tiêu có lý lẽ. Họ đồng ý rằng, phải đi đến tận nơi, phải đếm cho cẩn thận, và phải nghi ngờ những lời hứa quá to. Họ đồng ý rằng, một thí nghiệm lẻ loi thì không đủ để dựng nên một chính sách. Và rằng, một kết quả không có lời giải thích, thì chỉ mới là một nửa của hiểu biết.
+Còn những gì họ vẫn khác nhau, thì theo tôi, có thể chia làm hai loại.
+Loại thứ nhất là về bằng chứng. Khi có hai nghiên cứu nói ngược nhau, một cái có bốc thăm, một cái không, ta tin bên nào trước? Banerjee nghiêng về bên có bốc thăm. Deaton thì bảo, hãy mở cả hai ra mà đọc đã. Đây là chuyện mà thời gian, và thêm dữ liệu, có thể giúp họ xích lại gần nhau.
+Loại thứ hai thì khó hơn. Đó là về giá trị. Nếu có một việc nhỏ, chắc chắn cứu được vài đứa trẻ ngay hôm nay, nhưng do người ngoài đến làm, thì có nên làm không? Duflo sẽ nói, có, và hãy làm cho thật khéo. Bà ví nhà kinh tế với người thợ sửa ống nước. Còn Deaton thì lo rằng, một đất nước mà ống nước cứ phải nhờ người lạ đến sửa, sẽ chẳng bao giờ có thợ của riêng mình.
+Câu này, thì không dữ liệu nào phân xử được. Nó nằm ở chỗ, bạn tin vào điều gì hơn. Vào sự khẩn cấp của hôm nay, hay vào quyền tự quyết của ngày mai.
+#
+Ta hãy quay lại ngôi làng ở Maroc. Trời đã tối. Trong căn nhà nhỏ, chiếc ti vi đang sáng.
+Ta có thể hình dung cả nhà ngồi quanh nó. Có thể đang có một trận bóng. Có thể là một bộ phim cũ. Bọn trẻ cười. Người cha, ban ngày đi tìm việc mà không có, bây giờ được ngồi cạnh con, và quên đi một lúc.
+Ông có chọn sai không?
+Người thứ nhất sẽ nói với bạn, có lẽ là không. Hãy hỏi ông thiếu điều gì, rồi thử từng cách một, xem cách nào giúp được.
+Người thứ hai sẽ nói với bạn, hãy khoan đã. Trước khi hỏi ông chọn đúng hay sai, hãy hỏi xem mình là ai, mà được quyền chấm điểm.
+Cả hai câu ấy, tôi nghĩ, đều đáng mang theo vào giấc ngủ.
+Tôi cũng muốn nói thật với bạn một điều. Câu chuyện về chiếc ti vi hay đến mức ta dễ quên rằng, nó chỉ là một người. Trong cuộc khảo sát ở Udaipur, không một gia đình nghèo nhất nào có ti vi cả. Một câu chuyện hay thì mở được cửa. Nhưng nó không phải là cả ngôi nhà. Điều này, chắc cả hai người họ đều gật đầu.
+Trước khi về, tôi xin để lại cho bạn ba câu hỏi.
+Lần gần nhất bạn thầm trách ai đó tiêu tiền dại, bạn có biết họ đang sống trong hoàn cảnh nào không?
+Trong đời bạn, có quyết định đúng đắn nào, mà thật ra là người khác đã xếp sẵn cho bạn?
+Và nếu được giúp một người, bạn muốn đưa cho họ thứ mình tin là tốt, hay đưa cho họ quyền được chọn, kể cả khi họ chọn một chiếc ti vi?
+Tôi không trả lời hộ bạn được. Những nhà khoa học lớn đã cùng nhìn một vùng quê, cùng những trạm xá khóa cửa, rồi rời đi với hai nỗi lo khác nhau. Có lẽ ta cần cả hai nỗi lo ấy. Một nỗi lo để ta không ngồi yên. Một nỗi lo để ta không quá tin vào mình.
+Còn bây giờ, đêm đã khuya. Chiếc ti vi trong ngôi làng xa cũng đến lúc tắt. Căn phòng tối lại. Ngoài kia, trời sa mạc đầy sao, và những vì sao ấy thì chẳng bán cho ai, cũng chẳng phân biệt ai giàu ai nghèo.
+Bạn đã làm đủ cho một ngày rồi. Những quyết định còn lại, cứ để đến mai.
+Cảm ơn bạn đã lắng nghe. Chúc bạn ngủ ngon.
