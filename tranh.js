@@ -563,5 +563,55 @@ function can() {
 <g transform="translate(108 377)"><path d="M-20 0v-34h30V0M-24-34h38" stroke="#a8672f" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(166 377)"><path d="M-20 0v-34h30V0M-24-34h38" stroke="#a8672f" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(224 377)"><path d="M-20 0v-34h30V0M-24-34h38" stroke="#a8672f" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
 <g transform="translate(306 377)"><path d="M-34 0h68M-24 0V-28M24 0V-28" stroke="#a8672f" stroke-width="7" stroke-linecap="round"/><path d="M-30-28h60" stroke="#a8672f" stroke-width="8" stroke-linecap="round"/><path d="M-18-32q-2-13 16-13 14 0 18 13z" fill="#ff8a3c"/><circle cx="-14" cy="-38" r="8" fill="#ffa55c"/><path d="M-21-42l0-9 7 5zM-13-45l6-7 1 9z" fill="#ffa55c"/><path d="M16-34q12 0 10 14" stroke="#ff8a3c" stroke-width="4.500" fill="none" stroke-linecap="round"/></g>`;
 }
-return { cay: cay(), nha: nha(), xu: xu(), toan: toan(), tau: tau(), sach: sach(), gio: gio(), lang: lang(), ngheo: ngheo(), luat: luat(), vuon: vuon(), hang: hang(), cho: cho(), don: don(), luong: luong(), nen: nen(), voi: voi(), hoc: hoc(), ruong: ruong(), mam: mam(), ao: ao(), get ghep() { return ghep() }, hien: hien(), get can() { return can() }, bia: bia() };
+function soi() {
+  const r = may(1313);
+  const x = i => 92 + i * 11.2, y = i => 84 + 168 * (1 - Math.exp(-i / 7.5));
+  const day = k => { let d = `M${n1(x(0) + k * .5)} ${n1(y(0) - k)}`; for (let i = 1; i <= 21; i++) d += `L${n1(x(i) + k * .35)} ${n1(y(i) - k * .9 + Math.sin(i * .9 + k) * 1.4)}`; return d };
+  const hanh = lap(26, () => { const a = r(0, 6.28), t = Math.sqrt(r(.02, 1)); return `<g transform="translate(${n1(200 + Math.cos(a) * 128 * t)} ${n1(300 + Math.sin(a) * 26 * t)}) rotate(${n1(r(0, 180))})"><ellipse rx="7" ry="3.600" fill="none" stroke="${r(0, 1) > .5 ? '#3fae5a' : '#9be07a'}" stroke-width="3"/></g>` });
+  return `<g fill="#ffe2a8">${lap(46, () => `<circle cx="${n1(r(-880, 1280))}" cy="${n1(r(-440, 90))}" r="${n1(r(.9, 2.4))}" opacity="${n1(r(.3, .9))}"/>`)}</g>
+<g><path d="M-900 330H1300V460H-900Z" fill="#5b1420"/><path d="M-900 330H1300" stroke="#ff9d3c" stroke-width="5"/><path d="M-900 366H1300M-900 408H1300" stroke="#7a2230" stroke-width="3"/></g>
+<circle cx="200" cy="200" r="190" fill="#ffb347" opacity=".13"/><circle cx="200" cy="200" r="148" fill="#ffb347" opacity=".12"/>
+<g stroke="#fff1d6" stroke-width="9" fill="none" stroke-linecap="round" opacity=".32"><path class="hoi" d="M150 258q-22-26 0-52t0-50"/><path class="hoi" d="M262 250q-20-24 0-48t0-46"/><path class="hoi" d="M206 232q-20-24 0-46"/></g>
+<ellipse cx="200" cy="396" rx="190" ry="17" fill="#3a0b14"/>
+<path d="M34 300q4 92 118 98h96q114-6 118-98z" fill="#fff6e4"/><path d="M42 318q12 66 90 74h136q78-8 90-74-158 44-316 0z" fill="#2b4fc4"/><path d="M52 336q148 38 296 0" stroke="#fff6e4" stroke-width="4" fill="none" stroke-dasharray="14 9"/><path d="M146 398h108v11H146z" fill="#2b4fc4"/>
+<ellipse cx="200" cy="300" rx="166" ry="40" fill="#fff6e4"/><ellipse cx="200" cy="301" rx="151" ry="32" fill="#e08a2c"/><ellipse cx="200" cy="303" rx="143" ry="27" fill="#f2a63f"/>
+<g fill="none" stroke="#fff6e4" stroke-width="5" stroke-linecap="round"><path d="M96 308q40-20 84 0t92-4"/><path d="M116 318q44-16 80 0t88-6"/><path d="M130 294q40-12 76 2t84-6"/></g>
+<g><path d="M92 296q20-20 52-10 6 14-16 22-26 6-36-12z" fill="#a34a34"/><path d="M99 296q18-12 40-6" stroke="#e8a58c" stroke-width="3" fill="none"/><path d="M252 314q22-16 50-4 2 14-20 16-22 2-30-12z" fill="#a34a34"/><path d="M260 314q18-8 34-2" stroke="#e8a58c" stroke-width="3" fill="none"/></g>
+${hanh}
+<g><path d="M292 292q18 2 22-10-12-8-22 10z" fill="#3fae5a"/><path d="M296 296q20 10 30-4-16-10-30 4z" fill="#2f8f4a"/><circle cx="118" cy="286" r="6" fill="#e5262f"/><circle cx="118" cy="286" r="2.500" fill="#ffd98a"/><circle cx="240" cy="290" r="6" fill="#e5262f"/><circle cx="240" cy="290" r="2.500" fill="#ffd98a"/></g>
+<g stroke-linecap="round"><path d="M76 304V54" stroke="#2b0a10" stroke-width="15"/><path d="M76 304V54" stroke="#c9502f" stroke-width="10"/><path d="M76 88V54" stroke="#ffd02e" stroke-width="10"/><path d="M52 268H362" stroke="#2b0a10" stroke-width="15"/><path d="M52 268H362" stroke="#c9502f" stroke-width="10"/><path d="M328 268H362" stroke="#ffd02e" stroke-width="10"/></g>
+<path d="M76 34l-13 20h26zM386 268l-22-13v26z" fill="#ffd02e"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="${day(6)}" stroke="#2b0a10" stroke-width="30"/>${[14, 7, 0, -7].map((k, j) => `<path d="${day(k)}" stroke="${['#fffaf0', '#f3e2c0', '#fffaf0', '#ead4a8'][j]}" stroke-width="6.500"/>`).join('')}</g>
+<g><path d="M76 164H${n1(x(5))}V268" stroke="#ffd02e" stroke-width="4" stroke-dasharray="3 9" stroke-linecap="round" fill="none"/><circle cx="${n1(x(5))}" cy="${n1(y(5) - 3)}" r="13" fill="#e5262f" stroke="#fff6e4" stroke-width="5"/></g>
+<g transform="translate(292 96) rotate(14)"><path d="M-52-40H52V40H-52z" fill="#2b0a10" opacity=".35" transform="translate(6 7)"/><path d="M-52-40H52V40H-52z" fill="#fff6e4"/><path d="M-52-40H-34V40H-52z" fill="#ff9d3c"/><g fill="#5b1420"><circle cx="-43" cy="-24" r="3.500"/><circle cx="-43" cy="0" r="3.500"/><circle cx="-43" cy="24" r="3.500"/></g><g stroke="#2b4fc4" stroke-width="4.500" stroke-linecap="round"><path d="M-22-22v14M-15-22v14M-8-22v14M-1-22v14M-25-10L2-20M14-22v14M21-22v14"/><path d="M-22 4v14M-15 4v14M-8 4v14M-1 4v14M-25 16L2 6"/></g><path d="M-22 30H36" stroke="#e5262f" stroke-width="4" stroke-linecap="round"/></g>
+<g transform="translate(-196 330)"><path d="M-74 0v-70q0-10 10-10H64q10 0 10 10V0z" fill="#a9b3bd"/><path d="M-74-58H74" stroke="#7d8791" stroke-width="5"/><ellipse cy="-80" rx="74" ry="13" fill="#d9e0e6"/><ellipse cy="-80" rx="62" ry="9" fill="#f2a63f"/><path d="M30-84L88-156" stroke="#7d8791" stroke-width="9" stroke-linecap="round"/><path d="M-82-40h-14v18h14M82-40h14v18H82" stroke="#7d8791" stroke-width="7" fill="none"/><g stroke="#fff1d6" stroke-width="9" fill="none" stroke-linecap="round" opacity=".35"><path class="hoi" d="M-26-98q-20-24 0-48t0-46"/><path class="hoi" d="M10-98q-20-24 0-48t0-46"/></g></g>
+<g transform="translate(560 330)"><path d="M-44 0l8-58h72l8 58z" fill="#2b4fc4"/><path d="M-30-58l-10-54M-10-58l-4-66M12-58l4-62M28-58l14-48" stroke="#ffd98a" stroke-width="7" stroke-linecap="round"/><path d="M-39-30h78" stroke="#fff6e4" stroke-width="5"/><path d="M80 0v-44h40V0z" fill="#e5262f"/><path d="M90-44v-16h20v16z" fill="#fff6e4"/></g>`;
+}
+let soMa = 0;
+function ma() {
+  const K = 'ma' + ++soMa, r = may(78);
+  const tot = `<path d="M-13 0q1-9 7-12-3-14-3-18a9.500 9.500 0 1 1 18 0q0 4-3 18 6 3 7 12z"/>`;
+  const xe = `<path d="M-14 0v-9h4l2-20h-5v-14h6v6h4v-6h6v6h4v-6h6v14H8l2 20h4v9z"/>`;
+  const tg = `<path d="M-14 0q1-9 6-11 0-14-4-20 4-14 12-20 8 6 12 20-4 6-4 20 5 2 6 11z"/><circle cy="-54" r="4"/>`;
+  const h = [xe, tg, tot, tot];
+  const O = 44;
+  let o = '';
+  for (let i = 0; i < 4; i++) for (let j = 0; j < 8; j++) if ((i + j) % 2) o += `<rect x="${24 + i * O}" y="${20 + j * O}" width="${O}" height="${O}" fill="#0d7c78"/>`;
+  let q = '';
+  [[46, 104, 0], [46, 148, 2], [90, 148, 2], [46, 192, 1], [90, 104, 1]].forEach(([x, y, k]) => q += `<g transform="translate(${x} ${y}) scale(.72)" fill="#fff6e4" stroke="#0a3b3b" stroke-width="3">${h[k]}</g>`);
+  let l = '';
+  [[282, 66, 34, 0], [336, 96, -62, 1], [322, 152, 118, 2], [352, 196, 20, 3], [262, 112, 200, 2], [344, 250, -140, 0], [300, 214, 70, 1]].forEach(([x, y, g, k], n) => l += `<g transform="translate(${x} ${y}) rotate(${g}) translate(0 20) scale(.8)" fill="${n % 2 ? '#ffd02e' : '#ff7a59'}" stroke="#2a1046" stroke-width="3">${h[k]}</g>`);
+  return `<defs><clipPath id="${K}"><circle cx="200" cy="186" r="172"/></clipPath></defs><circle cx="200" cy="186" r="182" fill="#fff6e4"/><g clip-path="url(#${K})">
+<path d="M20 0H200V372H20z" fill="#13a39b"/>${o}<path d="M200 0H380V372H200z" fill="#4a1d7a"/>
+${lap(13, () => `<rect x="-20" y="-20" width="40" height="40" transform="translate(${n1(r(214, 372))} ${n1(r(20, 330))}) rotate(${n1(r(0, 90))})" fill="#6a35a3"/>`)}${q}${l}
+<path d="M0 302H400V380H0z" fill="#1b1433"/></g>
+<g><path d="M108 318q-2-30 28-38h128q30 8 28 38z" fill="#1b1433"/><path d="M118 312q2-20 24-25h116q22 5 24 25z" fill="#ffc83a"/><path d="M130 299h140" stroke="#d7263d" stroke-width="7" stroke-linecap="round"/>
+<path d="M138 284q0-44 34-78-30 12-52 24-18 8-28-10-6-14 6-28 22-26 34-66 4-22 22-36l-4-36 34 22q70 2 92 72 18 64-4 136z" fill="#1b1433" stroke="#1b1433" stroke-width="12" stroke-linejoin="round"/>
+<path d="M138 284q0-44 34-78-30 12-52 24-18 8-28-10-6-14 6-28 22-26 34-66 4-22 22-36l-4-36 34 22q70 2 92 72 18 64-4 136z" fill="#fff6e4"/>
+<path d="M206 77q58 14 72 78 12 62-6 129h-30q16-70-2-122-14-46-50-70z" fill="#d7263d"/><g stroke="#1b1433" stroke-width="4" stroke-linecap="round" fill="none"><path d="M236 98q-10 2-18 10M256 124q-12 0-22 8M268 154q-14-2-24 5M274 188q-14-4-26 2M274 222q-13-4-26 1M270 254q-12-3-23 1"/></g>
+<path d="M101 211q6 4 11 0" stroke="#1b1433" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M118 226q18-12 32-15" stroke="#e3cfa6" stroke-width="6" fill="none" stroke-linecap="round"/>
+<g transform="translate(166 136)"><circle r="31" fill="#1b1433"/><circle r="25" fill="#ffc83a"/><circle r="19" fill="#fff6e4"/><g stroke="#1b1433" stroke-width="3" stroke-linecap="round"><path d="M0-17v4M0 17v-4M-17 0h4M17 0h-4"/></g><g><path d="M-5 3L11-13 5 5z" fill="#d7263d"/><path d="M5 5L-11 13-5 3z" fill="#27478f"/><animateTransform attributeName="transform" type="rotate" values="-14;18;-6;10;-14" dur="7s" repeatCount="indefinite"/></g><circle r="3.500" fill="#1b1433"/></g></g>
+<path d="M-900 378H1300V460H-900Z" fill="#e3cfa6"/><path d="M-900 378H1300" stroke="#1b1433" stroke-width="5"/>`;
+}
+return { cay: cay(), nha: nha(), xu: xu(), toan: toan(), tau: tau(), sach: sach(), gio: gio(), lang: lang(), ngheo: ngheo(), luat: luat(), vuon: vuon(), hang: hang(), cho: cho(), don: don(), luong: luong(), nen: nen(), voi: voi(), hoc: hoc(), ruong: ruong(), mam: mam(), ao: ao(), get ghep() { return ghep() }, hien: hien(), get can() { return can() }, soi: soi(), get ma() { return ma() }, bia: bia() };
 })();
