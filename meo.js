@@ -12,7 +12,7 @@ const dau = g => `${[-1, 1].map(k => `<g transform="scale(${k} 1)"><g class="van
 <path d="M-31 11l-17-3M-31 16l-17 2M31 11l17-3M31 16l17 2" stroke="${K}" stroke-width="1.300" stroke-linecap="round" opacity=".85"/>
 <g class="matmo">${[-17, 17].map(x => `<ellipse cx="${x}" cy="2" rx="8.600" ry="10" fill="${D}"/><path d="M${x - 6.800} 5a7 7 0 0 0 13.600 0q-6.800 4-13.600 0z" fill="#8a5a2c"/><circle cx="${x - 2.600}" cy="-2.400" r="3.300" fill="#fff"/><circle cx="${x + 3.200}" cy="4" r="1.600" fill="#fff"/>`).join('')}</g>
 <path class="matnham" d="M-25 2q8 8 16 0M9 2q8 8 16 0M-26 3l-3-2M26 3l3-2" fill="none" stroke="${D}" stroke-width="2.800" stroke-linecap="round"/>
-<path d="M-4 12.500Q0 10.500 4 12.500Q3 17 0 17.500Q-3 17-4 12.500z" fill="#d96f74"/><path d="M0 17.500v2q-3.500 5-8 1.500M0 19.500q3.500 5 8 1.500" fill="none" stroke="${D}" stroke-width="2" stroke-linecap="round"/>${tainghe}`;
+<path d="M-4 12.500Q0 10.500 4 12.500Q3 17 0 17.500Q-3 17-4 12.500z" fill="#d96f74"/><path d="M0 17.500v2q-3.500 5-8 1.500M0 19.500q3.500 5 8 1.500" fill="none" stroke="${D}" stroke-width="2" stroke-linecap="round"/><g class="ngap"><ellipse cy="23" rx="6.500" ry="8" fill="#7d2f3a"/><ellipse cy="27" rx="4.200" ry="3.500" fill="#f08a8a"/></g>${tainghe}`;
 const vong = (d, x, y) => `<path d="${d}" fill="none" stroke="${X}" stroke-width="6" stroke-linecap="round"/><circle cx="${x}" cy="${y}" r="6.500" fill="${T}"/><path d="M${x + 1.500} ${y - 3.800}a4 4 0 1 0 2.300 5.600a3.300 3.300 0 0 1-2.300-5.600z" fill="#fffaf0"/>`;
 const ban = (x, y, r = 11) => `<ellipse cx="${x}" cy="${y}" rx="${r}" ry="6" fill="${K}"/><path d="M${x - 3.500} ${y + 1}v3.500M${x + 3.500} ${y + 1}v3.500" stroke="#dcb893" stroke-width="1.600" stroke-linecap="round"/>`;
 const chan = (c, x, mau) => `<g class="${c}"><path d="M${x} 90V108" stroke="${mau}" stroke-width="12" stroke-linecap="round"/><ellipse cx="${x + 2}" cy="111" rx="8.500" ry="5.500" fill="${K}"/></g>`;
@@ -32,10 +32,10 @@ ${vong('M78 73Q92 86 108 74', 94, 84)}<g transform="translate(94 47) scale(.88)"
 const css = document.createElement('style');
 css.textContent = `
 .meo{animation:none}.meo svg{width:100%;height:auto;overflow:visible}.meo .tay,.meo .duoi2,.meo .matmo,.meo .dau,.meo .tho,.meo .vanhtai,.meo .tim path,.meo .zz path{transform-box:fill-box}
-.meo .ngoi,.meo .di,.meo .ngu,.meo .tay,.meo .tainghe,.meo .matnham,.meo .tim{display:none}
-.meo[data-the=ngoi] .ngoi,.meo[data-the=chao] .ngoi,.meo[data-the=nghe] .ngoi,.meo[data-the=vuot] .ngoi,.meo[data-the=di] .di,.meo[data-the=ngu] .ngu{display:inline}
+.meo .ngoi,.meo .di,.meo .ngu,.meo .tay,.meo .tainghe,.meo .matnham,.meo .tim,.meo .ngap{display:none}
+.meo[data-the=ngoi] .ngoi,.meo[data-the=chao] .ngoi,.meo[data-the=nghe] .ngoi,.meo[data-the=vuot] .ngoi,.meo[data-the=ngap] .ngoi,.meo[data-the=ngap] .ngap,.meo[data-the=di] .di,.meo[data-the=ngu] .ngu{display:inline}
 .meo[data-the=chao] .tay{display:inline}.meo.phat .tainghe,.meo .ngu .matnham,.meo[data-the=vuot] .tim{display:inline}.meo .ngu .matmo{display:none}
-.meo[data-the=nghe] .matnham,.meo[data-the=vuot] .matnham{display:inline}.meo[data-the=nghe] .matmo,.meo[data-the=vuot] .matmo{display:none}
+.meo[data-the=nghe] .matnham,.meo[data-the=vuot] .matnham,.meo[data-the=ngap] .matnham{display:inline}.meo[data-the=nghe] .matmo,.meo[data-the=vuot] .matmo,.meo[data-the=ngap] .matmo{display:none}
 .meo .tay{transform-origin:10% 90%;animation:meovay .5s ease-in-out infinite alternate}
 .meo .duoi{transform-box:view-box;transform-origin:86px 108px;animation:meoduoi 2.6s ease-in-out infinite alternate}
 .meo .duoi2{transform-origin:80% 100%;animation:meoduoi .7s ease-in-out infinite alternate}
@@ -45,6 +45,10 @@ css.textContent = `
 .meo .tho{transform-origin:50% 100%;animation:meotho 3.6s ease-in-out infinite alternate}
 .meo .zz path{animation:meoz 3.6s ease-in-out infinite}.meo .zz path+path{animation-delay:.7s}
 .meo .vanhtai{transform-origin:50% 100%;animation:meotai 5.2s infinite}.meo .tim path{animation:meotim 1.3s ease-out infinite}.meo .tim path+path{animation-delay:.25s}.meo .tim path:last-child{animation-delay:.5s}
+.meo .matmo{transition:translate .15s}.meo .ngap{transform-box:fill-box;transform-origin:50% 0;animation:meongap 1.8s ease-in-out both}.meo[data-the=ngap] .ngoi .dau{transform-origin:50% 90%;animation:meongua 1.8s ease-in-out both}
+.meo .than{transform-origin:50% 100%}#meo[data-the=di] .than{animation:meonhun .26s ease-in-out infinite alternate}#meo[data-the=vuot] .than{animation:meonhay .55s cubic-bezier(.3,.7,.4,1) 2}#meo[data-the=chao] .than{animation:meonhay .6s cubic-bezier(.3,.7,.4,1) 1}
+@keyframes meongap{0%,100%{transform:scale(.2)}35%,75%{transform:none}}@keyframes meongua{0%,100%{transform:none}35%,75%{transform:rotate(-7deg) translateY(-2px)}}
+@keyframes meonhun{to{transform:translateY(-3px)}}@keyframes meonhay{0%,100%{transform:none}18%{transform:scale(1.08,.9)}55%{transform:translateY(-16px) scale(.96,1.05)}85%{transform:scale(1.05,.95)}}
 @keyframes meotai{0%,90%,100%{transform:none}93%{transform:rotate(-9deg)}96%{transform:rotate(4deg)}}@keyframes meotim{0%{opacity:0;transform:translateY(8px) scale(.6)}35%{opacity:1}100%{opacity:0;transform:translateY(-10px) scale(1.1)}}
 @keyframes meovay{from{transform:rotate(-14deg)}to{transform:rotate(16deg)}}@keyframes meoduoi{from{transform:rotate(-5deg)}to{transform:rotate(7deg)}}
 @keyframes meochop{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}@keyframes meolac{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}
@@ -99,6 +103,17 @@ addEventListener('hashchange', () => { if (daChao || tapDangXem() >= 0) toi(cho(
 a.addEventListener('play', () => { phatTu = Date.now(); toi(cho(), () => noi('Mình nghe cùng bạn.', 2400)) });
 a.addEventListener('pause', () => { if (!dangDi) dat('ngoi') });
 let kich = 0; addEventListener('resize', () => { clearTimeout(kich); kich = setTimeout(() => toi(cho()), 300) });
+// Lúc rảnh: ngáp, vẫy tay hoặc đi dạo vài bước rồi về chỗ.
+function ranh() {
+  setTimeout(ranh, 7000 + Math.random() * 7000);
+  if (!daChao || !a.paused || dangDi || document.hidden || m.dataset.the !== 'ngoi') return;
+  const k = Math.random(), xongRanh = t => tamThe = setTimeout(() => dat(nghi()), t);
+  if (k < .35) { dat('ngap'); xongRanh(1800) } else if (k < .5) { dat('chao'); xongRanh(1800) }
+  else toi(Math.min(innerWidth - m.offsetWidth - 8, Math.max(8, x + (Math.random() < .5 ? -1 : 1) * (70 + Math.random() * 60))), () => tamThe = setTimeout(() => { if (a.paused) toi(cho()) }, 2500));
+}
+ranh();
+// Mắt nhìn theo ngón tay hoặc con trỏ.
+let nhin = 0; addEventListener('pointermove', e => { if (nhin) return; nhin = requestAnimationFrame(() => { nhin = 0; const b = m.getBoundingClientRect(), u = e.clientX - b.x - b.width / 2, v = e.clientY - b.y - 30, d = Math.hypot(u, v) || 1; for (const g of m.querySelectorAll('.matmo')) g.style.translate = `${(m.classList.contains('trai') && m.dataset.the === 'di' ? -u : u) / d * 2.6}px ${v / d * 2.2}px` }) }, { passive: true });
 setInterval(() => { if (a.paused || dangDi || document.hidden || ['chao', 'vuot'].includes(m.dataset.the)) return; const d = cho(); Math.abs(d - x) > 40 ? toi(d) : dat(nghi()) }, 5000);
 const CAU = ['Meo.', 'Gừ gừ.', 'Meo, gãi thêm chút nữa.', 'Gừ gừ, dễ chịu quá.']; let lan = 0;
 m.onclick = () => { if (dangDi) return; clearTimeout(tamThe); if (m.dataset.the === 'ngu') phatTu = Date.now(); dat('vuot'); noi(CAU[lan++ % CAU.length], 2200); tamThe = setTimeout(() => dat(nghi()), 2400) };
