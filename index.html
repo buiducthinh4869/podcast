@@ -478,7 +478,17 @@ a.onplay = () => { baoLoi(''); nutPhat() }; a.onpause = () => { luu(); nutPhat()
 addEventListener('pagehide', luu); document.addEventListener('visibilitychange', () => { if (document.hidden) luu() });
 const mang = () => { if ($('mang')) $('mang').hidden = navigator.onLine }; addEventListener('online', mang); addEventListener('offline', mang);
 if ('mediaSession' in navigator) for (const [k, f] of [['play', choi], ['pause', () => a.pause()], ['seekbackward', LENH.lui], ['seekforward', LENH.toi], ['previoustrack', LENH.truoc], ['nexttrack', LENH.sau], ['seekto', d => nhay(d.seekTime)]]) try { navigator.mediaSession.setActionHandler(k, f) } catch {}
-if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+// App cài trên điện thoại thường được đánh thức chứ không tải lại, nên mỗi lần mở lên phải tự hỏi bản mới.
+// Chỉ tải lại khi không đang nghe, không đang tải tập. Nếu đang bận thì đợi tới lần mở sau.
+if ('serviceWorker' in navigator) {
+  const sw = navigator.serviceWorker; let coCu = !!sw.controller, coMoi = false, moLuc = Date.now();
+  const doiBan = () => { if (coMoi && a.paused && !Object.keys(dangTai).length) { luu(); location.reload() } };
+  sw.addEventListener('controllerchange', () => { if (!coCu) { coCu = true; return } coMoi = true; if (Date.now() - moLuc < 20000) doiBan() });
+  const hoi = () => { moLuc = Date.now(); if (coMoi) return doiBan(); sw.getRegistration().then(r => r?.update()).catch(() => {}) };
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) hoi() });
+  addEventListener('pageshow', e => { if (e.persisted) hoi() });
+  sw.register('sw.js').catch(() => {});
+}
 
 nay = null; di();
 (async () => {
