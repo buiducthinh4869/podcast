@@ -1,0 +1,165 @@
+Chào bạn. Đây là tập tám, mùa hai, trong loạt chuyện về những điều ta từng tin.
+Đêm nay, thư viện có thêm một tấm bảng đen. Nó cao gần chạm trần, và vẫn chỉ là một tấm bảng tưởng tượng, như mọi thứ khác ở đây. Trên bảng có những hàng ký hiệu bằng phấn trắng, viết rất đều. Nhưng ở góc dưới, bên phải, có một khoảng trống. Ai đó đã viết ở đấy, rồi phấn bị xóa mất. Chỉ còn một vệt mờ.
+Ông thủ thư không lau vệt ấy. Ông chỉ đặt bên cạnh tấm bảng một chiếc va li nhỏ.
+Câu chuyện đêm nay là về một giấc mơ rất đẹp. Người ta mơ rằng, sẽ có ngày viết được cả nền kinh tế ra bằng toán. Khi ấy, thay vì to tiếng với nhau, ta chỉ cần cầm phấn lên, và tính.
+Giấc mơ ấy mất tám mươi năm mới thành. Và khi nó thành, những người làm nên nó lại là những người hiểu rõ nhất rằng nó còn thiếu gì.
+Ở giữa chuyện, có một bài giải bị mất. Và có một người đã mang theo mình gần hết những gì còn lại, trong một chiếc va li.
+Bạn đừng lo, tôi sẽ không đọc công thức nào đâu. Bạn cứ nhắm mắt lại. Tấm bảng ở xa lắm.
+#
+Ở đêm thứ năm, ta có gặp thoáng qua một người tên là Léon Walras. Tôi đã hẹn sẽ kể tiếp. Đêm nay, xin giữ lời.
+Đời ông bắt đầu bằng những cánh cửa đóng. Ông thi hai lần vào trường bách khoa danh giá nhất nước Pháp, trượt cả hai. Ông vào trường mỏ, rồi cũng không tốt nghiệp. Ông đi làm cho hãng đường sắt. Ông điều hành một ngân hàng nhỏ, và ngân hàng phá sản.
+Mãi rồi, một trường đại học mới mở ở Lausanne, nước Thụy Sĩ, trao cho ông ghế giáo sư kinh tế, dù ông không có tấm bằng nào về môn ấy.
+Con người ấy ôm một ý tưởng, thừa hưởng một phần từ cha mình. Rằng kinh tế học có thể trở thành một môn khoa học chặt chẽ, như môn cơ học của các vì sao.
+Ông thấy gì mà mơ như thế?
+Bạn thử nghĩ đến một cái chợ nhỏ, chỉ có ba hàng. Hàng gạo, hàng cá, và hàng củi. Tôi vừa bịa ra nó thôi.
+Hôm nay cá lên giá. Bác bán gạo thấy cá đắt, bèn ăn ít cá đi, và nấu thêm cơm. Nấu thêm cơm thì tốn thêm củi. Thế là củi lên giá. Chị bán củi có thêm tiền, chị lại mua cá. Và cá thì lại lên.
+Vậy giá cá bao nhiêu là đúng? Bạn không trả lời được, nếu chưa biết giá củi. Mà muốn biết giá củi, thì phải biết giá gạo. Mà giá gạo thì lại phụ thuộc vào cá.
+Đa số các nhà kinh tế thời ấy giải quyết bằng cách tạm che bớt đi. Ta coi như giá củi đứng yên, rồi tính giá cá. Đó là cách của ông Marshall, mà ta đã nghe. Khôn ngoan, và rất tiện.
+Ông Walras không chịu che. Ông muốn nhìn cả chợ cùng một lúc. Mỗi hàng, ông viết một phương trình. Rồi ông hỏi. Có hay không một bộ giá, sao cho cả gạo, cả cá, cả củi, đều vừa khớp? Không ai ế, và không ai phải về tay không.
+Đó là câu hỏi của cả đêm nay. Nó nghe hiền lắm. Vậy mà những bộ óc rất giỏi đã mất gần một thế kỷ với nó.
+#
+Ông Walras trả lời câu hỏi ấy bằng cách đếm.
+Ông đếm xem mình có bao nhiêu ẩn số, tức là bao nhiêu cái giá chưa biết. Rồi ông đếm xem mình có bao nhiêu phương trình. Hai con số bằng nhau. Vậy là giải được.
+Suốt hơn nửa thế kỷ, đó gần như là lý do duy nhất mà người ta có, để tin rằng cả cái chợ có thể cùng khớp.
+Nghe thì xuôi. Hồi đi học, thầy cô cũng dạy ta thế. Hai ẩn, hai phương trình, thì tìm ra.
+Nhưng có một cái bẫy. Bạn giải xong, và bài toán bảo rằng, giá củi là âm ba đồng. Tức là chị bán củi phải trả tiền cho người ta, để người ta chịu mang củi về. Trên giấy thì không sai. Ngoài chợ thì chẳng có nghĩa gì.
+Hoặc bạn giải xong, và thấy rằng chẳng có đáp số nào hết. Hai đường thẳng song song cũng là hai phương trình, hai ẩn. Mà chúng chẳng bao giờ gặp nhau.
+Nên đếm thì chưa đủ. Phải có ai chứng minh rằng, có một bộ giá như thế thật. Một bộ giá có nghĩa, không âm, dành cho cả chợ.
+Bạn có thể hỏi, chứng minh làm gì cho mệt. Sáng nào ra chợ, tôi chẳng thấy người ta mua bán đó thôi.
+Đúng. Chợ thì vẫn chạy. Câu hỏi không phải là chợ có chạy được không. Câu hỏi là, cái câu chuyện mà ta vẫn kể về chợ, có tự mâu thuẫn không. Người ta đã dựa vào câu chuyện ấy để khuyên chính phủ, để cãi nhau về thuế, về tự do buôn bán. Nếu chính câu chuyện ấy không thể đúng, dù chỉ ở trên giấy, thì ta nên biết sớm.
+#
+Cuối đời, ông Walras vẫn thấy mình đơn độc. Nhà kinh tế thì chê ông lắm toán. Nhà toán học thì ngờ rằng, lòng người không phải là thứ để đem ra tính.
+Năm 1901, ông gửi cuốn sách của mình cho một trong những nhà toán học lớn nhất thời ấy, ông Henri Poincaré. Kèm theo một lá thư, xin ý kiến.
+Và ông ấy trả lời.
+Lá thư trả lời rất tử tế. Nhưng giữa những lời tử tế, có một chỗ mà tôi nghĩ là đáng chép lại rồi dán lên góc bàn. Đại ý thế này.
+Trong môn cơ học, người ta hay bỏ qua ma sát, và coi như mọi vật đều trơn nhẵn vô cùng. Còn ông thì coi con người là ích kỷ vô cùng, và nhìn xa vô cùng. Điều thứ nhất, thì tạm chấp nhận được, như một bước gần đúng đầu tiên. Còn điều thứ hai, có lẽ cần phải dè dặt.
+Bạn để ý xem. Người ta thường chê kinh tế học vì nó coi con người là ích kỷ. Nhà toán học này thì không vội chê chỗ đó. Ông dừng lại ở chữ kia. Nhìn xa vô cùng. Một người biết hết ngày mai của mình.
+Đó là năm 1901. Toàn bộ những gì sẽ làm khổ kinh tế học trong một thế kỷ sau, đã nằm sẵn trong một câu, ở giữa một lá thư khen.
+Ông Walras có vui không? Có. Ông vui lắm. Về sau, ông xin phép được in lá thư ấy ra. Tôi không biết ông nghĩ gì về câu dè dặt kia. Nhưng tôi hiểu niềm vui của ông. Sau ngần ấy năm gõ cửa, có một người mở, và nói rằng, mời ông vào.
+Ông mất chín năm sau đó. Câu hỏi thì vẫn chưa ai trả lời.
+#
+Bây giờ, ta sang thành Vienna, đầu những năm ba mươi. Ở đó có một nhóm nhỏ, cứ đều đặn lại họp nhau để nói chuyện toán. Người đứng ra tổ chức là Karl Menger. Cha ông là một nhà kinh tế lừng danh, một trong ba người của cuộc cách mạng mà ta đã nghe ở đêm thứ năm.
+Trong nhóm có một chàng trai tên là Abraham Wald. Anh sinh ra ở một thành phố mà hồi đó thuộc nước Áo Hung, trong một gia đình Do Thái nghèo và sùng đạo. Anh giỏi đến mức ai cũng thấy. Nhưng ở nước Áo lúc ấy, một người Do Thái, lại là người nước ngoài, thì gần như không có hy vọng được nhận vào trường đại học.
+Ông Menger bèn tìm cho anh một việc. Có một ông chủ ngân hàng, tên là Karl Schlesinger, muốn học thêm toán. Ông chủ ngân hàng này có một niềm say mê khá lạ. Ban ngày ông lo chuyện tiền bạc. Buổi tối, ông nghĩ về những phương trình của ông Walras.
+Thế là hai người ngồi với nhau. Một người có tiền, có câu hỏi. Một người cần tiền, và có câu trả lời.
+Và chàng gia sư đã giải được. Tháng ba năm 1934, anh trình bày bài chứng minh đầu tiên. Với những điều kiện nhất định, có một bộ giá không âm, và chỉ có một, làm cho mọi thứ khớp với nhau. Mùa thu năm ấy, anh trình bày thêm một bài nữa.
+Vậy là sáu mươi năm sau cuốn sách của ông Walras, đã có người trả lời câu hỏi ấy.
+Lời đáp ấy được in bằng tiếng Đức, trong tập kỷ yếu của một nhóm nhỏ. Hầu như chẳng nhà kinh tế nào đọc.
+#
+Cuối năm 1935, anh Wald còn làm được một điều hay hơn. Anh chứng minh cho một cái chợ rộng rãi hơn, ở đó người ta mang hàng đến đổi cho nhau. Và lần này, anh dùng một công cụ rất đẹp, tên là định lý điểm bất động.
+Tôi hứa là không đọc công thức. Nhưng tôi muốn bạn thấy được cái đẹp ấy.
+Bạn có một tấm bản đồ của thành phố mình đang ở. Bạn vò nó lại, vò nhàu nát, nhưng đừng làm rách. Rồi bạn thả nó xuống đất, ở đâu cũng được, miễn là vẫn trong thành phố ấy.
+Định lý nói rằng, luôn có ít nhất một điểm trên tấm bản đồ, nằm đúng ngay phía trên cái chỗ mà nó vẽ. Vò kiểu gì cũng thế. Lúc nào cũng có một điểm về đúng nhà của mình.
+Chuyện ấy thì liên quan gì đến giá cá?
+Thế này. Bạn tưởng tượng mỗi bộ giá là một điểm trên bản đồ. Ở mỗi điểm, có một luật dời chỗ. Thứ gì thiếu thì nâng giá lên. Thứ gì thừa thì hạ giá xuống. Mỗi bộ giá cũ như vậy sẽ dẫn đến một bộ giá mới. Cả tấm bản đồ bị dời đi, bị vò lại.
+Nhưng định lý bảo rằng, phải có ít nhất một điểm đứng yên. Một bộ giá mà ở đó, chẳng có gì cần nâng, cũng chẳng có gì cần hạ. Nghĩa là không thiếu, không thừa.
+Bộ giá ấy chính là thứ mà ông Walras đã mơ.
+Bạn thấy nó đẹp ở đâu không? Bài chứng minh không hề nói bộ giá ấy là bao nhiêu. Nó cũng không chỉ đường đi đến đó. Nó chỉ nói rằng, có. Ở đâu đó, có.
+Đôi khi, trong đời, ta cũng chỉ cần nghe đến thế thôi.
+#
+Bài chứng minh ấy lẽ ra được in trong tập kỷ yếu số tám. Nhưng số ấy hết chỗ. Họ ghi rằng, bài sẽ ra trong thời gian ngắn nữa. Tức là số chín.
+Số chín không bao giờ có.
+Tháng ba năm 1938, quân đội của Hitler tiến vào nước Áo. Nhóm toán tan. Anh Wald mất việc ngay trong những ngày ấy. Ông Schlesinger, người chủ ngân hàng thích phương trình, không sống qua nổi tuần lễ đó.
+Có một lời mời, từ một viện nghiên cứu nhỏ ở nước Mỹ, tên là ủy ban Cowles. Anh Wald nhận lời. Cuối tháng sáu, anh lên một con tàu lớn, rời châu Âu.
+Trong va li có gì, không ai biết chắc. Có mang theo bản thảo ấy không, cũng không ai biết. Chỉ biết rằng, từ đó, không ai còn nhìn thấy nó nữa.
+Chiến tranh hết. Anh được tin về nhà. Trong chín người ruột thịt, có tám người đã bị giết ở trại Auschwitz. Trong đó có cha mẹ anh. Còn lại một người anh em trai, sau này sang được với anh.
+Tôi xin dừng một chút ở đây.
+Có những bài chứng minh bị mất. Và có những thứ mà so với chúng, thì một bài chứng minh không là gì cả.
+Ở nước Mỹ, ông Wald chuyển sang làm thống kê, và trở thành một người rất lớn của ngành ấy. Ông không tìm cách in lại bài cũ. Có một nhà kinh tế trẻ tìm đến hỏi ông về bài toán cái chợ. Ông chỉ nói, đại ý rằng, đó là một bài rất, rất khó.
+Người trẻ tuổi ấy là Kenneth Arrow. Về sau, ông vẫn chỉ ngờ ngợ rằng, bài bị mất kia đã đi đúng con đường mà chính ông sẽ đi.
+#
+Đầu những năm năm mươi, ở ủy ban Cowles, và quanh đó, có mấy người trẻ cùng quay lại với bài toán ấy.
+Ông Arrow là một người. Điều ông muốn biết là, khi người ta ca ngợi hệ thống giá cả, thì lời ca ngợi ấy đứng trên cái gì. Theo ông, trong lập luận còn một lỗ hổng, và ông muốn lấp nó lại.
+Người thứ hai là Gérard Debreu, từ nước Pháp sang. Ông xuất thân là dân toán. Với ông, điều đáng quý là sự chặt chẽ, và càng tổng quát thì càng hay.
+Tháng hai năm 1952, ông Debreu được xem một bản thảo của ông Arrow, và viết thư góp ý, rất tỉ mỉ. Ông Arrow nhận ra mình có một chỗ sai. Ông không giận. Ông viết lại rằng, hay là ta viết chung đi.
+Thế là một bài báo ra đời qua thư từ. Đọc những lá thư ấy, người ta thấy hai người muốn hai thứ khác nhau. Ông Arrow muốn giữ lại một bước ít tổng quát hơn, vì bước ấy có ý nghĩa kinh tế. Ông Debreu muốn bỏ đi cho gọn. Bài báo cuối cùng, theo nhà sử học Till Düppe, là một cuộc nhường nhịn.
+Và có người thứ ba. Tên ông là Lionel McKenzie. Cuối năm ấy, ông Debreu trình bày kết quả của mình ở một hội nghị. Ngay hôm sau, đến lượt ông McKenzie. Bài của ông nói về buôn bán giữa các nước, nhưng cùng một câu hỏi, và cũng dùng định lý điểm bất động. Bài của ông được in trước bài kia một số báo.
+Về sau, ông Arrow được giải Nobel. Ông Debreu cũng được giải Nobel. Mô hình ấy mang tên hai ông. Còn ông McKenzie thì không được giải, và tên ông dần dần rơi khỏi câu chuyện.
+Cả ba đều trích dẫn những bài đã in của ông Wald. Còn bài bị mất thì họ chỉ nghe đồn, hoặc ngờ ngợ.
+Rồi mãi đến năm 2014, trong kho thư cũ, người ta mới tìm được những lá thư cho thấy rằng, đúng, ông Wald đã làm được. Ông đã dùng đúng thứ công cụ ấy. Trước họ gần hai mươi năm.
+Lúc ấy, ông đã mất từ lâu. Tháng mười hai năm 1950, trong một chuyến đi giảng bài, máy bay chở ông và vợ gặp nạn ở vùng núi miền Nam Ấn Độ.
+#
+Nếu bạn từng nghe tên ông Wald, thì có lẽ là nhờ một câu chuyện khác. Đêm nay, ta soi thử giai thoại này.
+Chuyện kể rằng, trong chiến tranh, quân đội Mỹ xem những chiếc máy bay trở về, và thấy cánh với thân thì lỗ chỗ vết đạn, còn động cơ thì ít. Các vị tướng bảo, vậy thì bọc thép thêm vào cánh và thân. Ông Wald giơ tay lên. Khoan đã. Các ông phải bọc vào chỗ không có vết đạn. Vì những chiếc bị bắn trúng chỗ ấy, thì đâu có trở về.
+Hay quá. Các tướng sững người. Hàng trăm phi công được cứu.
+Nhà toán học Bill Casselman đã đi tìm xem chuyện ấy đến từ đâu. Ông thấy rằng, có một phần rất thật. Ông Wald có viết tám bản ghi chép về cách ước lượng khả năng sống sót của máy bay, khi ta chỉ được nhìn những chiếc trở về. Rất khó, rất kỹ thuật. Và người đứng đầu nhóm thống kê, về sau, cũng công nhận rằng lối suy nghĩ ấy là của ông Wald.
+Nhưng còn cuộc họp với các vị tướng? Câu nói khoan đã? Hàng trăm phi công được cứu? Không tìm thấy giấy tờ nào. Trong tám bản ghi chép, ông không hề khuyên quân đội phải làm gì. Cả những bức hình máy bay chấm đỏ mà ta hay thấy trên mạng, cũng không phải do ông vẽ.
+Ông Casselman kết luận nhẹ nhàng thôi. Đại ý, chuyện có thể đúng, có hạt nhân là thật, nhưng những đoạn hay nhất thì lại ít bằng chứng nhất.
+Tôi không buồn vì điều ấy. Tôi chỉ thấy có một sự trớ trêu.
+Bài học của ông Wald là gì? Là khi nhìn vào những gì trở về được, hãy nhớ đến những gì không trở về. Mà chính bài chứng minh của ông là một chiếc máy bay đã không trở về. Suốt gần tám mươi năm, người ta nhìn vào những bài báo đã in, và nghĩ rằng, lịch sử là như thế.
+Bạn nhìn kệ sách này mà xem. Mọi cuốn sách ở đây đều là những chiếc máy bay đã bay về được.
+Có bao nhiêu chiếc đã không về?
+#
+Bây giờ, ta đã có định lý. Nó nói được gì, và không nói gì?
+Người bênh vực giỏi nhất sẽ bảo bạn thế này. Trước kia, ai cũng có thể nói rằng, thị trường tự sắp xếp được mọi thứ. Hoặc ai cũng có thể nói rằng, thị trường chỉ là mớ hỗn loạn. Bây giờ, lần đầu tiên, chúng tôi viết ra được rõ ràng. Muốn cả chợ cùng khớp, thì phải có những gì. Đây, từng dòng một. Ông không tin, thì ông chỉ vào dòng nào ông thấy sai.
+Và họ sẽ kể chuyện ông Arrow. Chưa đầy mười năm sau bài báo ấy, chính ông đem danh sách của mình ra, soi vào bệnh viện. Ông thấy rằng, người ốm không biết mình cần gì. Không ai bán được bảo hiểm cho mọi nỗi rủi ro. Vậy việc chữa bệnh không giống cái chợ trong định lý, và ông chỉ ra được nó khác ở chỗ nào.
+Bạn thấy không, họ nói. Định lý không phải là lời ca ngợi thị trường. Nó là cây thước. Có thước, thì mới thấy được cái gì đang cong.
+Tôi thấy đó là lời bênh vực rất đẹp, và rất thật.
+Rồi người phản đối đứng lên. Họ hỏi hai câu, bằng thứ ngôn ngữ của chính tấm bảng.
+Câu thứ nhất. Ông chứng minh rằng có một bộ giá. Vậy có chắc là chỉ một không? Nếu có hai, có năm, thì cái chợ sẽ rơi vào bộ nào?
+Câu thứ hai. Cứ cho là có. Nhưng chợ có tự tìm đến đó không? Ông bảo thiếu thì tăng, thừa thì giảm. Thế nhỡ nó cứ chạy vòng quanh mãi, mà chẳng bao giờ tới nơi?
+Năm 1960, ông Herbert Scarf vẽ ra một cái chợ nhỏ, chỉ có ba món hàng, y như chợ của ta. Và trong cái chợ ấy, giá cứ đi vòng tròn. Bộ giá đúng nằm ngay ở giữa. Mà chúng không bao giờ chạm vào được.
+Rồi đến những năm bảy mươi, có mấy nhà toán kinh tế chứng minh một điều còn nặng hơn. Đại ý, dù từng người trong chợ có cư xử hợp lý đến đâu, thì khi gộp cả chợ lại, gần như chẳng còn hình thù gì chắc chắn. Nên nói chung, không thể hứa rằng chỉ có một điểm cân bằng, hay rằng chợ sẽ tự về đó.
+Một trong mấy người chứng minh điều ấy, chính là ông Debreu.
+Bạn nghĩ mà xem. Người xây cái tháp đẹp nhất, lại góp tay chỉ ra rằng, từ đỉnh tháp không nhìn thấy được con đường.
+Có người, như ông Frank Ackerman, nói rằng lý thuyết ấy đã chết từ đó, chỉ là chẳng ai chịu báo tang. Có người bảo không phải. Người ta vẫn đang tìm ra những điều kiện hợp lý để mọi thứ yên ổn trở lại. Và những mô hình đem dùng ngày nay về thuế, về buôn bán, vẫn đứng trên cái nền ấy. Chuyện này chưa xong đâu.
+Còn chính ông Debreu, ngay từ năm bài báo ra đời, đã viết cho một đồng nghiệp về những cách hiểu mô hình của mình. Đại ý, không cách nào thật sự thỏa đáng cả, và tôi e rằng nó phải như vậy.
+#
+Trong lúc những người kia đi tìm một bộ giá, thì có những người khác muốn đo. Họ bảo, viết phương trình thì hay rồi, nhưng con số ở đâu?
+Người đi đầu là Jan Tinbergen, một người Hà Lan hiền lành, từng học vật lý. Cuối những năm ba mươi, ông nhận lời của Hội Quốc Liên, đem các thuyết về lúc thịnh lúc suy ra, và thử chúng bằng số liệu.
+Có một người đọc rất kỹ, và rất khó tính. Bạn đoán được không? Là ông Keynes. Người mà đêm trước vừa ở trong chiếc máy thu thanh.
+Ông Keynes không tin. Ông hỏi, ông có chắc là mình đã kể hết mọi nguyên nhân chưa? Nếu bỏ sót một cái, thì những con số kia đo cái gì? Và nền kinh tế của năm nay, có còn là nền kinh tế của mười năm trước không?
+Rồi ông đưa ra một hình ảnh mà tôi rất thích. Tương truyền ngày xưa, có bảy mươi học giả dịch kinh thánh sang tiếng Hy Lạp, mỗi người bị nhốt trong một căn phòng riêng. Khi bước ra, bảy mươi bản dịch giống hệt nhau. Ông Keynes hỏi, đại ý thế này. Nếu ta nhốt bảy mươi nhà thống kê vào bảy mươi căn phòng, đưa cho họ cùng một mớ số liệu, thì liệu có phép lạ ấy không?
+Ông Tinbergen trả lời từng điểm một, bình tĩnh. Ông không bảo rằng mình đo được tất cả. Ông bảo, đại ý, đo được, trong một khoảng sai số nào đó. Và nếu các ông thấy lời giải thích của tôi chưa ổn, thì xin hãy đưa ra lời giải thích khác, cũng cho chính những con số ấy, để người đọc còn được chọn.
+Câu đáp ấy hay lắm. Chê thì dễ. Xin mời ông ngồi xuống đây, và làm cái tốt hơn.
+Ông Keynes khép lại bằng một câu vừa khen vừa trêu. Đại ý, về sự thẳng thắn, cần cù và không thiên vị, thì chẳng ai đáng để trao cái thứ phép thuật đen này hơn ông Tinbergen. Còn tôi thì chưa tin rằng môn giả kim bằng thống kê đã sẵn sàng thành khoa học. Nhưng mà, ông viết, Newton cũng từng mê giả kim. Vậy cứ để ông ấy làm tiếp.
+Cứ để ông ấy làm tiếp. Trong một cuộc cãi nhau, tôi ít thấy câu kết nào tử tế hơn.
+Ba mươi năm sau, giải Nobel kinh tế đầu tiên được trao. Một trong hai người nhận, là ông Tinbergen.
+#
+Người làm cho việc đo ấy có nền móng là một người Na Uy, tên là Trygve Haavelmo. Ông sang Mỹ năm 1939, định ở một thời gian thôi. Rồi quê ông bị chiếm đóng, và ông mắc kẹt lại. Trong mấy năm không về được nhà ấy, ông viết ra một công trình đổi hẳn cách làm của cả ngành.
+Ý chính thì dễ hiểu. Số liệu kinh tế luôn lẫn sự tình cờ. Vậy thì đừng giả vờ là không có. Hãy đưa cả sự tình cờ vào trong lý thuyết, rồi hỏi một cách sòng phẳng, lý thuyết này có khả năng đúng đến đâu.
+Ông còn nhắc lại câu nói đùa của thầy mình. Ở bờ biển phía tây Na Uy, hễ có nhiều ruồi thì có nhiều khách du lịch. Con số thì khớp lắm. Nhưng không ai nên nuôi ruồi để đón khách.
+Bạn vừa nghe toàn bộ nỗi khổ của nghề này, gói trong một mùa hè.
+Rồi đến một kỳ thi lớn. Chiến tranh sắp hết. Hàng triệu người lính sắp trở về. Có việc cho họ không? Mùa thu năm 1945, báo chí Mỹ chạy tít rằng, các nhà kinh tế của chính phủ dự đoán, sang năm sẽ có tám triệu người thất nghiệp.
+Sang năm, con số ấy là khoảng ba triệu. Và nỗi lo thật thì lại là giá cả đang leo lên. Tức là, đúng thứ bệnh ngược lại.
+Một nhà kinh tế trẻ của ủy ban Cowles, ông Lawrence Klein, ngồi xuống viết hẳn một bài mổ xẻ xem vì sao sai. Một lời giải thích mà về sau người ta hay nhắc là thế này. Trong những năm chiến tranh, người dân có tiền mà không có gì để mua. Tiền dồn lại, cùng với bao nhiêu chờ đợi. Hòa bình đến, họ mua. Họ mua cái tủ lạnh, cái xe, cái áo mới. Những phương trình rút ra từ mười năm đói kém thì không biết đến nỗi khao khát ấy.
+Sai như thế, nên làm gì? Người thì bảo, thấy chưa, bỏ đi. Ông Klein thì bảo, thấy chưa, phải làm kỹ hơn. Ông xây tiếp, suốt đời.
+Bạn sẽ đứng về phía nào? Tôi thì hay nghĩ, một người đoán sai rồi viết ra được vì sao mình sai, đã khác với một người chưa bao giờ chịu đoán.
+#
+Bây giờ, ta hỏi câu vẫn đi cùng loạt chuyện này. Điều gì khiến giới kinh tế đổi ý?
+Vì họ đã đổi thật. Năm 1933, cả một năm tạp chí kinh tế lớn nhất nước Mỹ chỉ có đúng bốn trang có ký hiệu toán. Mà hai trang trong số ấy là ở mục điểm sách. Rồi trong một đời người, không biết toán thì gần như không vào nghề được nữa.
+Có phải vì toán đoán đúng hơn không? Ta vừa nghe rồi đấy. Kỳ thi đầu tiên, họ trượt.
+Vậy thì vì sao? Tôi nhặt được mấy lý do.
+Một là, cái cũ đã làm người ta thất vọng. Sau cơn khủng hoảng, ai cũng muốn một thứ chắc chắn hơn những lời hùng hồn.
+Hai là chiến tranh. Trong chiến tranh, những người biết tính đã giúp được việc thật, từ vận tải cho đến thống kê. Sau chiến tranh, tiền nghiên cứu chảy về phía những người biết tính.
+Ba là những người mang va li. Rất nhiều người làm nên thứ kinh tế học mới này đến từ Vienna, từ Berlin, từ Oslo, từ Paris. Họ nói tiếng Anh với đủ thứ giọng. Nhưng một bài chứng minh thì không có giọng. Đây là tôi đoán thôi. Một người vừa mất quê hương, thấy một tấm bảng mà ở đó, đúng là đúng, bất kể anh sinh ra ở đâu, có lẽ sẽ thấy đó gần như là một mái nhà.
+Và một lý do nữa, cũng là tôi đoán. Những năm ba mươi, bên ngoài cửa sổ, người ta hét vào mặt nhau. Có những người hét to đến mức chiếm được cả một đất nước. Trong một thời như thế, một môn học mà không ai có thể thắng bằng cách hét, thì nó đẹp biết bao.
+Vậy ai trả giá? Có người như ông McKenzie, chỉ mất một cái tên. Có những người giỏi quan sát, giỏi kể, mà không giỏi ký hiệu, dần dần không còn ghế ngồi. Có những câu hỏi không viết lên bảng được, nên bị để lại ngoài hành lang. Ở một đêm khác, ta đã nói về điều này, nên tôi không kể lại.
+Tôi chỉ muốn nói thêm một điều. Những ai mất mát vì một câu hỏi không được hỏi, thì thường không biết là mình đã mất. Đó lại là một chiếc máy bay không trở về.
+#
+Ông thủ thư đặt bốn tấm thẻ lên máng phấn.
+Bị bác bỏ. Tôi đặt ở đây niềm tin rằng, chỉ cần đếm phương trình là đủ. Và cả niềm hy vọng rằng, lý thuyết chung có thể hứa một điểm cân bằng duy nhất, mà chợ nào cũng tự tìm về. Chính tấm bảng đã xóa hai điều ấy đi. Đó là điểm rất đáng nể của nó. Nó biết tự nói không với mình.
+Bị hấp thụ. Gần như tất cả phần còn lại. Hôm nay, khi một nhà kinh tế nói rằng, đánh thuế chỗ này thì sẽ động đến chỗ kia, là họ đang đứng trong cái chợ của ông Walras. Họ chỉ không thấy cần phải nhắc tên ông.
+Bị lãng quên. Bài giải của ông Wald. Và một phần tên tuổi của ông McKenzie.
+Quay trở lại. Ở đây có hai lời dè dặt. Lời của ông Poincaré, rằng con người không nhìn xa vô cùng. Và lời của ông Keynes, rằng nền kinh tế hôm nay có thể không còn là nền kinh tế đã sinh ra những con số hôm qua. Ở mấy đêm nữa, bạn sẽ thấy lời thứ hai bước vào lại, trong một bộ áo rất bất ngờ.
+Rồi ông thủ thư đưa tôi thêm một bài diễn văn. Năm 1989, ông Haavelmo, người Na Uy từng mắc kẹt, nhận giải Nobel. Ông đã già. Người ta chờ ông kể về chiến thắng của môn học mình dựng nên.
+Ông nói rằng, phương pháp thì đã tốt lên nhiều. Nhưng khi đo kỹ hơn, thì những lý thuyết mà ta thừa hưởng lại tỏ ra kém chắc chắn hơn ta tưởng. Có lẽ, đại ý ông nói, chính các lý thuyết ấy chưa đủ tốt. Có lẽ ta đã bắt đầu từ đầu sai. Ta bắt đầu từ một người lẻ loi, rồi cộng lên cho thành xã hội. Trong khi ngoài đời, chẳng có ai sống được một mình, trước khi có những người khác.
+Ông không bảo hãy bỏ cuộc. Ông bảo rằng, sự hiểu biết vẫn có ích cho con người. Nó không chấm dứt được những cuộc cãi nhau vì quyền lợi. Nhưng ít ra, nó gỡ được những cuộc cãi nhau vì không biết.
+Giấc mơ ban đầu là không phải cãi nhau nữa. Sau tám mươi năm, còn lại một phiên bản nhỏ hơn. Cãi nhau ít đi một chút, và cãi về đúng thứ cần cãi.
+Tôi thấy nó nhỏ hơn thật. Nhưng mà cầm được.
+#
+Khuya rồi. Tôi đi lại gần tấm bảng, chỗ góc dưới bên phải.
+Bây giờ thì ta biết vệt mờ kia là gì. Có người đã đứng ở đó, vào một mùa đông ở thành Vienna, viết ra câu trả lời. Viết xong, anh quay xuống. Trong phòng chỉ có mấy người bạn. Có lẽ họ gật đầu. Có lẽ ai đó pha thêm cà phê. Rồi cả căn phòng ấy bị cuốn đi.
+Vậy mà câu trả lời vẫn đúng. Nó đúng trong suốt những năm không ai biết. Nó không cần ai nhớ, để mà đúng.
+Còn con người thì khác. Con người thì cần được nhớ.
+Mẩu giấy tôi kẹp vào khe bảng đêm nay ghi một câu. Trong những gì ta đang thấy, còn thiếu những gì đã không trở về được?
+Còn đây là vài câu cho bạn. Bạn không cần trả lời đâu.
+Có điều gì bạn đã từng làm được, mà bạn chưa kể với ai?
+Có người nào trong nhà bạn, từng giải xong một bài toán khó của đời họ, rồi chỉ nói rằng, ừ, hồi đó cũng khó lắm?
+Có cuộc cãi nhau nào của bạn, thật ra chỉ là vì hai người chưa biết cùng một chuyện?
+Và nếu bạn biết rằng có, ở đâu đó, có một chỗ mà mọi thứ khớp lại được, thì đêm nay, biết thế thôi, đã đủ để bạn yên lòng chưa?
+Đêm sau, thư viện sẽ rất vui. Người ta tự tin lắm. Có một cuốn sách giáo khoa bán chạy lạ thường. Có một cỗ máy chạy bằng nước, mô tả cả một nền kinh tế. Và có một đường cong, mà người ta tưởng là thực đơn. Nhưng đó là chuyện của đêm khác.
+Ông thủ thư tắt ngọn đèn phía trên tấm bảng. Những hàng phấn trắng còn sáng lên một lúc trong bóng tối, rồi lặn dần. Chiếc va li thì vẫn ở đó. Ông không cất nó đi. Ông chỉ khép cái nắp lại cho khỏi bụi.
+Ở cái chợ ba hàng, trời cũng đã tối. Gạo đã đong, cá đã hết, củi đã có người mang về nhóm bếp. Chẳng ai trong chợ biết rằng, ngày hôm nay của họ là một định lý.
+Bạn cũng gấp tấm bản đồ của mình lại đi. Nhàu một chút cũng không sao. Ở đâu đó trên ấy, vẫn có một điểm nằm đúng nhà.
+Cảm ơn bạn đã lắng nghe. Chúc bạn ngủ ngon.
