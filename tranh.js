@@ -981,5 +981,30 @@ ${banh(88)}${banh(312)}
 <g transform="translate(-230 350)"><path d="M-70 0v-70H70V0z" fill="#5fa84b" ${S} stroke-width="7"/><path d="M-90-150H90l-14 40H-76z" fill="#fff3cf" ${S} stroke-width="7"/><path d="M-66-110V-70M66-110v40" ${S} stroke-width="7"/><path d="M-30-70v-26h18v26M8-70v-26h18v26" fill="#cde27a" ${S} stroke-width="5"/></g>`;
 }
 /*</laup>*/
-return { cay: cay(), nha: nha(), xu: xu(), toan: toan(), tau: tau(), sach: sach(), gio: gio(), lang: lang(), ngheo: ngheo(), luat: luat(), vuon: vuon(), hang: hang(), cho: cho(), don: don(), luong: luong(), nen: nen(), voi: voi(), hoc: hoc(), ruong: ruong(), mam: mam(), ao: ao(), get ghep() { return ghep() }, hien: hien(), get can() { return can() }, soi: soi(), get ma() { return ma() }, phan: phan(), bang: bang(), dai: dai(), phanbang: phanbang(), maynuoc: maynuoc(), cadoc: cadoc(), haibinh: haibinh(), canphong: canphong(), doigiay: doigiay(), chiectu: chiectu(), get kien() { return kien() }, get thuyen() { return thuyen() }, get hom() { return hom() }, get luoikeo() { return luoikeo() }, get goitra() { return goitra() }, get banh() { return banh() }, get lesach() { return lesach() }, get laup() { return laup() }, bia: bia() };
+/*<aotrang>*/
+function aotrang() {
+  const D = '#1c2540';
+  const S = `stroke="${D}" stroke-linejoin="round" stroke-linecap="round"`;
+  const kep = (x, y) => `<path d="M${x - 5} ${y - 14}h10v28h-10z" fill="#ffb02e" ${S} stroke-width="4"/><path d="M${x - 5} ${y}h10" ${S} stroke-width="3"/>`;
+  const khoi = (x, y, k) => `<g transform="translate(${x} ${y}) scale(${k})"><path d="M-40 10q-26-2-24-24 2-20 24-20 6-24 32-22 22 2 28 20 26-4 30 18 2 24-22 28z" fill="#8a90a8" ${S} stroke-width="${n1(5 / k)}"/><path d="M-34-14q4-10 16-10M-4-34q8-6 18-2" stroke="#fff" stroke-width="4" stroke-linecap="round" fill="none" opacity=".55"/></g>`;
+  return `<path d="M-900 -900H1300V460H-900Z" fill="#bfe3ff"/>${lap(18, i => `<path d="M${-880 + i * 124} ${-300 + (i % 4) * 96}h54" stroke="#e2f3ff" stroke-width="9" stroke-linecap="round"/>`)}
+<path d="M-900 268q160-44 330-10t340-6 330 0 330 4 330-8 340 6V340H-900Z" fill="#7fc08a" ${S} stroke-width="6"/>
+<g><path d="M52 268V108h38l8 160z" fill="#d1495b" ${S} stroke-width="6"/><path d="M50 128h42M52 150h42" stroke="#fff3dc" stroke-width="8"/><path d="M46 104h48v14H46z" fill="#8f2d3f" ${S} stroke-width="5"/>
+<path d="M-26 270v-62l32-20v20l32-20v20l32-20v82z" fill="#e8b04a" ${S} stroke-width="6"/><path d="M-10 228h16v18h-16zM22 228h16v18H22z" fill="#fff3a8" ${S} stroke-width="4"/></g>
+${khoi(92, 78, .62)}${khoi(142, 46, .82)}${khoi(214, 26, 1)}
+<path d="M-900 296q55-14 110 0t110 0 110 0 110 0 110 0 110 0 110 0 110 0 110 0 110 0 110 0 110 0 110 0 110 0 110 0 110 0 110 0 110 0 110 0 110 0V360H-900Z" fill="#3f8fd0" ${S} stroke-width="6"/>${lap(26, i => `<path d="M${-870 + i * 84} ${318 + (i % 3) * 8}q14-8 28 0" stroke="#bfe6ff" stroke-width="4" fill="none" stroke-linecap="round"/>`)}
+<path d="M-900 350H1300V460H-900Z" fill="#b8763f"/><path d="M-900 350H1300" ${S} stroke-width="7"/>${lap(20, i => `<path d="M${-880 + i * 108} ${376 + (i % 2) * 20}h26" stroke="#9c5f30" stroke-width="6" stroke-linecap="round"/>`)}
+<path d="M372 352V84" ${S} stroke-width="16"/><path d="M372 350V86" stroke="#a8643a" stroke-width="7" stroke-linecap="round"/><path d="M344 100h56" ${S} stroke-width="13"/><path d="M346 100h52" stroke="#a8643a" stroke-width="5" stroke-linecap="round"/>
+<path d="M372 100Q250 150 -60 118T-900 96" ${S} stroke-width="5" fill="none"/><path d="M372 100Q560 146 900 110T1300 100" ${S} stroke-width="5" fill="none"/>
+<ellipse cx="232" cy="366" rx="100" ry="8" fill="${D}" opacity=".18"/>
+<g transform="translate(232 128) rotate(2)"><path d="M-46 0Q-62 6-74 18L-112 78l34 24 22-30-4 124q58 12 120 0l-4-124 22 30 34-24L74 18Q62 6 46 0 28 18 0 18T-46 0z" fill="#fffdf6" ${S} stroke-width="8"/>
+<path d="M-46 0Q-26 30 0 30T46 0" fill="none" ${S} stroke-width="5"/><path d="M0 32V200" ${S} stroke-width="4"/>${lap(4, i => `<circle cx="10" cy="${56 + i * 36}" r="4.500" fill="#bfe3ff" ${S} stroke-width="3"/>`)}
+<path d="M20 74h30v32q-15 8-30 0z" fill="#eef3fb" ${S} stroke-width="4"/><path d="M-48 176q20 6 38 6M-54 76l-2 34" stroke="#c9d6ea" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M-68 24q14-12 30-10 10 6 4 18-8 14-20 26-10 6-14-2-10-16 0-32z" fill="#8a90a8" opacity=".78"/><path d="M-56 30q10-8 18-6M-58 44q8-4 14-6" stroke="#5f667f" stroke-width="4" stroke-linecap="round" fill="none" opacity=".7"/></g>
+${kep(190, 128)}${kep(276, 124)}
+<g transform="translate(330 352)"><path d="M-44-2L-52-42H34L26-2z" fill="#d1495b" ${S} stroke-width="6"/><path d="M-56-46h94v10h-94z" fill="#f08a94" ${S} stroke-width="5"/><path d="M-40-48q6-22 20-12 6-20 20-6 14-10 20 18" fill="#fffdf6" ${S} stroke-width="5"/></g>
+<g transform="translate(600 352)"><path d="M-70 0v-84H70V0z" fill="#fff3dc" ${S} stroke-width="7"/><path d="M-92-80L0-140 92-80z" fill="#d1495b" ${S} stroke-width="7"/><path d="M-14 0v-48h30V0z" fill="#a8643a" ${S} stroke-width="5"/><path d="M-54-60h26v24h-26zM32-60h26v24H32z" fill="#ffe27a" ${S} stroke-width="5"/></g>`;
+}
+/*</aotrang>*/
+return { cay: cay(), nha: nha(), xu: xu(), toan: toan(), tau: tau(), sach: sach(), gio: gio(), lang: lang(), ngheo: ngheo(), luat: luat(), vuon: vuon(), hang: hang(), cho: cho(), don: don(), luong: luong(), nen: nen(), voi: voi(), hoc: hoc(), ruong: ruong(), mam: mam(), ao: ao(), get ghep() { return ghep() }, hien: hien(), get can() { return can() }, soi: soi(), get ma() { return ma() }, phan: phan(), bang: bang(), dai: dai(), phanbang: phanbang(), maynuoc: maynuoc(), cadoc: cadoc(), haibinh: haibinh(), canphong: canphong(), doigiay: doigiay(), chiectu: chiectu(), get kien() { return kien() }, get thuyen() { return thuyen() }, get hom() { return hom() }, get luoikeo() { return luoikeo() }, get goitra() { return goitra() }, get banh() { return banh() }, get lesach() { return lesach() }, get laup() { return laup() }, get aotrang() { return aotrang() }, bia: bia() };
 })();
