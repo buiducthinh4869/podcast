@@ -518,6 +518,27 @@ ${binh(94, '#9fe3b4', '#6cc58a', ngot, '')}${binh(306, '#3f8fe0', '#2b6cc0', man
 <path d="M196 392q-15 0-15-14 0-10 15-28 15 18 15 28 0 14-15 14z" fill="#7fd0d8" stroke="${D}" stroke-width="6" stroke-linejoin="round"/>`;
 }
 
+function canphong() {
+  const D = '#1d2a3a';
+  const o = (c, r, nen, v) => `<g transform="translate(${70 + c * 87} ${112 + r * 78})"><rect x="-38" y="-34" width="76" height="68" rx="7" fill="${nen}" stroke="${D}" stroke-width="5"/>${v}</g>`;
+  const S = `stroke="${D}" stroke-width="4.500" stroke-linejoin="round" stroke-linecap="round"`;
+  const dinh = `<path d="M-5-14H5V10L0 24-5 10z" fill="#cfd8e0" ${S}/><path d="M-14-24H14V-13H-14z" fill="#aab8c4" ${S}/>`;
+  const giay = `<path d="M-26-10q10 8 20-6 8 14 26 17 8 2 7 12H-26z" fill="#e4572e" ${S}/><path d="M-28 13H29V20H-28z" fill="#fff" ${S}/><path d="M-3-5l5-6M5 0l5-6" ${S}/>`;
+  const banh = `<path d="M-24 18V-2q-8-18 10-18h28q18 0 10 18v20z" fill="#f0a848" ${S}/><path d="M-10-10l6 9M4-10l6 9" stroke="#fff3d6" stroke-width="5" stroke-linecap="round"/>`;
+  const noi = `<path d="M-22-6H22V12q0 9-9 9h-26q-9 0-9-9z" fill="#5a7fd0" ${S}/><path d="M-26-7H26M-6-15H6M-22 2h-8M22 2h8" fill="none" ${S}/>`;
+  const tau = `<path d="M-26-2H4V-20H24V14H-26z" fill="#2f9e78" ${S}/><path d="M9-14H19V-4H9z" fill="#fff3a8" ${S}/><path d="M-20-2v-14h9v14" fill="#1d2a3a"/><circle cx="-16" cy="17" r="7" fill="#ffd257" ${S}/><circle cx="1" cy="17" r="7" fill="#ffd257" ${S}/><circle cx="17" cy="17" r="7" fill="#ffd257" ${S}/>`;
+  const den = `<path d="M0-26V-16" ${S}/><path d="M-22 6q0-22 22-22t22 22z" fill="#ffd257" ${S}/><path d="M-7 7a7 7 0 0 0 14 0z" fill="#fff" ${S}/><path d="M-16 17l-4 6M0 20v6M16 17l4 6" ${S}/>`;
+  const ao = `<path d="M-10-20L-28-8-20 4-14 0V22H14V0L20 4 28-8 10-20Q0-10-10-20z" fill="#b985e0" ${S}/>`;
+  const lua = `<path d="M0 24V-20" fill="none" ${S}/><g fill="#ffd257" ${S}><path d="M0-10q-15 0-14-14 13 1 14 14zM0-10q15 0 14-14-13 1-14 14zM0 6q-17 0-16-14 15 1 16 14zM0 6q17 0 16-14-15 1-16 14z"/></g>`;
+  const cau = `<path d="M-10-10q0-12 11-12t11 11q0 7-7 11-5 3-5 9" fill="none" stroke="#e4572e" stroke-width="8" stroke-linecap="round"/><circle cx="0" cy="21" r="5" fill="#e4572e"/>`;
+  const gach = (x, c, y) => `<g transform="translate(${x} ${y})"><path d="M-27-10l8-9h46l-8 9z" fill="#f2937a" ${S}/><path d="M19-10l8-9v20l-8 9z" fill="#a83c26" ${S}/><path d="M-27-10H19V10H-27z" fill="${c}" ${S}/><circle cx="-15" cy="0" r="2.600" fill="${D}"/><circle cx="3" cy="0" r="2.600" fill="${D}"/><path d="M-10 4q4 3.500 8 0" fill="none" stroke="${D}" stroke-width="2.600" stroke-linecap="round"/></g>`;
+  return `<path d="M-900 -900H1300V460H-900Z" fill="#7fa3c4"/>${lap(26, i => `<path d="M${-880 + i * 84} -900V360" stroke="#7599bb" stroke-width="16"/>`)}
+<path d="M-900 352H1300V460H-900Z" fill="#34506b"/><path d="M-900 352H1300" stroke="${D}" stroke-width="7"/>
+<path d="M12 66H388V322H12z" fill="#f6efd9" stroke="${D}" stroke-width="9" stroke-linejoin="round"/>
+${o(0, 0, '#ffe1a6', giay)}${o(1, 0, '#cfe9ff', dinh)}${o(2, 0, '#ffd0c2', banh)}${o(3, 0, '#d4f0dc', noi)}${o(0, 1, '#d4f0dc', den)}${o(1, 1, '#ffd0c2', tau)}${o(2, 1, '#fff8e2', cau)}${o(3, 1, '#ffe1a6', ao)}${o(0, 2, '#cfe9ff', lua)}${o(1, 2, '#ffe1a6', noi)}${o(2, 2, '#d4f0dc', giay)}${o(3, 2, '#cfe9ff', banh)}
+<ellipse cx="200" cy="396" rx="190" ry="9" fill="${D}" opacity=".4"/>${gach(66, '#d9573b', 380)}${gach(136, '#cc4d33', 380)}${gach(206, '#d9573b', 380)}${gach(276, '#cc4d33', 380)}${gach(346, '#d9573b', 380)}`;
+}
+
 // Ảnh bìa của cả trang: cửa sổ nhìn ra thành phố ban đêm, khung 900 x 720.
 function bia() {
   const r = may(2026), nhaPho = (y, n, w0, w1, h0, h1, mau, tile) => { let x = 78, s = ''; while (x < 826) { const w = r(w0, w1), h = r(h0, h1), t = y - h; s += `<rect x="${n1(x)}" y="${n1(t)}" width="${n1(w)}" height="${n1(h + 4)}" fill="${mau}"/>`;
@@ -893,5 +914,5 @@ ${dong(-76, -150, 13, 60)}${dong(16, -150, 13, 58)}
 <g transform="translate(560 330)"><path d="M-70 0v-16q70 16 140 0V0z" fill="#8a4a20"/><path d="M-52-14Q-60-70 0-74 60-70 52-14z" fill="#2f6b8f"/><path d="M-44-30q22-10 44 0t44 0M-40-46q20-10 40 0t40 0" stroke="#bfe3f2" stroke-width="4" fill="none"/><path d="M-20-54h40l-8 12h-24z" fill="#5b3216"/><path d="M0-54v-34l20 28z" fill="#fff6e0"/></g>`;
 }
 /*</lesach>*/
-return { cay: cay(), nha: nha(), xu: xu(), toan: toan(), tau: tau(), sach: sach(), gio: gio(), lang: lang(), ngheo: ngheo(), luat: luat(), vuon: vuon(), hang: hang(), cho: cho(), don: don(), luong: luong(), nen: nen(), voi: voi(), hoc: hoc(), ruong: ruong(), mam: mam(), ao: ao(), get ghep() { return ghep() }, hien: hien(), get can() { return can() }, soi: soi(), get ma() { return ma() }, phan: phan(), bang: bang(), dai: dai(), phanbang: phanbang(), maynuoc: maynuoc(), cadoc: cadoc(), haibinh: haibinh(), get kien() { return kien() }, get thuyen() { return thuyen() }, get hom() { return hom() }, get luoikeo() { return luoikeo() }, get goitra() { return goitra() }, get banh() { return banh() }, get lesach() { return lesach() }, bia: bia() };
+return { cay: cay(), nha: nha(), xu: xu(), toan: toan(), tau: tau(), sach: sach(), gio: gio(), lang: lang(), ngheo: ngheo(), luat: luat(), vuon: vuon(), hang: hang(), cho: cho(), don: don(), luong: luong(), nen: nen(), voi: voi(), hoc: hoc(), ruong: ruong(), mam: mam(), ao: ao(), get ghep() { return ghep() }, hien: hien(), get can() { return can() }, soi: soi(), get ma() { return ma() }, phan: phan(), bang: bang(), dai: dai(), phanbang: phanbang(), maynuoc: maynuoc(), cadoc: cadoc(), haibinh: haibinh(), canphong: canphong(), get kien() { return kien() }, get thuyen() { return thuyen() }, get hom() { return hom() }, get luoikeo() { return luoikeo() }, get goitra() { return goitra() }, get banh() { return banh() }, get lesach() { return lesach() }, bia: bia() };
 })();
