@@ -597,6 +597,31 @@ ${nguoi(52, 384, '#3a8fb7', '#f0c29a')}${nguoi(98, 384, '#e4572e', '#c98f63')}${
 <path d="M22 387H370" ${S} stroke-width="5"/>`;
 }
 
+function maihien() {
+  const D = '#101c33';
+  const S = `stroke="${D}" stroke-linejoin="round" stroke-linecap="round"`;
+  const banh = x => `<circle cx="${x}" cy="318" r="50" fill="#1b2540" ${S} stroke-width="7"/><circle cx="${x}" cy="318" r="33" fill="#c9d6e6" ${S} stroke-width="5"/>${lap(8, i => `<path d="M${x} 318L${(x + 31 * Math.cos(i * Math.PI / 4)).toFixed(1)} ${(318 + 31 * Math.sin(i * Math.PI / 4)).toFixed(1)}" ${S} stroke-width="3"/>`)}<circle cx="${x}" cy="318" r="9" fill="#ffd257" ${S} stroke-width="4"/>`;
+  const mat = (x, y, a) => `<g transform="translate(${x} ${y}) rotate(${a})"><rect x="-13" y="-7" width="26" height="14" rx="7" fill="#ffd257" ${S} stroke-width="4"/><circle cx="-6" r="2.4" fill="${D}"/><circle cx="6" r="2.4" fill="${D}"/></g>`;
+  return `<path d="M-900 -900H1300V460H-900Z" fill="#2b5a9e"/>${lap(60, i => `<path d="M${-880 + i * 37} ${-860 + (i * 53) % 90}l-14 44M${-868 + i * 37} ${-560 + (i * 71) % 120}l-14 44M${-880 + i * 37} ${-260 + (i * 47) % 100}l-14 44M${-862 + i * 37} ${-40 + (i * 61) % 60}l-10 32" stroke="#6f9ad6" stroke-width="5" stroke-linecap="round"/>`)}
+<path d="M196 118L-60 368H452Z" fill="#ffdf8a" opacity=".32"/>
+<path d="M-900 366H1300V460H-900Z" fill="#14264a"/><path d="M-900 366H1300" ${S} stroke-width="7"/>
+<path d="M18 92V366M374 92V366" ${S} stroke-width="16"/><path d="M18 92V366M374 92V366" stroke="#c98f63" stroke-width="7"/>
+<path d="M4 40H388L412 92H-20Z" fill="#fff3dc" ${S} stroke-width="8"/>${lap(4, i => `<path d="M${52 + i * 96} 40h48l${[-6, 0, 6, 12][i] / 2 + 3} 52h-54z" fill="#e4572e"/>`)}
+<path d="M4 40H388L412 92H-20Z" fill="none" ${S} stroke-width="8"/>${lap(8, i => `<path d="M${-20 + i * 54} 92a27 22 0 0 0 54 0z" fill="${i % 2 ? '#e4572e' : '#fff3dc'}" ${S} stroke-width="6"/>`)}
+<path d="M196 92v32" ${S} stroke-width="6"/><circle cx="196" cy="140" r="17" fill="#ffe89a" ${S} stroke-width="6"/><path d="M186 122h20" ${S} stroke-width="9"/>
+<g transform="rotate(-5 66 168)"><path d="M46 132l20-14 20 14" fill="none" ${S} stroke-width="4"/><rect x="34" y="132" width="66" height="56" rx="4" fill="#d9a066" ${S} stroke-width="6"/><path d="M44 148h46M44 160h38M44 172h42" ${S} stroke-width="4.5"/></g>
+${banh(118)}${banh(284)}
+<path d="M284 318L254 208" ${S} stroke-width="17"/><path d="M284 318L254 208" stroke="#c9d6e6" stroke-width="8"/>
+<path d="M132 262q-34-6-42 18q26-14 62 2z" fill="#e4572e" ${S} stroke-width="6"/><path d="M322 292q-10-36-46-34l6 14q22 0 40 20z" fill="#e4572e" ${S} stroke-width="6"/>
+<path d="M128 234q50-16 74 4q12 26 40 20l20-46l20 8l-26 74q-34 18-62 4q-22-34-70-34z" fill="#e4572e" ${S} stroke-width="7"/>
+<path d="M104 236q10-20 44-18q34-2 54 12q-6 14-28 12h-58q-12 2-12-6z" fill="#1b2540" ${S} stroke-width="6"/>
+<path d="M252 210q-4-22-30-24" fill="none" ${S} stroke-width="9"/><circle cx="270" cy="212" r="15" fill="#ffe89a" ${S} stroke-width="6"/>
+<path d="M178 288h44l8 30h-58z" fill="#c9d6e6" ${S} stroke-width="6"/><path d="M182 300h40M180 309h44" ${S} stroke-width="3.5"/>
+${mat(140, 330, 8)}${mat(163, 335, 14)}${mat(185, 343, 28)}${mat(200, 360, 62)}${mat(232, 384, -14)}
+<path d="M328 330h38l6 40h-50z" fill="#3fb6a8" ${S} stroke-width="6"/><path d="M322 326h50" ${S} stroke-width="12"/><path d="M322 326h50" stroke="#3fb6a8" stroke-width="4"/>
+<path d="M338 296h20l-3 24h-14z" fill="#fff3dc" ${S} stroke-width="5"/><path d="M340 306h16l-2 12h-12z" fill="#b8742c"/><path d="M344 288q-5-7 0-14M353 288q-5-7 0-14" fill="none" stroke="#fff3dc" stroke-width="4" stroke-linecap="round"/>`;
+}
+
 // Ảnh bìa của cả trang: cửa sổ nhìn ra thành phố ban đêm, khung 900 x 720.
 function bia() {
   const r = may(2026), nhaPho = (y, n, w0, w1, h0, h1, mau, tile) => { let x = 78, s = ''; while (x < 826) { const w = r(w0, w1), h = r(h0, h1), t = y - h; s += `<rect x="${n1(x)}" y="${n1(t)}" width="${n1(w)}" height="${n1(h + 4)}" fill="${mau}"/>`;
@@ -1117,5 +1142,5 @@ ${lap(5, r => lap(5, c => o(r, c)))}${o(2, 3)}
 <g transform="translate(330 318) rotate(38)"><path d="M-6-92Q-34-60-20-14L-4 4 6-10Q26-54-6-92z" fill="#fffaf0" ${S} stroke-width="6"/><path d="M-6-88Q-8-40-4 34" fill="none" ${S} stroke-width="5"/></g>`;
 }
 /*</cuonso>*/
-return { cay: cay(), nha: nha(), xu: xu(), toan: toan(), tau: tau(), sach: sach(), gio: gio(), lang: lang(), ngheo: ngheo(), luat: luat(), vuon: vuon(), hang: hang(), cho: cho(), don: don(), luong: luong(), nen: nen(), voi: voi(), hoc: hoc(), ruong: ruong(), mam: mam(), ao: ao(), get ghep() { return ghep() }, hien: hien(), get can() { return can() }, soi: soi(), get ma() { return ma() }, phan: phan(), bang: bang(), dai: dai(), phanbang: phanbang(), maynuoc: maynuoc(), cadoc: cadoc(), haibinh: haibinh(), canphong: canphong(), doigiay: doigiay(), chiectu: chiectu(), maydem: maydem(), get kien() { return kien() }, get thuyen() { return thuyen() }, get hom() { return hom() }, get luoikeo() { return luoikeo() }, get goitra() { return goitra() }, get banh() { return banh() }, get lesach() { return lesach() }, get laup() { return laup() }, get aotrang() { return aotrang() }, get chiakhoa() { return chiakhoa() }, get hatdieu() { return hatdieu() }, get votrang() { return votrang() }, get canhcua() { return canhcua() }, get cuonso() { return cuonso() }, bia: bia() };
+return { cay: cay(), nha: nha(), xu: xu(), toan: toan(), tau: tau(), sach: sach(), gio: gio(), lang: lang(), ngheo: ngheo(), luat: luat(), vuon: vuon(), hang: hang(), cho: cho(), don: don(), luong: luong(), nen: nen(), voi: voi(), hoc: hoc(), ruong: ruong(), mam: mam(), ao: ao(), get ghep() { return ghep() }, hien: hien(), get can() { return can() }, soi: soi(), get ma() { return ma() }, phan: phan(), bang: bang(), maihien: maihien(), dai: dai(), phanbang: phanbang(), maynuoc: maynuoc(), cadoc: cadoc(), haibinh: haibinh(), canphong: canphong(), doigiay: doigiay(), chiectu: chiectu(), maydem: maydem(), get kien() { return kien() }, get thuyen() { return thuyen() }, get hom() { return hom() }, get luoikeo() { return luoikeo() }, get goitra() { return goitra() }, get banh() { return banh() }, get lesach() { return lesach() }, get laup() { return laup() }, get aotrang() { return aotrang() }, get chiakhoa() { return chiakhoa() }, get hatdieu() { return hatdieu() }, get votrang() { return votrang() }, get canhcua() { return canhcua() }, get cuonso() { return cuonso() }, bia: bia() };
 })();
